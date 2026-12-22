@@ -1,0 +1,22 @@
+[
+ {
+  "name": "Spring",
+  "months": "March to May",
+  "text": "Generally mild, with rhododendrons flowering on many hillsides. Several major tshechus are held in spring."
+ },
+ {
+  "name": "Summer",
+  "months": "June to August",
+  "text": "The monsoon brings rain and lush green valleys. Some roads and high trails can be affected."
+ },
+ {
+  "name": "Autumn",
+  "months": "September to November",
+  "text": "Usually clearer skies after the monsoon and a popular time for trekking and festivals."
+ },
+ {
+  "name": "Winter",
+  "months": "December to February",
+  "text": "Cold, often dry days, with snow possible on the passes and at higher elevations."
+ }
+]

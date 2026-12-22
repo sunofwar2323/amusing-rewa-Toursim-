@@ -1,0 +1,267 @@
+{
+ "checked": "9 October 2026",
+ "glance": [
+  {
+   "who": "Indian tourist",
+   "document": "Entry permit, not a tourist visa",
+   "route": "Apply online at immi.gov.bt or eligible port of entry",
+   "sdf": "Nu. 1,200 per person per night; Nu./INR 600 for children aged 6–11; under 6 free (Visit Bhutan FAQs)"
+  },
+  {
+   "who": "Bangladeshi tourist",
+   "document": "Visa; eligible for visa on arrival",
+   "route": "Online application is recommended to reduce arrival delay; check portal for current route",
+   "sdf": "A limited incentive rate is published for the first 15,000 Bangladeshi guests; confirm the applicable rate before travel"
+  },
+  {
+   "who": "Maldivian tourist",
+   "document": "Visa; eligible for visa on arrival",
+   "route": "Online application is recommended to reduce arrival delay",
+   "sdf": "Confirm applicable rate and payment process before travel"
+  },
+  {
+   "who": "Most other foreign tourists",
+   "document": "e-Visa before travel",
+   "route": "Apply through official portal or use a travel service provider",
+   "sdf": "USD 100 per adult per night; USD 50 for children aged 6–11; under 6 free (Visit Bhutan FAQs); verify at application"
+  },
+  {
+   "who": "Thai or Swiss diplomatic/official passport holder",
+   "document": "Eligible for visa on arrival under official guidance",
+   "route": "Port of entry; confirm passport category and purpose",
+   "sdf": "Tourism may attract SDF; official-business treatment differs"
+  },
+  {
+   "who": "Valid SAARC Visa Exemption Sticker holder",
+   "document": "Official guidance says no prior e-visa/entry-permit clearance is required",
+   "route": "Confirm the sticker's validity and applicable SDF/conditions with Immigration",
+   "sdf": "Do not assume SDF is waived for tourism"
+  }
+ ],
+ "steps": [
+  {
+   "title": "Confirm nationality and travel purpose",
+   "text": "Decide whether the traveller needs an e-visa, visa on arrival or entry permit. Non-tourist travel follows different rules; consult the Department of Immigration."
+  },
+  {
+   "title": "Check passport validity",
+   "text": "Official tourist guidance requires at least six months' validity from the intended departure date from Bhutan."
+  },
+  {
+   "title": "Prepare documents",
+   "text": "Have a clear digital passport copy and a recent passport-size photograph. Indian permit applicants should prepare an accepted passport/Voter ID; eligible Indian children may use a passport or birth certificate and must be accompanied by a legal guardian."
+  },
+  {
+   "title": "Choose an application route",
+   "text": "Apply independently at immi.gov.bt or engage a travel service provider. Agency assistance is an option; do not assume every traveller is legally required to buy a tour package solely to apply for a visa."
+  },
+  {
+   "title": "Create an account and complete the form",
+   "text": "The official portal describes the workflow as account creation, application completion, payment and submission. Enter identity and travel information exactly as it appears on the travel document."
+  },
+  {
+   "title": "Upload documents",
+   "text": "Upload the requested identity document and photograph. Provide any additional documents requested by the Department."
+  },
+  {
+   "title": "Review charges",
+   "text": "Check visa/permit charges and SDF separately. The Visit Bhutan FAQs state a one-off US$40 visa fee paid with the SDF; the portal's current payment screen is the authoritative place to check the amount due."
+  },
+  {
+   "title": "Pay through the official route",
+   "text": "Follow the payment instructions displayed in the official portal. Keep receipts and payment references."
+  },
+  {
+   "title": "Submit and track",
+   "text": "Save the application reference and monitor the account/email for status, requests for more information or approval."
+  },
+  {
+   "title": "Receive clearance",
+   "text": "Keep the e-visa/clearance or permit confirmation accessible offline. Confirm the approved identity-document details match the document you will travel with."
+  },
+  {
+   "title": "Prepare for departure",
+   "text": "Carry the original passport or accepted identity document, approval/permit, SDF/payment evidence and travel booking information. These are sensible travel-file items; exact checkpoint requirements depend on category."
+  },
+  {
+   "title": "Complete arrival formalities",
+   "text": "Present documents to immigration. An approval/clearance alone does not guarantee admission; the immigration officer makes the final decision."
+  },
+  {
+   "title": "Check authorized stay and area permissions",
+   "text": "Follow the approved validity/length of stay and obtain any required route or area permit before entering restricted locations."
+  }
+ ],
+ "fees": [
+  {
+   "charge": "Tourist visa fee",
+   "amount": "One-off US$40, per the Visit Bhutan FAQs",
+   "when": "Visa applicants; paid with the SDF at the portal payment step"
+  },
+  {
+   "charge": "Indian tourist entry permit",
+   "amount": "No separate fee amount conclusively verified in the accessible current official pages reviewed",
+   "when": "Indian tourist applicants; online or at eligible port of entry"
+  },
+  {
+   "charge": "International tourist SDF",
+   "amount": "USD 100 per adult per night (Visit Bhutan FAQs)",
+   "when": "Tourist or service provider, according to Immigration process"
+  },
+  {
+   "charge": "Indian tourist SDF",
+   "amount": "Nu. 1,200 per person per night (Visit Bhutan FAQs)",
+   "when": "Indian tourists, subject to current rules"
+  },
+  {
+   "charge": "Child SDF concession",
+   "amount": "Age 6 until 12: USD 50 or Nu./INR 600 per night; under 6: none (Visit Bhutan FAQs)",
+   "when": "Eligible children"
+  },
+  {
+   "charge": "Extension fee",
+   "amount": "Payable through the portal per the Visit Bhutan FAQs; amount not verified in a current official fee schedule",
+   "when": "Applicant before visa/permit expiry"
+  },
+  {
+   "charge": "Monument fees",
+   "amount": "Most monuments are free, some charge a fee; under-18s receive 50% off and children aged five and below are exempt (Visit Bhutan FAQs)",
+   "when": "Visitors at chargeable sites"
+  },
+  {
+   "charge": "National park permit",
+   "amount": "Required for entry, applied for online (Visit Bhutan FAQs); fee not verified",
+   "when": "Visitors entering national parks"
+  },
+  {
+   "charge": "Travel agency service fee",
+   "amount": "Set by the private agency",
+   "when": "Client under agreed booking terms"
+  },
+  {
+   "charge": "Card/bank/transfer fees",
+   "amount": "Depends on provider and payment method",
+   "when": "Payer"
+  }
+ ],
+ "before": [
+  "Check visa/permit status and exact name/passport details.",
+  "Confirm passport validity and document consistency.",
+  "Save approval and payment receipts offline.",
+  "Confirm SDF rate and whether it has been paid.",
+  "Confirm entry point, airline/road route and arrival time.",
+  "Ask whether the itinerary requires a route or area permit.",
+  "Keep the original identity document available for immigration checks."
+ ],
+ "faqs": [
+  {
+   "q": "Do all visitors need a visa?",
+   "a": "No. Most foreign tourists need an e-visa, Indian tourists need an entry permit, and Bangladeshi and Maldivian nationals are eligible for visa on arrival. Certain diplomatic/official passport holders and valid SAARC Visa Exemption Sticker holders have specific arrangements."
+  },
+  {
+   "q": "Can I apply without a travel agency?",
+   "a": "The official Immigration portal says tourists can apply through the portal or engage tourism service providers. The sources reviewed do not establish a universal requirement that every tourist must purchase a tour package solely to obtain a visa."
+  },
+  {
+   "q": "How long does a Bhutan visa take?",
+   "a": "The Visit Bhutan FAQs say a correctly completed application can take up to five days and advise allowing at least five working days. This is not a guarantee. Apply early and follow the portal's current guidance."
+  },
+  {
+   "q": "What is the SDF?",
+   "a": "It is a government tourism levy, separate from the visa fee and private tour price. The Visit Bhutan FAQs publish USD 100 per adult per night for visitors from all countries except India, and Nu. 1,200 per person per night for Indian nationals, with reduced rates for children aged 6 to 11 and no SDF for children under 6. Confirm the current rate and eligibility at application time."
+  },
+  {
+   "q": "Is travel insurance mandatory?",
+   "a": "No. The Visit Bhutan FAQs say the mandatory requirement was lifted on 23 April 2024, and strongly recommend travel insurance for all guests. Check whether a specific activity carries its own insurance conditions."
+  },
+  {
+   "q": "Can I get a permit at the border?",
+   "a": "Indian nationals are eligible for an entry permit at the port of entry. Bangladeshis and Maldivians are eligible for visa on arrival. Advance online application is recommended where available to reduce waiting."
+  },
+  {
+   "q": "Does approval guarantee entry?",
+   "a": "No. The Department of Immigration states admission is determined by immigration officers at the port of entry."
+  },
+  {
+   "q": "Do I need a route permit?",
+   "a": "The Visit Bhutan FAQs say tourists accompanied by a certified guide no longer need a route permit; business and official visitors still do. National park entry requires a separate permit, which can be applied for online."
+  },
+  {
+   "q": "Can I extend my stay?",
+   "a": "Eligible visa/permit holders must apply for extension before expiry. The exact process and fee must be confirmed with Immigration for the category."
+  }
+ ],
+ "links": [
+  {
+   "name": "Department of Immigration (DoI)",
+   "text": "Official visa, permit, entry and immigration rules",
+   "url": "https://www.doi.gov.bt/"
+  },
+  {
+   "name": "Bhutan Immigration Services Portal",
+   "text": "Tourist visa/permit applications, account, payment, tracking and guidance",
+   "url": "https://www.immi.gov.bt/"
+  },
+  {
+   "name": "DoI tourist requirements",
+   "text": "Tourist application requirements and passport validity",
+   "url": "https://www.doi.gov.bt/?page_id=1334&lang=en"
+  },
+  {
+   "name": "DoI entry into Bhutan",
+   "text": "Nationality-specific entry categories",
+   "url": "https://www.doi.gov.bt/?page_id=566"
+  },
+  {
+   "name": "DoI Service Division",
+   "text": "e-permits for tourists from Bangladesh, India and Maldives; other immigration services",
+   "url": "https://www.doi.gov.bt/?page_id=149"
+  },
+  {
+   "name": "DoI Visa Division",
+   "text": "Visa categories and visa administration",
+   "url": "https://www.doi.gov.bt/?page_id=153"
+  },
+  {
+   "name": "Department of Tourism",
+   "text": "Tourism policy and regulations",
+   "url": "https://www.tourism.gov.bt/"
+  },
+  {
+   "name": "Visit Bhutan (Department of Tourism)",
+   "text": "Official visitor information on visas, SDF, seasons, money, transport and etiquette",
+   "url": "https://bhutan.travel/"
+  },
+  {
+   "name": "Visit Bhutan FAQs",
+   "text": "Official answers on visa fees, SDF rates, insurance, permits, customs and emergencies",
+   "url": "https://bhutan.travel/faqs"
+  },
+  {
+   "name": "Bhutan Tourism Services Portal",
+   "text": "Department of Tourism portal for tourism services",
+   "url": "https://services.bhutan.travel/"
+  },
+  {
+   "name": "Department of Revenue and Customs",
+   "text": "Customs rules, restricted goods and declarations",
+   "url": "https://www.drc.gov.bt/"
+  },
+  {
+   "name": "Drukair",
+   "text": "National airline: routes, schedules and bookings",
+   "url": "https://drukair.com.bt/"
+  },
+  {
+   "name": "Bhutan Airlines",
+   "text": "Airline routes, schedules and bookings",
+   "url": "https://www.bhutanairlines.bt/"
+  },
+  {
+   "name": "National Museum of Bhutan",
+   "text": "Cultural institution at Ta Dzong, Paro",
+   "url": "https://www.nationalmuseum.gov.bt/"
+  }
+ ],
+ "emergency": "110 fire, 112 ambulance, 113 police"
+}

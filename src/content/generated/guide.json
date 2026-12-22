@@ -1,0 +1,653 @@
+{
+ "checked": "22 December 2026",
+ "welcome": [
+  "Bhutan is a Himalayan kingdom between India and the Tibetan region of China. Known in Dzongkha as Druk Yul, the Land of the Thunder Dragon, it is a country of high mountain ranges, forested valleys, rivers, monasteries, fortress-like dzongs and vibrant local communities. Its national story is shaped by Buddhist traditions, a distinctive monarchy, a modern parliamentary democracy and a development philosophy that places human wellbeing and environmental stewardship alongside economic progress.",
+  "For visitors, Bhutan is not simply a checklist of monuments. A meaningful journey includes time to understand the landscape, the rhythm of village life, the significance of religious sites, local food and the responsibilities of travelling in a culturally and ecologically sensitive place."
+ ],
+ "glance": [
+  {
+   "label": "Official name",
+   "value": "Kingdom of Bhutan"
+  },
+  {
+   "label": "Local name",
+   "value": "Druk Yul – Land of the Thunder Dragon"
+  },
+  {
+   "label": "Region",
+   "value": "Eastern Himalaya, between India and China/Tibet"
+  },
+  {
+   "label": "Capital",
+   "value": "Thimphu"
+  },
+  {
+   "label": "National language",
+   "value": "Dzongkha"
+  },
+  {
+   "label": "Currency",
+   "value": "Bhutanese Ngultrum (Nu.)"
+  },
+  {
+   "label": "Administrative structure",
+   "value": "20 dzongkhags (districts)"
+  },
+  {
+   "label": "Land area",
+   "value": "About 38,394 sq km (official statistical reference)"
+  },
+  {
+   "label": "Government",
+   "value": "Constitutional monarchy and parliamentary democracy"
+  },
+  {
+   "label": "National development philosophy",
+   "value": "Gross National Happiness (GNH)"
+  },
+  {
+   "label": "Main international airport",
+   "value": "Paro International Airport"
+  },
+  {
+   "label": "Main land gateways from India",
+   "value": "Phuentsholing, Gelephu, Samdrup Jongkhar and Samtse (confirm current border procedures)"
+  },
+  {
+   "label": "Time zone",
+   "value": "Bhutan Time, UTC+6"
+  }
+ ],
+ "people": [
+  "Bhutan is culturally diverse. Dzongkha is the national language, while regional languages and dialects are spoken across the country. English is used in education, government and many tourism settings, but visitors should not assume that every person speaks it fluently.",
+  "Family, community, religion, farming, trade, education and public service all shape everyday life. Rural communities maintain local knowledge around agriculture, textiles, food, architecture and seasonal celebrations. Urban Bhutan is also changing, with contemporary businesses, education, technology and new forms of creative work.",
+  "A visitor's respectful curiosity is welcome. Ask questions, listen, and avoid treating people or religious practices as props for photographs."
+ ],
+ "timeline": [
+  {
+   "when": "c. 2000 BCE (archaeological indications)",
+   "what": "Evidence of early settlement",
+   "why": "Archaeological findings suggest human settlement long before the written historical record."
+  },
+  {
+   "when": "7th–8th centuries",
+   "what": "Buddhism becomes established in the region",
+   "why": "Buddhist traditions profoundly shape Bhutanese culture, institutions and identity."
+  },
+  {
+   "when": "747 CE (traditional historical date)",
+   "what": "Guru Padmasambhava's visit",
+   "why": "Revered as Guru Rinpoche, he is central to Bhutan's Buddhist heritage."
+  },
+  {
+   "when": "17th century",
+   "what": "Zhabdrung Ngawang Namgyal arrives and unifies Bhutan",
+   "why": "He establishes a lasting political and religious framework and strengthens a distinct national identity."
+  },
+  {
+   "when": "1651 onward",
+   "what": "Dual system of governance develops",
+   "why": "Religious and temporal authority are organised through the Chhoe-sid system."
+  },
+  {
+   "when": "1907",
+   "what": "Ugyen Wangchuck becomes the first hereditary Druk Gyalpo",
+   "why": "The hereditary monarchy is established."
+  },
+  {
+   "when": "1953",
+   "what": "National Assembly established under the Third King",
+   "why": "A key step in institutional and political modernisation."
+  },
+  {
+   "when": "1970s",
+   "what": "Gross National Happiness philosophy articulated",
+   "why": "Development is framed around holistic wellbeing, not GDP alone."
+  },
+  {
+   "when": "2008",
+   "what": "Constitution and parliamentary democracy",
+   "why": "Bhutan transitions to a constitutional monarchy with elected government; first parliamentary elections are held."
+  },
+  {
+   "when": "2020s",
+   "what": "Digital, economic and regional development initiatives expand",
+   "why": "Bhutan continues to balance modernisation with culture, sovereignty and environmental priorities."
+  },
+  {
+   "when": "2023 onward",
+   "what": "Gelephu Mindfulness City announced and advanced as a national initiative",
+   "why": "A future-facing development project intended to explore new economic and institutional opportunities while reflecting Bhutanese values."
+  }
+ ],
+ "gnh": {
+  "intro": [
+   "Gross National Happiness (GNH) is a development philosophy associated with the Fourth Druk Gyalpo, Jigme Singye Wangchuck. It proposes that development should consider material and non-material wellbeing together, rather than relying on economic output alone."
+  ],
+  "pillars": [
+   {
+    "name": "Sustainable and equitable socio-economic development",
+    "text": "Improving livelihoods and access to services fairly."
+   },
+   {
+    "name": "Conservation of the environment",
+    "text": "Protecting ecosystems and natural resources."
+   },
+   {
+    "name": "Preservation and promotion of culture",
+    "text": "Sustaining language, traditions, heritage and community identity."
+   },
+   {
+    "name": "Good governance",
+    "text": "Supporting effective, accountable institutions."
+   }
+  ]
+ },
+ "environment": [
+  "Bhutan's constitutionally protected forest commitment and extensive protected-area network are central to its environmental identity. Official Bhutanese sources have reported forest cover at approximately 72%, with more than half of the land area included in protected areas and biological corridors in the cited reference. Use the latest official data when publishing a precise percentage.",
+  "Bhutan has pledged to remain carbon neutral and is described by official Bhutanese sources as carbon negative, meaning its forests and other carbon sinks are estimated to absorb more carbon dioxide than the country emits. This status depends on measurement periods and emissions accounting; it should not be presented as meaning that every activity or product in Bhutan has zero emissions.",
+  "Visitors can support conservation by:"
+ ],
+ "culture": [
+  {
+   "title": "Buddhism in Bhutan",
+   "text": "Vajrayana Buddhism is deeply influential in Bhutan's religious and cultural life. Monasteries, temples, dzongs, chortens, prayer flags, prayer wheels, religious festivals and daily devotional practices are visible across the country. Buddhism is a living tradition practised by individuals, families, monastic institutions and communities; visitors should approach it with respect rather than treating sacred spaces as museums alone.",
+   "items": []
+  },
+  {
+   "title": "Dzongs and monasteries",
+   "text": "A dzong is a distinctive Bhutanese fortress-monastery that historically combines religious, administrative and defensive functions. Many remain important centres of government and monastic life. Monasteries and temples vary in their access rules; some areas may be closed during rituals or official functions.",
+   "items": []
+  },
+  {
+   "title": "Traditional dress: gho and kira",
+   "text": "Gho: A knee-length traditional garment worn by Bhutanese men, generally secured with a belt called a kera. Kira: A traditional ankle-length wrap dress worn by Bhutanese women, commonly paired with a blouse and jacket. Etiquette: Visitors may be invited to try traditional clothing through a hosted experience. Wear garments respectfully and follow the host's guidance. Formal dress requirements can apply when entering certain official or religious spaces.",
+   "items": [
+    "Gho: A knee-length traditional garment worn by Bhutanese men, generally secured with a belt called a kera.",
+    "Kira: A traditional ankle-length wrap dress worn by Bhutanese women, commonly paired with a blouse and jacket.",
+    "Etiquette: Visitors may be invited to try traditional clothing through a hosted experience. Wear garments respectfully and follow the host's guidance. Formal dress requirements can apply when entering certain official or religious spaces."
+   ]
+  },
+  {
+   "title": "Architecture",
+   "text": "Traditional Bhutanese architecture uses timber, stone, rammed earth and distinctive painted details. Dzongs, temples and farmhouses often feature sloping walls, projecting windows, carved woodwork and symbolic motifs. Building traditions vary by region and function.",
+   "items": []
+  },
+  {
+   "title": "Traditional arts and crafts",
+   "text": "Bhutan recognises a group of traditional arts and crafts often referred to as Zorig Chusum. These include painting, sculpture, carving, casting, embroidery, weaving, papermaking, masonry and other specialised practices. Visitors can learn about these traditions at museums, craft centres and artisan workshops where visits are arranged.",
+   "items": []
+  },
+  {
+   "title": "Thangka painting",
+   "text": "Thangka is a sacred Buddhist painting tradition. Images may represent deities, mandalas, teachers and religious narratives. A thangka is not simply decorative art; its creation and use can involve religious instruction, ritual and strict iconographic conventions.",
+   "items": []
+  },
+  {
+   "title": "Mask dances and Tshechus",
+   "text": "Tshechus are annual religious festivals held in dzongs and monasteries. Mask dances and other performances communicate Buddhist teachings, histories and local traditions. Festival programmes differ by place and year. Visitors should watch quietly, follow seating instructions and avoid intrusive photography.",
+   "items": []
+  },
+  {
+   "title": "Archery",
+   "text": "Archery is Bhutan's national sport and an important social tradition. Matches can include singing, dancing and spirited interaction between teams. A visitor activity should be supervised and clearly distinguished from a formal community match.",
+   "items": []
+  },
+  {
+   "title": "Music, dance and community life",
+   "text": "Bhutanese music and dance vary by region and occasion. Some performances are religious, some are celebratory and others are contemporary. Ask hosts about the context of a performance rather than assuming all dances are staged for tourists.",
+   "items": []
+  }
+ ],
+ "etiquette": [
+  "Remove shoes when instructed before entering temples or sacred interiors.",
+  "Dress modestly, covering shoulders and knees; avoid revealing clothing.",
+  "Walk clockwise around chortens, prayer wheels and other sacred objects where customary.",
+  "Do not touch religious objects, murals or offerings unless invited.",
+  "Speak quietly and silence phones in prayer spaces.",
+  "Ask permission before photographing monks, worshippers, rituals or private ceremonies.",
+  "Never climb on chortens, prayer walls or sacred structures.",
+  "Follow a guide's directions where access is restricted.",
+  "Do not assume that a monastery offers meditation sessions or private audiences; these require explicit permission."
+ ],
+ "food": [
+  {
+   "name": "Ema datshi",
+   "text": "Chilli and cheese dish often described as Bhutan's national dish",
+   "with": "Chillies, local cheese, onion and other ingredients depending on household recipe"
+  },
+  {
+   "name": "Kewa datshi",
+   "text": "Potato and cheese dish",
+   "with": "Potatoes, cheese, chilli and seasoning"
+  },
+  {
+   "name": "Shamu datshi",
+   "text": "Mushroom and cheese dish",
+   "with": "Mushrooms, cheese and chilli"
+  },
+  {
+   "name": "Shakam paa",
+   "text": "Dried beef cooked with chilli and often radish",
+   "with": "Dried beef, chilli, radish; recipes vary"
+  },
+  {
+   "name": "Phaksha paa",
+   "text": "Pork cooked with chilli and other ingredients",
+   "with": "Pork, dried chilli, radish or greens depending on recipe"
+  },
+  {
+   "name": "Jasha maru",
+   "text": "Spiced chicken stew",
+   "with": "Chicken, onion, tomato, ginger, garlic and chilli"
+  },
+  {
+   "name": "Red rice",
+   "text": "Nutty, semi-milled rice grown in Bhutan",
+   "with": "Common accompaniment to curries and datshi"
+  },
+  {
+   "name": "Buckwheat dishes",
+   "text": "Regional noodles, pancakes and other foods",
+   "with": "Particularly associated with highland areas such as Bumthang and Haa"
+  },
+  {
+   "name": "Momos",
+   "text": "Dumplings with meat or vegetable fillings",
+   "with": "Popular across the Himalayan region; fillings vary"
+  },
+  {
+   "name": "Suja",
+   "text": "Traditional butter tea",
+   "with": "Tea, butter and salt; taste differs from sweet tea"
+  },
+  {
+   "name": "Ara",
+   "text": "Traditional distilled alcoholic drink",
+   "with": "Made from grains or other local ingredients; availability and preparation vary"
+  }
+ ],
+ "festivals": [
+  {
+   "name": "Punakha Tshechu",
+   "place": "Punakha Dzong",
+   "when": "16–18 February 2027 (operator calendar reference)",
+   "text": "Religious dances and local devotion"
+  },
+  {
+   "name": "Paro Tshechu",
+   "place": "Rinpung Dzong / Paro festival ground",
+   "when": "18–22 March 2027 (tentative official tourism calendar)",
+   "text": "One of Bhutan's best-known annual festivals; includes the unveiling of a large religious thongdrel on the final day when scheduled"
+  },
+  {
+   "name": "Thimphu Tshechu",
+   "place": "Thimphu",
+   "when": "10–12 October 2027 (operator calendar reference)",
+   "text": "Major capital festival with mask dances and community gathering"
+  },
+  {
+   "name": "Wangdue Tshechu",
+   "place": "Wangdue Phodrang",
+   "when": "October 2027; check local final programme",
+   "text": "Regional religious celebration"
+  },
+  {
+   "name": "Jambay Lhakhang Drup",
+   "place": "Bumthang",
+   "when": "Usually autumn; annual dates vary",
+   "text": "Sacred dances and local religious traditions"
+  },
+  {
+   "name": "Ura Yakchoe",
+   "place": "Ura, Bumthang",
+   "when": "Usually spring; 2027 tentative listing 18–22 April",
+   "text": "Festival associated with a revered relic and local tradition"
+  },
+  {
+   "name": "Black-necked Crane Festival",
+   "place": "Gangtey, Phobjikha",
+   "when": "11 November 2027 (operator calendar reference)",
+   "text": "Conservation awareness and celebration of the cranes' seasonal arrival"
+  },
+  {
+   "name": "Royal Highland Festival",
+   "place": "Laya, Gasa",
+   "when": "23–24 October 2027 (operator calendar reference)",
+   "text": "Highland culture, livestock and community traditions"
+  },
+  {
+   "name": "Druk Wangyel Tshechu",
+   "place": "Dochula Pass",
+   "when": "13 December 2027 (operator calendar reference)",
+   "text": "Festival honouring the service of Bhutan's armed forces and national history"
+  }
+ ],
+ "festivalEtiquette": [
+  "Arrive early and follow organiser/guide instructions.",
+  "Wear modest clothing and avoid blocking processions.",
+  "Ask whether photography is allowed; flash may be inappropriate or prohibited.",
+  "Do not enter restricted areas or interrupt dancers and monks.",
+  "Remember that festivals are religious events for local communities, not performances staged solely for visitors."
+ ],
+ "seasons": [
+  {
+   "name": "Spring (March–May)",
+   "conditions": "Mild conditions in many valleys; flowers and rhododendrons in season",
+   "good": "Culture, photography, trekking in suitable routes, Paro Tshechu",
+   "consider": "Festival accommodation can book early; high passes may retain snow"
+  },
+  {
+   "name": "Summer / monsoon (June–August)",
+   "conditions": "Warmer, wetter conditions; cloud and rain can affect visibility and roads",
+   "good": "Lush landscapes, quieter travel periods, selected low-altitude experiences",
+   "consider": "Landslides, road delays, leeches and reduced mountain visibility possible"
+  },
+  {
+   "name": "Autumn (September–November)",
+   "conditions": "Often clear skies and comfortable daytime conditions",
+   "good": "Trekking, mountain views, festivals, photography",
+   "consider": "Popular travel season; reserve hotels and guides early"
+  },
+  {
+   "name": "Winter (December–February)",
+   "conditions": "Cold nights, clearer days in many valleys; snow possible at high altitude",
+   "good": "Cultural touring, lower valleys, birdwatching in Phobjikha",
+   "consider": "Cold at night, high-pass snow and some trekking constraints"
+  }
+ ],
+ "money": [
+  "Bhutan's currency is the Ngultrum (Nu.). The Indian Rupee is also used in many everyday transactions, subject to current rules and denominations.",
+  "The Ngultrum is pegged at par with the Indian Rupee; travellers should check current exchange arrangements with banks or authorised providers.",
+  "Cash remains useful, especially outside larger towns and for small purchases.",
+  "Card acceptance and digital payment availability vary by merchant and location. Do not assume every rural shop, taxi or small business accepts international cards.",
+  "Notify your bank before travel and confirm foreign transaction fees and ATM access.",
+  "Keep small notes for markets, tips and minor purchases. Avoid carrying more cash than needed."
+ ],
+ "connectivity": [
+  "Mobile coverage is generally strongest in towns and along major roads; remote valleys and trekking routes may have limited or no signal.",
+  "Visitors can check current tourist SIM/eSIM options and registration requirements with Bhutanese telecom providers or the airport/authorised outlets.",
+  "Hotel Wi-Fi is available in many properties but speed and reliability vary.",
+  "Download offline maps, hotel contacts, travel documents and important phone numbers before entering remote areas.",
+  "Do not rely on mobile data for emergency communication in high mountains."
+ ],
+ "around": [
+  {
+   "title": "Private vehicle and driver",
+   "text": "A vehicle with driver is a common way to travel between destinations. Official tourism guidance says self-drive vehicle hire is not available to visitors. A licensed guide is required under current tourism rules for travel beyond applicable border-area exceptions.",
+   "items": []
+  },
+  {
+   "title": "Domestic flights",
+   "text": "Domestic flights can shorten long journeys to Bumthang, Gelephu or Yonphula when operating. Schedules are limited and weather-sensitive. Keep buffer time before international departures.",
+   "items": []
+  },
+  {
+   "title": "Walking and trekking",
+   "text": "Day hikes and treks range from gentle valley walks to demanding high-altitude expeditions. Use appropriate footwear, acclimatise and follow the guide's advice. Treks must be organised through an accredited operator or guide, with permits and safety arrangements where required.",
+   "items": []
+  },
+  {
+   "title": "Road travel planning",
+   "text": "Mountain roads are winding; motion sickness medication may help some travellers. Avoid planning long drives immediately before international flights. Roadworks, weather and landslides can cause delays. Seat belts should be used wherever fitted. Confirm child seats in advance; availability may be limited.",
+   "items": [
+    "Mountain roads are winding; motion sickness medication may help some travellers.",
+    "Avoid planning long drives immediately before international flights.",
+    "Roadworks, weather and landslides can cause delays.",
+    "Seat belts should be used wherever fitted.",
+    "Confirm child seats in advance; availability may be limited."
+   ]
+  }
+ ],
+ "health": [
+  "Allow time to acclimatise, especially before strenuous hiking.",
+  "Increase exertion gradually and stay hydrated.",
+  "Recognise altitude-sickness symptoms such as headache, nausea, dizziness, unusual fatigue and breathlessness. Symptoms can become serious; descend and seek medical advice if they worsen.",
+  "Do not trek when unwell or ignore a guide's safety recommendation.",
+  "Carry personal medication and a basic first-aid kit.",
+  "Use travel insurance that covers medical treatment and evacuation; high-altitude trekking may require a specific policy extension.",
+  "Weather can change quickly. Carry layers, rain protection and sun protection.",
+  "Follow river-activity safety instructions and wear the supplied safety equipment."
+ ],
+ "packing": [
+  {
+   "title": "Clothing",
+   "text": "Layered clothing, including warm mid-layer and insulated jacket. Comfortable walking shoes with grip; broken-in hiking boots for treks. Waterproof jacket and trousers in wet seasons. Modest clothing for temples and dzongs (shoulders and knees covered). Warm hat, gloves and socks for high-altitude or winter travel.",
+   "items": [
+    "Layered clothing, including warm mid-layer and insulated jacket.",
+    "Comfortable walking shoes with grip; broken-in hiking boots for treks.",
+    "Waterproof jacket and trousers in wet seasons.",
+    "Modest clothing for temples and dzongs (shoulders and knees covered).",
+    "Warm hat, gloves and socks for high-altitude or winter travel."
+   ]
+  },
+  {
+   "title": "Practical items",
+   "text": "For multi-day trekking, request the operator's detailed gear list. Do not assume that sleeping bags, trekking poles or technical equipment are supplied.",
+   "items": [
+    "Passport, visa/permit and printed/digital travel documents.",
+    "Travel insurance details and emergency contacts.",
+    "Prescription medication and personal first-aid supplies.",
+    "Sunscreen, sunglasses and reusable water bottle.",
+    "Small daypack, headlamp and power bank.",
+    "Cash in small denominations.",
+    "Camera/binoculars where appropriate; spare batteries.",
+    "Reusable bag and any personal hygiene items."
+   ]
+  }
+ ],
+ "responsible": [
+  {
+   "title": "Respect religious sites",
+   "text": "Dress modestly, follow instructions, remove shoes when asked and avoid interrupting worship. Ask before photographing people or ceremonies.",
+   "items": []
+  },
+  {
+   "title": "Support local communities",
+   "text": "Choose approved local operators, guides, accommodation and artisans. Pay fair prices for craftwork and hosted experiences. Ask before entering private property.",
+   "items": []
+  },
+  {
+   "title": "Protect the environment",
+   "text": "Carry out litter, reduce single-use plastic, conserve water and energy, and stay on marked trails. Do not collect plants, stones or wildlife products from protected areas.",
+   "items": []
+  },
+  {
+   "title": "Respect wildlife",
+   "text": "Observe from a distance, never feed animals and avoid operators who promise guaranteed sightings or intrusive encounters.",
+   "items": []
+  },
+  {
+   "title": "Trek responsibly",
+   "text": "Use designated trails and campsites, follow guide instructions, manage waste properly and respect local communities along the route.",
+   "items": []
+  },
+  {
+   "title": "Photograph thoughtfully",
+   "text": "A person in traditional dress is not automatically consenting to a photograph. Ask first, especially in rural areas, monasteries and during religious ceremonies.",
+   "items": []
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is Bhutan open to tourists?",
+   "a": "Yes. Visitors can travel subject to current visa/permit, SDF, guide and entry requirements. Check official announcements before booking."
+  },
+  {
+   "q": "Do I need a visa to visit Bhutan?",
+   "a": "Most international visitors need a visa. Indian, Bangladeshi and Maldivian nationals follow separate permit or entry procedures. Confirm by nationality on the official visa site."
+  },
+  {
+   "q": "How do I apply for a Bhutan visa?",
+   "a": "Use the official online visa process or apply through an authorised operator/hotel arrangement where permitted. Prepare passport details, photograph, travel dates and payment."
+  },
+  {
+   "q": "What is the Sustainable Development Fee?",
+   "a": "It is a daily visitor fee supporting Bhutan's development, environmental conservation, cultural preservation and public services."
+  },
+  {
+   "q": "How much is the SDF?",
+   "a": "As checked on 22 December 2026, official Bhutan announcements state a 50% waiver for eligible non-Indian visitors through 31 December 2029; official pages show USD 100 per adult per night under that waiver. Indian nationals have separate rates."
+  },
+  {
+   "q": "Is the SDF included in my tour package?",
+   "a": "Ask for a separate line item or written confirmation."
+  },
+  {
+   "q": "How many days are enough for Bhutan?",
+   "a": "Five to seven days can cover a first western circuit. Ten to fourteen days allow a slower pace or central Bhutan. Eastern Bhutan generally needs considerably longer because of road distances."
+  },
+  {
+   "q": "What is the best time to visit Bhutan?",
+   "a": "Spring and autumn are popular for generally favourable weather, festivals and trekking. Winter and summer can also be rewarding depending on route and interests."
+  },
+  {
+   "q": "Can I travel independently in Bhutan?",
+   "a": "You can arrange parts of your trip independently subject to current rules, but official tourism guidance requires visitors to be accompanied by a licensed guide when travelling in Bhutan, with limited border-area exceptions. Treks require an accredited operator or guide."
+  },
+  {
+   "q": "Do I need a guide?",
+   "a": "A valid licensed guide is required for tours under current Department of Tourism guidance. Licensed trekking guides are required for treks."
+  },
+  {
+   "q": "Is Bhutan safe for tourists?",
+   "a": "Bhutan is generally considered a welcoming destination, but normal travel precautions apply. Mountain roads, altitude, weather and outdoor activities require care."
+  },
+  {
+   "q": "What currency is used in Bhutan?",
+   "a": "The Bhutanese Ngultrum (Nu.). Indian Rupees are also used in many transactions, subject to current rules."
+  },
+  {
+   "q": "Can I use credit cards?",
+   "a": "Some hotels and larger businesses accept cards, but acceptance varies. Carry cash for small purchases and remote areas."
+  },
+  {
+   "q": "Can I use ATMs?",
+   "a": "ATMs are available in larger towns, but availability and international card compatibility can vary. Do not rely on ATMs as your only source of money."
+  },
+  {
+   "q": "What is the main international airport?",
+   "a": "Paro International Airport."
+  },
+  {
+   "q": "Which airlines fly to Bhutan?",
+   "a": "Routes and schedules change. Check Drukair and Bhutan Airlines directly for current destinations and flight dates."
+  },
+  {
+   "q": "Can I enter Bhutan by road?",
+   "a": "Yes, through designated land gateways from India, subject to nationality-specific immigration procedures and current border operations."
+  },
+  {
+   "q": "What is the altitude of Tiger's Nest?",
+   "a": "The monastery is commonly cited at approximately 3,120 metres above sea level. The trail begins lower in Paro Valley and climbs steeply."
+  },
+  {
+   "q": "How difficult is the Tiger's Nest hike?",
+   "a": "It is a moderate-to-strenuous uphill hike for many visitors, with steep sections and stairs. Allow several hours and take breaks."
+  },
+  {
+   "q": "Can children visit Bhutan?",
+   "a": "Yes, families can visit. Choose age-appropriate routes and confirm child rates, SDF concessions, hotel policies and activity age limits."
+  },
+  {
+   "q": "What should I wear in Bhutan?",
+   "a": "Wear layers for changing temperatures. At temples and dzongs, choose modest clothing covering shoulders and knees."
+  },
+  {
+   "q": "Is Bhutan very cold?",
+   "a": "Conditions vary by season and altitude. Southern Bhutan can be warm while high valleys and mountain passes can be cold, especially at night and in winter."
+  },
+  {
+   "q": "Does it snow in Bhutan?",
+   "a": "Snow can fall in high-altitude areas and mountain passes, especially in winter, but conditions vary year to year."
+  },
+  {
+   "q": "Can I see the Himalayas?",
+   "a": "Mountain views are possible from selected passes and valleys in clear weather. Visibility is never guaranteed."
+  },
+  {
+   "q": "When can I see black-necked cranes?",
+   "a": "They winter in places including Phobjikha and Bumdeling, generally arriving in autumn and departing toward spring. Exact dates vary by year."
+  },
+  {
+   "q": "Are festival dates the same every year?",
+   "a": "No. Many festivals follow lunar calendars and dates shift. Confirm the current annual calendar before booking."
+  },
+  {
+   "q": "Can I attend a Tshechu?",
+   "a": "Visitors can attend public festival events when permitted. Follow local instructions, dress respectfully and ask before photographing."
+  },
+  {
+   "q": "Is photography allowed in monasteries?",
+   "a": "Rules vary. Photography may be prohibited inside temples or during ceremonies. Follow posted signs and your guide's advice."
+  },
+  {
+   "q": "Is Bhutan suitable for trekking beginners?",
+   "a": "Some shorter routes may suit fit beginners, but high-altitude treks require preparation. Choose a route based on fitness, altitude experience and guide advice."
+  },
+  {
+   "q": "Can I trek without a guide?",
+   "a": "No. Official tourism guidance says treks must be undertaken with an accredited tour operator or guide, and a licensed trekking guide is required."
+  },
+  {
+   "q": "What is the hardest trek in Bhutan?",
+   "a": "The Snowman Trek is widely regarded as an extremely demanding high-altitude expedition. It is suitable only for experienced, well-prepared trekkers with specialist support."
+  },
+  {
+   "q": "Is travel insurance necessary?",
+   "a": "It is strongly recommended. Ensure it covers medical care, trip disruption and evacuation; high-altitude trekking may require special cover."
+  },
+  {
+   "q": "Is tap water safe to drink?",
+   "a": "Do not assume untreated tap or stream water is safe. Use properly treated, boiled or sealed drinking water and follow local accommodation guidance."
+  },
+  {
+   "q": "What food should I try?",
+   "a": "Try ema datshi, kewa datshi, red rice, phaksha paa, shakam paa, jasha maru, buckwheat dishes and suja. Ask for a milder preparation if needed."
+  },
+  {
+   "q": "Is Bhutanese food spicy?",
+   "a": "Many traditional dishes use substantial chilli. Ask the restaurant or host for a mild version if you prefer less heat."
+  },
+  {
+   "q": "Are vegetarian meals available?",
+   "a": "Yes, but explain dietary needs clearly. Ask about stock, sauces and cooking methods if you have strict dietary requirements."
+  },
+  {
+   "q": "Can I buy local handicrafts?",
+   "a": "Yes. Look for textiles, weaving, woodwork, painting, handmade paper and other locally produced crafts. Ask about provenance and support genuine artisans."
+  },
+  {
+   "q": "Is bargaining expected?",
+   "a": "Be respectful and avoid aggressive bargaining with individual artisans."
+  },
+  {
+   "q": "Can I visit a Bhutanese farmhouse?",
+   "a": "Some farmhouses host visitors for meals, cultural encounters or accommodation. Arrange the visit with the host or an approved tourism provider."
+  },
+  {
+   "q": "Are homestays available?",
+   "a": "Yes, but use currently approved/certified providers and confirm facilities, meals, heating and bathroom arrangements."
+  },
+  {
+   "q": "Is there mobile coverage everywhere?",
+   "a": "No. Coverage is generally better in towns and along main roads and can be limited in remote valleys and trekking areas."
+  },
+  {
+   "q": "Can I buy a local SIM card?",
+   "a": "Tourist SIM options may be available through local providers and authorised outlets. Check current registration rules and plans."
+  },
+  {
+   "q": "Can I rent a self-drive car?",
+   "a": "Official Bhutan tourism guidance says self-drive vehicle hire is not available to visitors. Arrange a vehicle with driver through an approved provider."
+  },
+  {
+   "q": "Are domestic flights reliable?",
+   "a": "They are useful but weather-sensitive and schedules may be limited. Keep a buffer before international connections."
+  },
+  {
+   "q": "What should I know before visiting Gelephu Mindfulness City?",
+   "a": "GMC is an emerging national development initiative. Check official information about which sites, events or facilities are open to visitors; do not assume planned infrastructure is already operational as a tourist attraction."
+  }
+ ]
+}

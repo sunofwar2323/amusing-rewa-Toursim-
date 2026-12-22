@@ -1,0 +1,2794 @@
+[
+ {
+  "number": 1,
+  "name": "Three-Day Bhutan Escape",
+  "category": "Short getaway / classic",
+  "durationText": "3 days, 2 nights",
+  "route": "Paro–Thimphu–Paro",
+  "overview": "A compact introduction for travellers with limited time. It prioritises the capital's cultural landmarks and the Paro Valley; the Tiger's Nest hike is optional only if flight times and fitness allow.",
+  "highlights": [
+   "Paro Valley",
+   "Rinpung Dzong exterior/courtyard subject to access",
+   "Thimphu city",
+   "Buddha Dordenma",
+   "Local market and Bhutanese meal"
+  ],
+  "difficulty": "",
+  "season": "Spring and autumn are comfortable; year-round subject to weather.",
+  "requirements": "",
+  "places": [
+   "paro",
+   "thimphu"
+  ],
+  "days": [
+   {
+    "from": 1,
+    "to": 1,
+    "title": "Arrive in Paro and drive to Thimphu",
+    "text": "Meet guide and driver; transfer to Thimphu (allow roughly 1–1.5 hours depending on traffic/stops). Afternoon Buddha Dordenma and Memorial Chorten; evening orientation and dinner.",
+    "overnight": "Thimphu",
+    "place": "thimphu",
+    "stops": [
+     {
+      "name": "National Memorial Chorten",
+      "text": "Completed in 1974 in memory of the Third King. Throughout the day, residents walk clockwise around the white chorten in prayer.",
+      "destination": "thimphu"
+     },
+     {
+      "name": "Buddha Dordenma",
+      "text": "A giant seated Buddha Shakyamuni statue on a ridge above the southern end of the valley, with wide views over the city.",
+      "destination": "thimphu"
+     }
+    ]
+   },
+   {
+    "from": 2,
+    "to": 2,
+    "title": "Thimphu and Paro",
+    "text": "Visit Tashichho Dzong when open to visitors, National Memorial Chorten, a craft or textile venue and a local market according to opening days. Return to Paro in the afternoon; visit Rinpung Dzong area.",
+    "overnight": "Paro",
+    "place": "paro",
+    "stops": [
+     {
+      "name": "Rinpung Dzong",
+      "text": "Built in the 17th century under Zhabdrung Ngawang Namgyal, the “fortress on a heap of jewels” houses Paro’s district administration and monastic body. Its courtyard hosts the annual Paro Tshechu.",
+      "destination": "paro"
+     },
+     {
+      "name": "Tashichho Dzong",
+      "text": "The seat of Bhutan’s government and the summer home of the Central Monk Body, set among lawns beside the Wang Chhu.",
+      "destination": "thimphu"
+     }
+    ]
+   },
+   {
+    "from": 3,
+    "to": 3,
+    "title": "Departure",
+    "text": "Optional short Paro-town or Kyichu Lhakhang visit if flight schedule permits; airport transfer.",
+    "overnight": null,
+    "place": "paro",
+    "stops": [
+     {
+      "name": "Kyichu Lhakhang",
+      "text": "Among the oldest temples in Bhutan, and still an active place of worship visited by local families.",
+      "destination": "paro"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "number": 2,
+  "name": "Four-Day Paro & Thimphu Discovery",
+  "category": "Classic / cultural",
+  "durationText": "4 days, 3 nights",
+  "route": "Paro–Thimphu–Paro",
+  "overview": "A first-time visitor's introduction to Bhutan's capital, Buddhist heritage and Paro Valley.",
+  "highlights": [
+   "Tiger's Nest hike",
+   "Buddha Dordenma",
+   "Memorial Chorten",
+   "Rinpung Dzong",
+   "Kyichu Lhakhang",
+   "Local crafts"
+  ],
+  "difficulty": "easy to moderate.",
+  "season": "Spring/autumn; winter can offer clear skies but colder conditions.",
+  "requirements": "",
+  "places": [
+   "paro",
+   "thimphu"
+  ],
+  "days": [
+   {
+    "from": 1,
+    "to": 1,
+    "title": "Arrive in Paro",
+    "text": "Meet guide, transfer to Thimphu; afternoon Buddha Dordenma and a gentle city walk.",
+    "overnight": "Thimphu",
+    "place": "thimphu",
+    "stops": [
+     {
+      "name": "Buddha Dordenma",
+      "text": "A giant seated Buddha Shakyamuni statue on a ridge above the southern end of the valley, with wide views over the city.",
+      "destination": "thimphu"
+     }
+    ]
+   },
+   {
+    "from": 2,
+    "to": 2,
+    "title": "Thimphu heritage day",
+    "text": "Memorial Chorten, Tashichho Dzong (opening/access permitting), Folk Heritage Museum or Textile Museum, craft centre and market.",
+    "overnight": "Thimphu",
+    "place": "thimphu",
+    "stops": [
+     {
+      "name": "Tashichho Dzong",
+      "text": "The seat of Bhutan’s government and the summer home of the Central Monk Body, set among lawns beside the Wang Chhu.",
+      "destination": "thimphu"
+     },
+     {
+      "name": "National Memorial Chorten",
+      "text": "Completed in 1974 in memory of the Third King. Throughout the day, residents walk clockwise around the white chorten in prayer.",
+      "destination": "thimphu"
+     }
+    ]
+   },
+   {
+    "from": 3,
+    "to": 3,
+    "title": "Drive to Paro",
+    "text": "Visit Kyichu Lhakhang and Rinpung Dzong; prepare for the hike.",
+    "overnight": "Paro",
+    "place": "paro",
+    "stops": [
+     {
+      "name": "Rinpung Dzong",
+      "text": "Built in the 17th century under Zhabdrung Ngawang Namgyal, the “fortress on a heap of jewels” houses Paro’s district administration and monastic body. Its courtyard hosts the annual Paro Tshechu.",
+      "destination": "paro"
+     },
+     {
+      "name": "Kyichu Lhakhang",
+      "text": "Among the oldest temples in Bhutan, and still an active place of worship visited by local families.",
+      "destination": "paro"
+     }
+    ]
+   },
+   {
+    "from": 4,
+    "to": 4,
+    "title": "Early Tiger's Nest hike",
+    "text": "Allow most of the day; steep ascent and altitude. Return to Paro and depart only if flight timing allows; otherwise add a night.",
+    "overnight": null,
+    "place": "paro",
+    "stops": [
+     {
+      "name": "Taktsang Monastery",
+      "text": "Bhutan’s best-known monastery clings to a sheer cliff high above the valley floor. It was built in 1692 around a cave associated with Guru Rinpoche, badly damaged by fire in 1998 and later restored. Reached on foot by a steep forest trail.",
+      "destination": "paro"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "number": 3,
+  "name": "Five-Day Western Bhutan Highlights",
+  "category": "Cultural / classic",
+  "durationText": "5 days, 4 nights",
+  "route": "Paro–Thimphu–Punakha–Paro",
+  "overview": "Adds the Punakha valley to the classic western circuit.",
+  "highlights": [],
+  "difficulty": "moderate driving and one strenuous hike.",
+  "season": "",
+  "requirements": "",
+  "places": [
+   "paro",
+   "thimphu",
+   "punakha"
+  ],
+  "days": [
+   {
+    "from": 1,
+    "to": 1,
+    "title": "Arrive in Paro",
+    "text": "Transfer to Thimphu; Buddha Dordenma and evening walk.",
+    "overnight": "Thimphu",
+    "place": "thimphu",
+    "stops": [
+     {
+      "name": "Buddha Dordenma",
+      "text": "A giant seated Buddha Shakyamuni statue on a ridge above the southern end of the valley, with wide views over the city.",
+      "destination": "thimphu"
+     }
+    ]
+   },
+   {
+    "from": 2,
+    "to": 2,
+    "title": "Thimphu museums",
+    "text": "Memorial Chorten, Tashichho Dzong subject to opening, and crafts.",
+    "overnight": "Thimphu",
+    "place": "thimphu",
+    "stops": [
+     {
+      "name": "Tashichho Dzong",
+      "text": "The seat of Bhutan’s government and the summer home of the Central Monk Body, set among lawns beside the Wang Chhu.",
+      "destination": "thimphu"
+     },
+     {
+      "name": "National Memorial Chorten",
+      "text": "Completed in 1974 in memory of the Third King. Throughout the day, residents walk clockwise around the white chorten in prayer.",
+      "destination": "thimphu"
+     }
+    ]
+   },
+   {
+    "from": 3,
+    "to": 3,
+    "title": "Cross Dochula Pass",
+    "text": "Weather permitting. Visit the pass chortens and viewpoints; descend to Punakha. Visit Punakha Dzong if open.",
+    "overnight": "Punakha",
+    "place": "punakha",
+    "stops": [
+     {
+      "name": "Punakha Dzong",
+      "text": "Built in 1637–38 at the confluence of two rivers, the dzong is the winter seat of the Je Khenpo, known for its carved woodwork and riverside setting.",
+      "destination": "punakha"
+     },
+     {
+      "name": "Dochula pass",
+      "text": "The pass on the road between Thimphu and Punakha, crowned by the 108 Druk Wangyal chortens.",
+      "destination": "punakha"
+     }
+    ]
+   },
+   {
+    "from": 4,
+    "to": 4,
+    "title": "Visit Chimi Lhakhang area",
+    "text": "Punakha suspension bridge and Khamsum Yulley Namgyal Chorten (hike). Return west to Paro if road timing permits. The standard five-day version requires an early start and careful routing.",
+    "overnight": "Punakha",
+    "place": "punakha",
+    "stops": [
+     {
+      "name": "Chimi Lhakhang",
+      "text": "A temple on a low hill among rice fields, associated with the 15th-century saint Drukpa Kunley, known as the Divine Madman.",
+      "destination": "punakha"
+     },
+     {
+      "name": "Khamsum Yulley Namgyal Chorten",
+      "text": "A tiered hilltop temple above the Mo Chhu, reached by a walk up through fields and pine forest.",
+      "destination": "punakha"
+     },
+     {
+      "name": "Punakha suspension bridge",
+      "text": "A long footbridge draped in prayer flags that spans the Pho Chhu near the dzong.",
+      "destination": "punakha"
+     }
+    ]
+   },
+   {
+    "from": 5,
+    "to": 5,
+    "title": "Tiger's Nest hike and departure only with a late flight",
+    "text": "Otherwise add a night.",
+    "overnight": null,
+    "place": "paro",
+    "stops": [
+     {
+      "name": "Taktsang Monastery",
+      "text": "Bhutan’s best-known monastery clings to a sheer cliff high above the valley floor. It was built in 1692 around a cave associated with Guru Rinpoche, badly damaged by fire in 1998 and later restored. Reached on foot by a steep forest trail.",
+      "destination": "paro"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "number": 4,
+  "name": "Six-Day Cultural Bhutan",
+  "category": "Cultural / heritage",
+  "durationText": "6 days, 5 nights",
+  "route": "Paro–Thimphu–Punakha–Paro",
+  "overview": "A balanced route through major western heritage sites, with time for a village or farmhouse experience.",
+  "highlights": [],
+  "difficulty": "Easy–moderate plus strenuous hike.",
+  "season": "",
+  "requirements": "",
+  "places": [
+   "paro",
+   "thimphu",
+   "punakha"
+  ],
+  "days": [
+   {
+    "from": 1,
+    "to": 1,
+    "title": "Arrive in Paro and drive to Thimphu",
+    "text": "Buddha Dordenma.",
+    "overnight": "Thimphu",
+    "place": "thimphu",
+    "stops": [
+     {
+      "name": "Buddha Dordenma",
+      "text": "A giant seated Buddha Shakyamuni statue on a ridge above the southern end of the valley, with wide views over the city.",
+      "destination": "thimphu"
+     }
+    ]
+   },
+   {
+    "from": 2,
+    "to": 2,
+    "title": "Thimphu chorten, dzong, museums and traditional arts",
+    "text": "",
+    "overnight": "Thimphu",
+    "place": "thimphu",
+    "stops": []
+   },
+   {
+    "from": 3,
+    "to": 3,
+    "title": "Drive via Dochula to Punakha",
+    "text": "Viewpoint and Punakha Dzong.",
+    "overnight": "Punakha",
+    "place": "punakha",
+    "stops": [
+     {
+      "name": "Punakha Dzong",
+      "text": "Built in 1637–38 at the confluence of two rivers, the dzong is the winter seat of the Je Khenpo, known for its carved woodwork and riverside setting.",
+      "destination": "punakha"
+     },
+     {
+      "name": "Dochula pass",
+      "text": "The pass on the road between Thimphu and Punakha, crowned by the 108 Druk Wangyal chortens.",
+      "destination": "punakha"
+     }
+    ]
+   },
+   {
+    "from": 4,
+    "to": 4,
+    "title": "Chimi Lhakhang walk, river valley and suspension bridge",
+    "text": "Optional farmhouse meal.",
+    "overnight": "Punakha",
+    "place": "punakha",
+    "stops": [
+     {
+      "name": "Chimi Lhakhang",
+      "text": "A temple on a low hill among rice fields, associated with the 15th-century saint Drukpa Kunley, known as the Divine Madman.",
+      "destination": "punakha"
+     },
+     {
+      "name": "Punakha suspension bridge",
+      "text": "A long footbridge draped in prayer flags that spans the Pho Chhu near the dzong.",
+      "destination": "punakha"
+     }
+    ]
+   },
+   {
+    "from": 5,
+    "to": 5,
+    "title": "Return to Paro",
+    "text": "Kyichu Lhakhang and Rinpung Dzong.",
+    "overnight": "Paro",
+    "place": "paro",
+    "stops": [
+     {
+      "name": "Rinpung Dzong",
+      "text": "Built in the 17th century under Zhabdrung Ngawang Namgyal, the “fortress on a heap of jewels” houses Paro’s district administration and monastic body. Its courtyard hosts the annual Paro Tshechu.",
+      "destination": "paro"
+     },
+     {
+      "name": "Kyichu Lhakhang",
+      "text": "Among the oldest temples in Bhutan, and still an active place of worship visited by local families.",
+      "destination": "paro"
+     }
+    ]
+   },
+   {
+    "from": 6,
+    "to": 6,
+    "title": "Tiger's Nest hike",
+    "text": "Depart only if flight time allows.",
+    "overnight": null,
+    "place": "paro",
+    "stops": [
+     {
+      "name": "Taktsang Monastery",
+      "text": "Bhutan’s best-known monastery clings to a sheer cliff high above the valley floor. It was built in 1692 around a cave associated with Guru Rinpoche, badly damaged by fire in 1998 and later restored. Reached on foot by a steep forest trail.",
+      "destination": "paro"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "number": 5,
+  "name": "Seven-Day Essential Bhutan",
+  "category": "Classic / first-time",
+  "durationText": "7 days, 6 nights",
+  "route": "Paro–Thimphu–Punakha–Paro",
+  "overview": "A first-visit circuit through the best-known western valleys, combining city culture, mountain-pass scenery, riverside heritage and the Tiger's Nest hike.",
+  "highlights": [],
+  "difficulty": "",
+  "season": "",
+  "requirements": "",
+  "places": [
+   "paro",
+   "thimphu",
+   "punakha"
+  ],
+  "days": [
+   {
+    "from": 1,
+    "to": 1,
+    "title": "Arrive in Paro",
+    "text": "Transfer to Thimphu; orientation and Buddha Dordenma.",
+    "overnight": "Thimphu",
+    "place": "thimphu",
+    "stops": [
+     {
+      "name": "Buddha Dordenma",
+      "text": "A giant seated Buddha Shakyamuni statue on a ridge above the southern end of the valley, with wide views over the city.",
+      "destination": "thimphu"
+     }
+    ]
+   },
+   {
+    "from": 2,
+    "to": 2,
+    "title": "Thimphu heritage and culture",
+    "text": "Memorial Chorten, Tashichho Dzong subject to opening, museums/crafts and market.",
+    "overnight": "Thimphu",
+    "place": "thimphu",
+    "stops": [
+     {
+      "name": "Tashichho Dzong",
+      "text": "The seat of Bhutan’s government and the summer home of the Central Monk Body, set among lawns beside the Wang Chhu.",
+      "destination": "thimphu"
+     },
+     {
+      "name": "National Memorial Chorten",
+      "text": "Completed in 1974 in memory of the Third King. Throughout the day, residents walk clockwise around the white chorten in prayer.",
+      "destination": "thimphu"
+     }
+    ]
+   },
+   {
+    "from": 3,
+    "to": 3,
+    "title": "Drive over Dochula Pass to Punakha",
+    "text": "Visit Punakha Dzong and riverside area.",
+    "overnight": "Punakha",
+    "place": "punakha",
+    "stops": [
+     {
+      "name": "Punakha Dzong",
+      "text": "Built in 1637–38 at the confluence of two rivers, the dzong is the winter seat of the Je Khenpo, known for its carved woodwork and riverside setting.",
+      "destination": "punakha"
+     },
+     {
+      "name": "Dochula pass",
+      "text": "The pass on the road between Thimphu and Punakha, crowned by the 108 Druk Wangyal chortens.",
+      "destination": "punakha"
+     }
+    ]
+   },
+   {
+    "from": 4,
+    "to": 4,
+    "title": "Explore Punakha valley",
+    "text": "Chimi Lhakhang walk, suspension bridge and Khamsum Yulley Namgyal Chorten.",
+    "overnight": "Punakha",
+    "place": "punakha",
+    "stops": [
+     {
+      "name": "Chimi Lhakhang",
+      "text": "A temple on a low hill among rice fields, associated with the 15th-century saint Drukpa Kunley, known as the Divine Madman.",
+      "destination": "punakha"
+     },
+     {
+      "name": "Khamsum Yulley Namgyal Chorten",
+      "text": "A tiered hilltop temple above the Mo Chhu, reached by a walk up through fields and pine forest.",
+      "destination": "punakha"
+     },
+     {
+      "name": "Punakha suspension bridge",
+      "text": "A long footbridge draped in prayer flags that spans the Pho Chhu near the dzong.",
+      "destination": "punakha"
+     }
+    ]
+   },
+   {
+    "from": 5,
+    "to": 5,
+    "title": "Return to Paro",
+    "text": "Stop at viewpoints and selected heritage sites as time allows.",
+    "overnight": "Paro",
+    "place": "paro",
+    "stops": []
+   },
+   {
+    "from": 6,
+    "to": 6,
+    "title": "Tiger's Nest hike",
+    "text": "Afternoon rest or Paro town.",
+    "overnight": "Paro",
+    "place": "paro",
+    "stops": [
+     {
+      "name": "Taktsang Monastery",
+      "text": "Bhutan’s best-known monastery clings to a sheer cliff high above the valley floor. It was built in 1692 around a cave associated with Guru Rinpoche, badly damaged by fire in 1998 and later restored. Reached on foot by a steep forest trail.",
+      "destination": "paro"
+     }
+    ]
+   },
+   {
+    "from": 7,
+    "to": 7,
+    "title": "Departure transfer",
+    "text": "",
+    "overnight": null,
+    "place": "paro",
+    "stops": []
+   }
+  ]
+ },
+ {
+  "number": 6,
+  "name": "Eight-Day Bhutan Discovery",
+  "category": "Culture / nature",
+  "durationText": "8 days, 7 nights",
+  "route": "Paro–Thimphu–Punakha–Gangtey/Phobjikha–Paro",
+  "overview": "Extends the western route into the glacial Phobjikha Valley for nature walks and seasonal crane viewing.",
+  "highlights": [],
+  "difficulty": "",
+  "season": "",
+  "requirements": "",
+  "places": [
+   "paro",
+   "thimphu",
+   "punakha",
+   "phobjikha"
+  ],
+  "days": [
+   {
+    "from": 1,
+    "to": 1,
+    "title": "Arrive in Paro and drive to Thimphu",
+    "text": "City viewpoint.",
+    "overnight": "Thimphu",
+    "place": "thimphu",
+    "stops": []
+   },
+   {
+    "from": 2,
+    "to": 2,
+    "title": "Thimphu cultural landmarks and museums",
+    "text": "",
+    "overnight": "Thimphu",
+    "place": "thimphu",
+    "stops": []
+   },
+   {
+    "from": 3,
+    "to": 3,
+    "title": "Dochula to Punakha",
+    "text": "Dzong and riverside.",
+    "overnight": "Punakha",
+    "place": "punakha",
+    "stops": [
+     {
+      "name": "Punakha Dzong",
+      "text": "Built in 1637–38 at the confluence of two rivers, the dzong is the winter seat of the Je Khenpo, known for its carved woodwork and riverside setting.",
+      "destination": "punakha"
+     },
+     {
+      "name": "Dochula pass",
+      "text": "The pass on the road between Thimphu and Punakha, crowned by the 108 Druk Wangyal chortens.",
+      "destination": "punakha"
+     }
+    ]
+   },
+   {
+    "from": 4,
+    "to": 4,
+    "title": "Punakha valley walk, Chimi Lhakhang and suspension bridge",
+    "text": "",
+    "overnight": "Punakha",
+    "place": "punakha",
+    "stops": [
+     {
+      "name": "Chimi Lhakhang",
+      "text": "A temple on a low hill among rice fields, associated with the 15th-century saint Drukpa Kunley, known as the Divine Madman.",
+      "destination": "punakha"
+     },
+     {
+      "name": "Punakha suspension bridge",
+      "text": "A long footbridge draped in prayer flags that spans the Pho Chhu near the dzong.",
+      "destination": "punakha"
+     }
+    ]
+   },
+   {
+    "from": 5,
+    "to": 5,
+    "title": "Drive to Gangtey/Phobjikha via scenic mountain roads",
+    "text": "Check in and gentle valley walk.",
+    "overnight": "Phobjikha",
+    "place": "phobjikha",
+    "stops": []
+   },
+   {
+    "from": 6,
+    "to": 6,
+    "title": "Gangtey Monastery",
+    "text": "Nature Trail and Black-necked Crane Centre (seasonal opening and sightings not guaranteed).",
+    "overnight": "Phobjikha",
+    "place": "phobjikha",
+    "stops": [
+     {
+      "name": "Gangtey Goenpa",
+      "text": "The 17th-century monastery overlooking the valley, and the setting of the annual Black-necked Crane Festival.",
+      "destination": "phobjikha"
+     },
+     {
+      "name": "Black-necked cranes",
+      "text": "The cranes winter in the valley’s wetlands, arriving in late autumn and leaving towards the end of winter.",
+      "destination": "phobjikha"
+     }
+    ]
+   },
+   {
+    "from": 7,
+    "to": 7,
+    "title": "Return to Paro via the central-western highway",
+    "text": "Allow a full driving day and rest stops.",
+    "overnight": "Paro",
+    "place": "paro",
+    "stops": []
+   },
+   {
+    "from": 8,
+    "to": 8,
+    "title": "Tiger's Nest hike or departure",
+    "text": "For a full hike, add a ninth day or ensure a late departure.",
+    "overnight": null,
+    "place": "paro",
+    "stops": [
+     {
+      "name": "Taktsang Monastery",
+      "text": "Bhutan’s best-known monastery clings to a sheer cliff high above the valley floor. It was built in 1692 around a cave associated with Guru Rinpoche, badly damaged by fire in 1998 and later restored. Reached on foot by a steep forest trail.",
+      "destination": "paro"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "number": 7,
+  "name": "Nine-Day Western & Central Bhutan",
+  "category": "Cultural / heritage",
+  "durationText": "9 days, 8 nights",
+  "route": "Paro–Thimphu–Punakha–Trongsa–Bumthang–Paro",
+  "overview": "Adds the historical heartland of Bumthang and the royal heritage of Trongsa.",
+  "highlights": [],
+  "difficulty": "",
+  "season": "",
+  "requirements": "",
+  "places": [
+   "paro",
+   "thimphu",
+   "punakha",
+   "trongsa",
+   "bumthang"
+  ],
+  "days": [
+   {
+    "from": 1,
+    "to": 1,
+    "title": "Arrive in Paro and drive to Thimphu",
+    "text": "",
+    "overnight": "Thimphu",
+    "place": "thimphu",
+    "stops": []
+   },
+   {
+    "from": 2,
+    "to": 2,
+    "title": "Thimphu sightseeing",
+    "text": "",
+    "overnight": "Thimphu",
+    "place": "thimphu",
+    "stops": []
+   },
+   {
+    "from": 3,
+    "to": 3,
+    "title": "Dochula and Punakha Dzong",
+    "text": "",
+    "overnight": "Punakha",
+    "place": "punakha",
+    "stops": [
+     {
+      "name": "Punakha Dzong",
+      "text": "Built in 1637–38 at the confluence of two rivers, the dzong is the winter seat of the Je Khenpo, known for its carved woodwork and riverside setting.",
+      "destination": "punakha"
+     },
+     {
+      "name": "Dochula pass",
+      "text": "The pass on the road between Thimphu and Punakha, crowned by the 108 Druk Wangyal chortens.",
+      "destination": "punakha"
+     }
+    ]
+   },
+   {
+    "from": 4,
+    "to": 4,
+    "title": "Punakha valley activities",
+    "text": "",
+    "overnight": "Punakha",
+    "place": "punakha",
+    "stops": []
+   },
+   {
+    "from": 5,
+    "to": 5,
+    "title": "Drive to Trongsa via Pele La",
+    "text": "Visit Trongsa Dzong if time and access permit.",
+    "overnight": "Trongsa",
+    "place": "trongsa",
+    "stops": [
+     {
+      "name": "Trongsa Dzong",
+      "text": "A long, layered fortress above the gorge, and the ancestral seat of Bhutan’s royal family.",
+      "destination": "trongsa"
+     }
+    ]
+   },
+   {
+    "from": 6,
+    "to": 6,
+    "title": "Drive to Bumthang via Yotong La",
+    "text": "Stop in Chumey for yathra weaving.",
+    "overnight": "Bumthang",
+    "place": "bumthang",
+    "stops": []
+   },
+   {
+    "from": 7,
+    "to": 7,
+    "title": "Bumthang temples",
+    "text": "Jambay Lhakhang, Kurjey Lhakhang, Tamshing Lhakhang and Jakar Dzong; Mebar Tsho if road/time allows.",
+    "overnight": "Bumthang",
+    "place": "bumthang",
+    "stops": [
+     {
+      "name": "Jambay Lhakhang",
+      "text": "An ancient temple in the Choekhor valley and the setting of the autumn Jambay Lhakhang Drup.",
+      "destination": "bumthang"
+     },
+     {
+      "name": "Kurjey Lhakhang",
+      "text": "A temple complex built around the rock where Guru Rinpoche is said to have meditated and left the imprint of his body.",
+      "destination": "bumthang"
+     },
+     {
+      "name": "Tamshing Lhakhang",
+      "text": "Founded in 1501 by Pema Lingpa, the temple is known for its old wall paintings.",
+      "destination": "bumthang"
+     },
+     {
+      "name": "Jakar Dzong",
+      "text": "The district’s fortress on a ridge above the Choekhor valley and the town of Jakar.",
+      "destination": "bumthang"
+     }
+    ]
+   },
+   {
+    "from": 8,
+    "to": 8,
+    "title": "Begin return west",
+    "text": "Overnight as routed.",
+    "overnight": "Trongsa",
+    "place": "trongsa",
+    "stops": []
+   },
+   {
+    "from": 9,
+    "to": 9,
+    "title": "Continue to Paro and depart only if flight schedule permits",
+    "text": "",
+    "overnight": null,
+    "place": "paro",
+    "stops": []
+   }
+  ]
+ },
+ {
+  "number": 8,
+  "name": "Ten-Day Bhutan Highlights",
+  "category": "Classic / culture / nature",
+  "durationText": "10 days, 9 nights",
+  "route": "Paro–Thimphu–Punakha–Gangtey–Trongsa–Bumthang–return",
+  "overview": "",
+  "highlights": [],
+  "difficulty": "",
+  "season": "",
+  "requirements": "",
+  "places": [
+   "paro",
+   "thimphu",
+   "punakha",
+   "phobjikha",
+   "trongsa",
+   "bumthang"
+  ],
+  "days": [
+   {
+    "from": 1,
+    "to": 1,
+    "title": "Arrive in Paro and drive to Thimphu",
+    "text": "",
+    "overnight": "Thimphu",
+    "place": "thimphu",
+    "stops": []
+   },
+   {
+    "from": 2,
+    "to": 2,
+    "title": "Thimphu culture and city sites",
+    "text": "",
+    "overnight": "Thimphu",
+    "place": "thimphu",
+    "stops": []
+   },
+   {
+    "from": 3,
+    "to": 3,
+    "title": "Dochula to Punakha",
+    "text": "Dzong.",
+    "overnight": "Punakha",
+    "place": "punakha",
+    "stops": [
+     {
+      "name": "Punakha Dzong",
+      "text": "Built in 1637–38 at the confluence of two rivers, the dzong is the winter seat of the Je Khenpo, known for its carved woodwork and riverside setting.",
+      "destination": "punakha"
+     },
+     {
+      "name": "Dochula pass",
+      "text": "The pass on the road between Thimphu and Punakha, crowned by the 108 Druk Wangyal chortens.",
+      "destination": "punakha"
+     }
+    ]
+   },
+   {
+    "from": 4,
+    "to": 4,
+    "title": "Punakha valley, Chimi Lhakhang and riverside activities",
+    "text": "",
+    "overnight": "Punakha",
+    "place": "punakha",
+    "stops": [
+     {
+      "name": "Chimi Lhakhang",
+      "text": "A temple on a low hill among rice fields, associated with the 15th-century saint Drukpa Kunley, known as the Divine Madman.",
+      "destination": "punakha"
+     }
+    ]
+   },
+   {
+    "from": 5,
+    "to": 5,
+    "title": "Drive to Phobjikha",
+    "text": "Evening valley walk.",
+    "overnight": "Phobjikha",
+    "place": "phobjikha",
+    "stops": []
+   },
+   {
+    "from": 6,
+    "to": 6,
+    "title": "Gangtey Monastery",
+    "text": "Nature trail and crane interpretation centre.",
+    "overnight": "Phobjikha",
+    "place": "phobjikha",
+    "stops": [
+     {
+      "name": "Gangtey Goenpa",
+      "text": "The 17th-century monastery overlooking the valley, and the setting of the annual Black-necked Crane Festival.",
+      "destination": "phobjikha"
+     },
+     {
+      "name": "Black-necked cranes",
+      "text": "The cranes winter in the valley’s wetlands, arriving in late autumn and leaving towards the end of winter.",
+      "destination": "phobjikha"
+     }
+    ]
+   },
+   {
+    "from": 7,
+    "to": 7,
+    "title": "Drive to Trongsa",
+    "text": "Visit dzong and Ta Dzong museum subject to opening.",
+    "overnight": "Trongsa",
+    "place": "trongsa",
+    "stops": [
+     {
+      "name": "Ta Dzong",
+      "text": "The watchtower above the dzong, which once guarded it and now houses a museum.",
+      "destination": "trongsa"
+     }
+    ]
+   },
+   {
+    "from": 8,
+    "to": 8,
+    "title": "Drive to Bumthang",
+    "text": "Chumey weaving stop.",
+    "overnight": "Bumthang",
+    "place": "bumthang",
+    "stops": []
+   },
+   {
+    "from": 9,
+    "to": 9,
+    "title": "Bumthang cultural circuit",
+    "text": "",
+    "overnight": "Bumthang",
+    "place": "bumthang",
+    "stops": []
+   },
+   {
+    "from": 10,
+    "to": 10,
+    "title": "Return/transfer plan depends on flight and road schedule",
+    "text": "The overland journey to Paro is long; add nights or use a confirmed domestic flight.",
+    "overnight": null,
+    "place": "paro",
+    "stops": []
+   }
+  ]
+ },
+ {
+  "number": 9,
+  "name": "Eleven-Day Cultural Bhutan",
+  "category": "Cultural / village life",
+  "durationText": "11 days, 10 nights",
+  "route": "Western and central Bhutan",
+  "overview": "",
+  "highlights": [],
+  "difficulty": "",
+  "season": "",
+  "requirements": "",
+  "places": [
+   "paro",
+   "thimphu",
+   "punakha",
+   "phobjikha",
+   "trongsa",
+   "bumthang"
+  ],
+  "days": [
+   {
+    "from": 1,
+    "to": 1,
+    "title": "Arrival in Paro and acclimatisation",
+    "text": "",
+    "overnight": null,
+    "place": "paro",
+    "stops": []
+   },
+   {
+    "from": 2,
+    "to": 2,
+    "title": "Tiger's Nest and Paro heritage",
+    "text": "",
+    "overnight": null,
+    "place": "paro",
+    "stops": [
+     {
+      "name": "Taktsang Monastery",
+      "text": "Bhutan’s best-known monastery clings to a sheer cliff high above the valley floor. It was built in 1692 around a cave associated with Guru Rinpoche, badly damaged by fire in 1998 and later restored. Reached on foot by a steep forest trail.",
+      "destination": "paro"
+     }
+    ]
+   },
+   {
+    "from": 3,
+    "to": 3,
+    "title": "Drive to Thimphu and city walk",
+    "text": "",
+    "overnight": null,
+    "place": "thimphu",
+    "stops": []
+   },
+   {
+    "from": 4,
+    "to": 4,
+    "title": "Museums, dzong and craft encounter",
+    "text": "",
+    "overnight": null,
+    "place": "thimphu",
+    "stops": []
+   },
+   {
+    "from": 5,
+    "to": 5,
+    "title": "Dochula to Punakha",
+    "text": "",
+    "overnight": null,
+    "place": "punakha",
+    "stops": [
+     {
+      "name": "Dochula pass",
+      "text": "The pass on the road between Thimphu and Punakha, crowned by the 108 Druk Wangyal chortens.",
+      "destination": "punakha"
+     }
+    ]
+   },
+   {
+    "from": 6,
+    "to": 6,
+    "title": "Punakha valley and farmhouse/cooking experience",
+    "text": "",
+    "overnight": null,
+    "place": "punakha",
+    "stops": []
+   },
+   {
+    "from": 7,
+    "to": 7,
+    "title": "Phobjikha and Gangtey",
+    "text": "",
+    "overnight": null,
+    "place": "phobjikha",
+    "stops": []
+   },
+   {
+    "from": 8,
+    "to": 8,
+    "title": "Trongsa Dzong and museum",
+    "text": "",
+    "overnight": null,
+    "place": "trongsa",
+    "stops": [
+     {
+      "name": "Trongsa Dzong",
+      "text": "A long, layered fortress above the gorge, and the ancestral seat of Bhutan’s royal family.",
+      "destination": "trongsa"
+     }
+    ]
+   },
+   {
+    "from": 9,
+    "to": 9,
+    "title": "Bumthang temples and weaving",
+    "text": "",
+    "overnight": null,
+    "place": "bumthang",
+    "stops": []
+   },
+   {
+    "from": 10,
+    "to": 10,
+    "title": "Village walk, local food and Mebar Tsho",
+    "text": "",
+    "overnight": null,
+    "place": "bumthang",
+    "stops": []
+   },
+   {
+    "from": 11,
+    "to": 11,
+    "title": "Return/departure routing subject to confirmed flight or road schedule",
+    "text": "",
+    "overnight": null,
+    "place": "bumthang",
+    "stops": []
+   }
+  ]
+ },
+ {
+  "number": 10,
+  "name": "Twelve-Day Bhutan Cultural Exploration",
+  "category": "Culture / heritage / village",
+  "durationText": "12 days, 11 nights",
+  "route": "Paro–Thimphu–Punakha–Phobjikha–Trongsa–Bumthang–return",
+  "overview": "A slower central Bhutan journey with time for local crafts, valley walks and community-hosted experiences.",
+  "highlights": [],
+  "difficulty": "",
+  "season": "",
+  "requirements": "",
+  "places": [
+   "paro",
+   "thimphu",
+   "punakha",
+   "phobjikha",
+   "trongsa",
+   "bumthang"
+  ],
+  "days": [
+   {
+    "from": 1,
+    "to": 1,
+    "title": "Arrive in Paro, acclimatise and visit Paro town",
+    "text": "",
+    "overnight": "Paro",
+    "place": "paro",
+    "stops": []
+   },
+   {
+    "from": 2,
+    "to": 2,
+    "title": "Tiger's Nest hike",
+    "text": "",
+    "overnight": "Paro",
+    "place": "paro",
+    "stops": [
+     {
+      "name": "Taktsang Monastery",
+      "text": "Bhutan’s best-known monastery clings to a sheer cliff high above the valley floor. It was built in 1692 around a cave associated with Guru Rinpoche, badly damaged by fire in 1998 and later restored. Reached on foot by a steep forest trail.",
+      "destination": "paro"
+     }
+    ]
+   },
+   {
+    "from": 3,
+    "to": 3,
+    "title": "Kyichu Lhakhang and transfer to Thimphu",
+    "text": "",
+    "overnight": "Thimphu",
+    "place": "thimphu",
+    "stops": [
+     {
+      "name": "Kyichu Lhakhang",
+      "text": "Among the oldest temples in Bhutan, and still an active place of worship visited by local families.",
+      "destination": "paro"
+     }
+    ]
+   },
+   {
+    "from": 4,
+    "to": 4,
+    "title": "Thimphu museums, dzong, chorten and craft centre",
+    "text": "",
+    "overnight": "Thimphu",
+    "place": "thimphu",
+    "stops": []
+   },
+   {
+    "from": 5,
+    "to": 5,
+    "title": "Dochula Pass to Punakha",
+    "text": "Dzong.",
+    "overnight": "Punakha",
+    "place": "punakha",
+    "stops": [
+     {
+      "name": "Punakha Dzong",
+      "text": "Built in 1637–38 at the confluence of two rivers, the dzong is the winter seat of the Je Khenpo, known for its carved woodwork and riverside setting.",
+      "destination": "punakha"
+     },
+     {
+      "name": "Dochula pass",
+      "text": "The pass on the road between Thimphu and Punakha, crowned by the 108 Druk Wangyal chortens.",
+      "destination": "punakha"
+     }
+    ]
+   },
+   {
+    "from": 6,
+    "to": 6,
+    "title": "Punakha valley, Chimi Lhakhang, bridge and farmhouse meal",
+    "text": "",
+    "overnight": "Punakha",
+    "place": "punakha",
+    "stops": [
+     {
+      "name": "Chimi Lhakhang",
+      "text": "A temple on a low hill among rice fields, associated with the 15th-century saint Drukpa Kunley, known as the Divine Madman.",
+      "destination": "punakha"
+     }
+    ]
+   },
+   {
+    "from": 7,
+    "to": 7,
+    "title": "Drive to Phobjikha",
+    "text": "Evening village walk.",
+    "overnight": "Phobjikha",
+    "place": "phobjikha",
+    "stops": []
+   },
+   {
+    "from": 8,
+    "to": 8,
+    "title": "Gangtey Monastery and nature trail",
+    "text": "Seasonal crane interpretation.",
+    "overnight": "Phobjikha",
+    "place": "phobjikha",
+    "stops": [
+     {
+      "name": "Gangtey Goenpa",
+      "text": "The 17th-century monastery overlooking the valley, and the setting of the annual Black-necked Crane Festival.",
+      "destination": "phobjikha"
+     },
+     {
+      "name": "Black-necked cranes",
+      "text": "The cranes winter in the valley’s wetlands, arriving in late autumn and leaving towards the end of winter.",
+      "destination": "phobjikha"
+     }
+    ]
+   },
+   {
+    "from": 9,
+    "to": 9,
+    "title": "Drive to Trongsa",
+    "text": "Dzong and museum.",
+    "overnight": "Trongsa",
+    "place": "trongsa",
+    "stops": [
+     {
+      "name": "Trongsa Dzong",
+      "text": "A long, layered fortress above the gorge, and the ancestral seat of Bhutan’s royal family.",
+      "destination": "trongsa"
+     }
+    ]
+   },
+   {
+    "from": 10,
+    "to": 10,
+    "title": "Bumthang transfer and Chumey yathra",
+    "text": "",
+    "overnight": "Bumthang",
+    "place": "bumthang",
+    "stops": []
+   },
+   {
+    "from": 11,
+    "to": 11,
+    "title": "Bumthang temples, village and food experience",
+    "text": "",
+    "overnight": "Bumthang",
+    "place": "bumthang",
+    "stops": []
+   },
+   {
+    "from": 12,
+    "to": 12,
+    "title": "Return/departure transfer as a separate confirmed travel day",
+    "text": "Add a night if required.",
+    "overnight": null,
+    "place": "bumthang",
+    "stops": []
+   }
+  ]
+ },
+ {
+  "number": 11,
+  "name": "Fourteen-Day Complete Bhutan",
+  "category": "Grand cultural journey",
+  "durationText": "14 days, 13 nights",
+  "route": "Western and central Bhutan with an eastern extension only if road/flight routing is confirmed",
+  "overview": "A deeper itinerary for travellers who want more than the standard western circuit.",
+  "highlights": [],
+  "difficulty": "",
+  "season": "",
+  "requirements": "",
+  "places": [
+   "paro",
+   "thimphu",
+   "punakha",
+   "phobjikha",
+   "trongsa",
+   "bumthang"
+  ],
+  "days": [
+   {
+    "from": 1,
+    "to": 1,
+    "title": "Arrive in Paro",
+    "text": "",
+    "overnight": "Paro",
+    "place": "paro",
+    "stops": []
+   },
+   {
+    "from": 2,
+    "to": 2,
+    "title": "Tiger's Nest and Paro heritage",
+    "text": "",
+    "overnight": "Paro",
+    "place": "paro",
+    "stops": [
+     {
+      "name": "Taktsang Monastery",
+      "text": "Bhutan’s best-known monastery clings to a sheer cliff high above the valley floor. It was built in 1692 around a cave associated with Guru Rinpoche, badly damaged by fire in 1998 and later restored. Reached on foot by a steep forest trail.",
+      "destination": "paro"
+     }
+    ]
+   },
+   {
+    "from": 3,
+    "to": 3,
+    "title": "Drive to Thimphu",
+    "text": "City orientation.",
+    "overnight": "Thimphu",
+    "place": "thimphu",
+    "stops": []
+   },
+   {
+    "from": 4,
+    "to": 4,
+    "title": "Thimphu museums, dzong and craft experiences",
+    "text": "",
+    "overnight": "Thimphu",
+    "place": "thimphu",
+    "stops": []
+   },
+   {
+    "from": 5,
+    "to": 5,
+    "title": "Dochula to Punakha",
+    "text": "",
+    "overnight": "Punakha",
+    "place": "punakha",
+    "stops": [
+     {
+      "name": "Dochula pass",
+      "text": "The pass on the road between Thimphu and Punakha, crowned by the 108 Druk Wangyal chortens.",
+      "destination": "punakha"
+     }
+    ]
+   },
+   {
+    "from": 6,
+    "to": 6,
+    "title": "Punakha valley and local life",
+    "text": "",
+    "overnight": "Punakha",
+    "place": "punakha",
+    "stops": []
+   },
+   {
+    "from": 7,
+    "to": 7,
+    "title": "Phobjikha and Gangtey",
+    "text": "",
+    "overnight": "Phobjikha",
+    "place": "phobjikha",
+    "stops": []
+   },
+   {
+    "from": 8,
+    "to": 8,
+    "title": "Nature walk and village visit",
+    "text": "",
+    "overnight": "Phobjikha",
+    "place": "phobjikha",
+    "stops": []
+   },
+   {
+    "from": 9,
+    "to": 9,
+    "title": "Trongsa Dzong and Royal Heritage Museum",
+    "text": "",
+    "overnight": "Trongsa",
+    "place": "trongsa",
+    "stops": [
+     {
+      "name": "Trongsa Dzong",
+      "text": "A long, layered fortress above the gorge, and the ancestral seat of Bhutan’s royal family.",
+      "destination": "trongsa"
+     }
+    ]
+   },
+   {
+    "from": 10,
+    "to": 10,
+    "title": "Drive to Bumthang via Chumey",
+    "text": "",
+    "overnight": "Bumthang",
+    "place": "bumthang",
+    "stops": []
+   },
+   {
+    "from": 11,
+    "to": 11,
+    "title": "Bumthang temple circuit",
+    "text": "",
+    "overnight": "Bumthang",
+    "place": "bumthang",
+    "stops": []
+   },
+   {
+    "from": 12,
+    "to": 12,
+    "title": "Ura or Tang valley exploration",
+    "text": "",
+    "overnight": "Bumthang",
+    "place": "bumthang",
+    "stops": []
+   },
+   {
+    "from": 13,
+    "to": 13,
+    "title": "Return west with an overnight stop selected for safe driving",
+    "text": "",
+    "overnight": "Trongsa or Punakha",
+    "place": "trongsa",
+    "stops": []
+   },
+   {
+    "from": 14,
+    "to": 14,
+    "title": "Continue to Paro",
+    "text": "Departure only with sufficient buffer.",
+    "overnight": null,
+    "place": "paro",
+    "stops": []
+   }
+  ]
+ },
+ {
+  "number": 12,
+  "name": "Eighteen-Day Eastern Bhutan Expedition",
+  "category": "Eastern Bhutan / culture / village",
+  "durationText": "18 days, 17 nights",
+  "route": "Paro–Thimphu–Punakha–Trongsa–Bumthang–Mongar–Lhuentse–Trashigang–Trashiyangtse–Samdrup Jongkhar or reverse",
+  "overview": "A long overland journey to Bhutan's eastern valleys, renowned for distinctive dialects, textiles, remote villages and highland landscapes.",
+  "highlights": [],
+  "difficulty": "",
+  "season": "",
+  "requirements": "",
+  "places": [
+   "paro",
+   "thimphu",
+   "punakha",
+   "trongsa",
+   "bumthang",
+   "mongar",
+   "lhuentse",
+   "trashigang",
+   "trashiyangtse",
+   "samdrup-jongkhar"
+  ],
+  "days": [
+   {
+    "from": 1,
+    "to": 1,
+    "title": "Arrive in Paro",
+    "text": "",
+    "overnight": "Paro",
+    "place": "paro",
+    "stops": []
+   },
+   {
+    "from": 2,
+    "to": 2,
+    "title": "Paro heritage and Tiger's Nest",
+    "text": "",
+    "overnight": "Paro",
+    "place": "paro",
+    "stops": [
+     {
+      "name": "Taktsang Monastery",
+      "text": "Bhutan’s best-known monastery clings to a sheer cliff high above the valley floor. It was built in 1692 around a cave associated with Guru Rinpoche, badly damaged by fire in 1998 and later restored. Reached on foot by a steep forest trail.",
+      "destination": "paro"
+     }
+    ]
+   },
+   {
+    "from": 3,
+    "to": 3,
+    "title": "Thimphu transfer and city visit",
+    "text": "",
+    "overnight": "Thimphu",
+    "place": "thimphu",
+    "stops": []
+   },
+   {
+    "from": 4,
+    "to": 4,
+    "title": "Thimphu cultural sites",
+    "text": "",
+    "overnight": "Thimphu",
+    "place": "thimphu",
+    "stops": []
+   },
+   {
+    "from": 5,
+    "to": 5,
+    "title": "Dochula and Punakha",
+    "text": "",
+    "overnight": "Punakha",
+    "place": "punakha",
+    "stops": [
+     {
+      "name": "Dochula pass",
+      "text": "The pass on the road between Thimphu and Punakha, crowned by the 108 Druk Wangyal chortens.",
+      "destination": "punakha"
+     }
+    ]
+   },
+   {
+    "from": 6,
+    "to": 6,
+    "title": "Punakha valley",
+    "text": "",
+    "overnight": "Punakha",
+    "place": "punakha",
+    "stops": []
+   },
+   {
+    "from": 7,
+    "to": 7,
+    "title": "Phobjikha/Gangtey",
+    "text": "",
+    "overnight": null,
+    "place": "phobjikha",
+    "stops": []
+   },
+   {
+    "from": 8,
+    "to": 8,
+    "title": "Trongsa",
+    "text": "",
+    "overnight": "Trongsa",
+    "place": "trongsa",
+    "stops": []
+   },
+   {
+    "from": 9,
+    "to": 9,
+    "title": "Bumthang",
+    "text": "",
+    "overnight": "Bumthang",
+    "place": "bumthang",
+    "stops": []
+   },
+   {
+    "from": 10,
+    "to": 10,
+    "title": "Bumthang heritage and village experiences",
+    "text": "",
+    "overnight": "Bumthang",
+    "place": "bumthang",
+    "stops": []
+   },
+   {
+    "from": 11,
+    "to": 11,
+    "title": "Drive to Mongar",
+    "text": "",
+    "overnight": "Mongar",
+    "place": "mongar",
+    "stops": []
+   },
+   {
+    "from": 12,
+    "to": 12,
+    "title": "Lhuentse and Khoma weaving village",
+    "text": "Subject to local access.",
+    "overnight": "Lhuentse or Mongar",
+    "place": "lhuentse",
+    "stops": []
+   },
+   {
+    "from": 13,
+    "to": 13,
+    "title": "Drive to Trashigang",
+    "text": "",
+    "overnight": "Trashigang",
+    "place": "trashigang",
+    "stops": []
+   },
+   {
+    "from": 14,
+    "to": 14,
+    "title": "Trashigang Dzong and local villages",
+    "text": "",
+    "overnight": "Trashigang",
+    "place": "trashigang",
+    "stops": [
+     {
+      "name": "Trashigang Dzong",
+      "text": "The 17th-century fortress on a spur above the Drangme Chhu, and the setting of the winter Trashigang Tshechu.",
+      "destination": "trashigang"
+     }
+    ]
+   },
+   {
+    "from": 15,
+    "to": 15,
+    "title": "Trashiyangtse, Chorten Kora and Bumdeling area",
+    "text": "",
+    "overnight": "Trashiyangtse",
+    "place": "trashiyangtse",
+    "stops": [
+     {
+      "name": "Chorten Kora",
+      "text": "A large white stupa in neighbouring Trashi Yangtse, built in the 18th century and modelled on Boudhanath in Kathmandu.",
+      "destination": "trashigang"
+     }
+    ]
+   },
+   {
+    "from": 16,
+    "to": 16,
+    "title": "Optional Merak/Sakteng highland community journey only with specialist local arrangements and current access confirmation",
+    "text": "",
+    "overnight": null,
+    "place": "merak-and-sakteng",
+    "stops": []
+   },
+   {
+    "from": 17,
+    "to": 17,
+    "title": "Return toward Samdrup Jongkhar or domestic flight connection if operating",
+    "text": "",
+    "overnight": null,
+    "place": "samdrup-jongkhar",
+    "stops": []
+   },
+   {
+    "from": 18,
+    "to": 18,
+    "title": "Exit/transfer",
+    "text": "",
+    "overnight": null,
+    "place": null,
+    "stops": []
+   }
+  ]
+ },
+ {
+  "number": 13,
+  "name": "Twenty-One-Day Grand Bhutan Journey",
+  "category": "Grand circuit / culture / nature",
+  "durationText": "21 days, 20 nights",
+  "route": "Western, central, eastern and southern gateway regions, subject to access and flight schedules",
+  "overview": "A comprehensive expedition for travellers with three weeks who want the full geographical and cultural range of the country.",
+  "highlights": [],
+  "difficulty": "",
+  "season": "",
+  "requirements": "",
+  "places": [
+   "paro",
+   "thimphu",
+   "punakha",
+   "phobjikha",
+   "trongsa",
+   "bumthang",
+   "mongar",
+   "lhuentse",
+   "trashigang",
+   "trashiyangtse",
+   "samdrup-jongkhar"
+  ],
+  "days": [
+   {
+    "from": 1,
+    "to": 2,
+    "title": "Paro arrival, heritage and Tiger's Nest",
+    "text": "",
+    "overnight": null,
+    "place": "paro",
+    "stops": [
+     {
+      "name": "Taktsang Monastery",
+      "text": "Bhutan’s best-known monastery clings to a sheer cliff high above the valley floor. It was built in 1692 around a cave associated with Guru Rinpoche, badly damaged by fire in 1998 and later restored. Reached on foot by a steep forest trail.",
+      "destination": "paro"
+     }
+    ]
+   },
+   {
+    "from": 3,
+    "to": 4,
+    "title": "Thimphu",
+    "text": "",
+    "overnight": null,
+    "place": "thimphu",
+    "stops": []
+   },
+   {
+    "from": 5,
+    "to": 6,
+    "title": "Dochula/Punakha",
+    "text": "",
+    "overnight": null,
+    "place": "punakha",
+    "stops": [
+     {
+      "name": "Dochula pass",
+      "text": "The pass on the road between Thimphu and Punakha, crowned by the 108 Druk Wangyal chortens.",
+      "destination": "punakha"
+     }
+    ]
+   },
+   {
+    "from": 7,
+    "to": 8,
+    "title": "Phobjikha",
+    "text": "",
+    "overnight": null,
+    "place": "phobjikha",
+    "stops": []
+   },
+   {
+    "from": 9,
+    "to": 9,
+    "title": "Trongsa",
+    "text": "",
+    "overnight": null,
+    "place": "trongsa",
+    "stops": []
+   },
+   {
+    "from": 10,
+    "to": 11,
+    "title": "Bumthang",
+    "text": "",
+    "overnight": null,
+    "place": "bumthang",
+    "stops": []
+   },
+   {
+    "from": 12,
+    "to": 12,
+    "title": "Mongar",
+    "text": "",
+    "overnight": null,
+    "place": "mongar",
+    "stops": []
+   },
+   {
+    "from": 13,
+    "to": 13,
+    "title": "Lhuentse/Khoma",
+    "text": "",
+    "overnight": null,
+    "place": "lhuentse",
+    "stops": []
+   },
+   {
+    "from": 14,
+    "to": 15,
+    "title": "Trashigang",
+    "text": "",
+    "overnight": null,
+    "place": "trashigang",
+    "stops": []
+   },
+   {
+    "from": 16,
+    "to": 16,
+    "title": "Trashiyangtse/Bumdeling",
+    "text": "",
+    "overnight": null,
+    "place": "trashiyangtse",
+    "stops": []
+   },
+   {
+    "from": 17,
+    "to": 18,
+    "title": "Highland excursion only if authorised and feasible",
+    "text": "",
+    "overnight": null,
+    "place": "trashiyangtse",
+    "stops": []
+   },
+   {
+    "from": 19,
+    "to": 20,
+    "title": "Journey toward Samdrup Jongkhar and southern gateway",
+    "text": "",
+    "overnight": null,
+    "place": "samdrup-jongkhar",
+    "stops": []
+   },
+   {
+    "from": 21,
+    "to": 21,
+    "title": "Exit/connection",
+    "text": "Reorder to match road and flight reality.",
+    "overnight": null,
+    "place": "samdrup-jongkhar",
+    "stops": []
+   }
+  ]
+ },
+ {
+  "number": 14,
+  "name": "Seven-Day Bumdra Trek & Western Culture",
+  "category": "Trekking / culture",
+  "durationText": "7 days, 6 nights",
+  "route": "Paro–Thimphu–Punakha–Paro with Bumdra trek",
+  "overview": "",
+  "highlights": [],
+  "difficulty": "Moderate; altitude, steep sections and weather require preparation.",
+  "season": "",
+  "requirements": "",
+  "places": [
+   "paro",
+   "thimphu",
+   "punakha"
+  ],
+  "days": [
+   {
+    "from": 1,
+    "to": 1,
+    "title": "Arrive in Paro and drive to Thimphu",
+    "text": "",
+    "overnight": null,
+    "place": "thimphu",
+    "stops": []
+   },
+   {
+    "from": 2,
+    "to": 2,
+    "title": "Thimphu sightseeing",
+    "text": "",
+    "overnight": null,
+    "place": "thimphu",
+    "stops": []
+   },
+   {
+    "from": 3,
+    "to": 3,
+    "title": "Punakha via Dochula",
+    "text": "",
+    "overnight": null,
+    "place": "punakha",
+    "stops": [
+     {
+      "name": "Dochula pass",
+      "text": "The pass on the road between Thimphu and Punakha, crowned by the 108 Druk Wangyal chortens.",
+      "destination": "punakha"
+     }
+    ]
+   },
+   {
+    "from": 4,
+    "to": 4,
+    "title": "Punakha valley",
+    "text": "",
+    "overnight": null,
+    "place": "punakha",
+    "stops": []
+   },
+   {
+    "from": 5,
+    "to": 5,
+    "title": "Return to Paro and prepare",
+    "text": "",
+    "overnight": null,
+    "place": "paro",
+    "stops": []
+   },
+   {
+    "from": 6,
+    "to": 6,
+    "title": "Trek to Bumdra camp with guide and crew",
+    "text": "",
+    "overnight": null,
+    "place": "paro",
+    "stops": []
+   },
+   {
+    "from": 7,
+    "to": 7,
+    "title": "Descend toward Taktsang area and transfer/exit only if feasible",
+    "text": "",
+    "overnight": null,
+    "place": "paro",
+    "stops": [
+     {
+      "name": "Taktsang Monastery",
+      "text": "Bhutan’s best-known monastery clings to a sheer cliff high above the valley floor. It was built in 1692 around a cave associated with Guru Rinpoche, badly damaged by fire in 1998 and later restored. Reached on foot by a steep forest trail.",
+      "destination": "paro"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "number": 15,
+  "name": "Six-Day Druk Path Trek",
+  "category": "Trekking",
+  "durationText": "typically 5–6 trekking days, plus arrival/departure days",
+  "route": "Paro to Thimphu",
+  "overview": "A classic highland trail linking the Paro and Thimphu valleys, with mountain lakes, ridgelines and views of the Himalaya in clear weather.",
+  "highlights": [],
+  "difficulty": "Moderate to strenuous depending on itinerary; high point often reported a little above 4,200m.",
+  "season": "",
+  "requirements": "",
+  "places": [
+   "paro",
+   "thimphu"
+  ],
+  "days": [
+   {
+    "from": 1,
+    "to": 1,
+    "title": "Arrive in Paro and acclimatise",
+    "text": "",
+    "overnight": null,
+    "place": "paro",
+    "stops": []
+   },
+   {
+    "from": 2,
+    "to": 2,
+    "title": "Paro sightseeing and trek briefing",
+    "text": "",
+    "overnight": null,
+    "place": "paro",
+    "stops": []
+   },
+   {
+    "from": 3,
+    "to": 7,
+    "title": "Trek stages with camps at designated sites and a licensed trekking guide",
+    "text": "Final day descend toward Thimphu; add a buffer day for departure.",
+    "overnight": null,
+    "place": "thimphu",
+    "stops": []
+   }
+  ]
+ },
+ {
+  "number": 16,
+  "name": "Nine-Day Jomolhari Trek",
+  "category": "High-altitude trekking",
+  "durationText": "about 7–9 trekking days plus travel/acclimatisation",
+  "route": "Paro region, Jomolhari trail and return/alternate exit",
+  "overview": "A demanding Himalayan trek through remote valleys and high camps with views toward Mount Jomolhari.",
+  "highlights": [],
+  "difficulty": "Strenuous; high passes approach 4,900m on some route variants.",
+  "season": "",
+  "requirements": "Licensed trekking guide, route/area permits where applicable, safety and communication equipment, appropriate insurance, physical preparation and a contingency day.",
+  "places": [
+   "paro"
+  ],
+  "days": [
+   {
+    "from": 1,
+    "to": 1,
+    "title": "Arrive in Paro",
+    "text": "",
+    "overnight": null,
+    "place": "paro",
+    "stops": []
+   },
+   {
+    "from": 2,
+    "to": 2,
+    "title": "Acclimatisation and trek preparation",
+    "text": "",
+    "overnight": null,
+    "place": "paro",
+    "stops": []
+   },
+   {
+    "from": 3,
+    "to": 9,
+    "title": "Guided trail stages with designated camps",
+    "text": "Acclimatisation and weather contingencies. Final day return to Paro.",
+    "overnight": null,
+    "place": "paro",
+    "stops": []
+   }
+  ]
+ },
+ {
+  "number": 17,
+  "name": "Twenty-Five-to-Thirty-Four-Day Snowman Trek",
+  "category": "Expedition trekking",
+  "durationText": "approximately 25 days or longer",
+  "route": "remote high Himalayan trail across northern Bhutan, with itinerary dependent on route and exit",
+  "overview": "An exceptionally demanding expedition for experienced, well-prepared trekkers. It crosses remote high passes and is highly sensitive to weather, fitness, logistics and acclimatisation.",
+  "highlights": [],
+  "difficulty": "Extreme; some passes exceed 5,300m.",
+  "season": "",
+  "requirements": "",
+  "places": [],
+  "days": []
+ },
+ {
+  "number": 18,
+  "name": "Five-Day Paro Festival Journey",
+  "category": "Festival / culture",
+  "durationText": "5 days, 4 nights",
+  "route": "Paro–Thimphu–Paro",
+  "overview": "A festival-focused visit timed to the Paro Tshechu. Festival dates follow the Bhutanese calendar and must be reconfirmed annually.",
+  "highlights": [],
+  "difficulty": "",
+  "season": "",
+  "requirements": "",
+  "places": [
+   "paro",
+   "thimphu"
+  ],
+  "days": [
+   {
+    "from": 1,
+    "to": 1,
+    "title": "Arrive in Paro",
+    "text": "Orientation and festival etiquette briefing.",
+    "overnight": "Paro",
+    "place": "paro",
+    "stops": []
+   },
+   {
+    "from": 2,
+    "to": 2,
+    "title": "Attend Paro Tshechu at Rinpung Dzong/festival ground according to official programme",
+    "text": "Observe dances respectfully.",
+    "overnight": "Paro",
+    "place": "paro",
+    "stops": [
+     {
+      "name": "Rinpung Dzong",
+      "text": "Built in the 17th century under Zhabdrung Ngawang Namgyal, the “fortress on a heap of jewels” houses Paro’s district administration and monastic body. Its courtyard hosts the annual Paro Tshechu.",
+      "destination": "paro"
+     }
+    ]
+   },
+   {
+    "from": 3,
+    "to": 3,
+    "title": "Festival attendance or Paro heritage sites",
+    "text": "Programme-dependent.",
+    "overnight": "Paro",
+    "place": "paro",
+    "stops": []
+   },
+   {
+    "from": 4,
+    "to": 4,
+    "title": "Tiger's Nest hike if the schedule and fitness allow",
+    "text": "Or a slower valley/cultural day.",
+    "overnight": "Paro",
+    "place": "paro",
+    "stops": [
+     {
+      "name": "Taktsang Monastery",
+      "text": "Bhutan’s best-known monastery clings to a sheer cliff high above the valley floor. It was built in 1692 around a cave associated with Guru Rinpoche, badly damaged by fire in 1998 and later restored. Reached on foot by a steep forest trail.",
+      "destination": "paro"
+     }
+    ]
+   },
+   {
+    "from": 5,
+    "to": 5,
+    "title": "Departure",
+    "text": "",
+    "overnight": null,
+    "place": "paro",
+    "stops": []
+   }
+  ]
+ },
+ {
+  "number": 19,
+  "name": "Six-Day Thimphu Tshechu & Capital Culture",
+  "category": "Festival / culture",
+  "durationText": "6 days, 5 nights",
+  "route": "Paro–Thimphu–Paro",
+  "overview": "",
+  "highlights": [],
+  "difficulty": "",
+  "season": "",
+  "requirements": "",
+  "places": [
+   "paro",
+   "thimphu"
+  ],
+  "days": [
+   {
+    "from": 1,
+    "to": 1,
+    "title": "Arrive in Paro and drive to Thimphu",
+    "text": "",
+    "overnight": "Thimphu",
+    "place": "thimphu",
+    "stops": []
+   },
+   {
+    "from": 2,
+    "to": 2,
+    "title": "Thimphu orientation and cultural landmarks",
+    "text": "",
+    "overnight": "Thimphu",
+    "place": "thimphu",
+    "stops": []
+   },
+   {
+    "from": 3,
+    "to": 4,
+    "title": "Attend Thimphu Tshechu at the officially designated venue on confirmed festival days",
+    "text": "Include guide-led interpretation and time for respectful observation.",
+    "overnight": "Thimphu",
+    "place": "thimphu",
+    "stops": []
+   },
+   {
+    "from": 5,
+    "to": 5,
+    "title": "Drive to Paro, Kyichu Lhakhang or Paro town",
+    "text": "",
+    "overnight": "Paro",
+    "place": "paro",
+    "stops": [
+     {
+      "name": "Kyichu Lhakhang",
+      "text": "Among the oldest temples in Bhutan, and still an active place of worship visited by local families.",
+      "destination": "paro"
+     }
+    ]
+   },
+   {
+    "from": 6,
+    "to": 6,
+    "title": "Departure",
+    "text": "",
+    "overnight": null,
+    "place": "paro",
+    "stops": []
+   }
+  ]
+ },
+ {
+  "number": 20,
+  "name": "Eight-Day Bhutan Family Discovery",
+  "category": "Family",
+  "durationText": "8 days, 7 nights",
+  "route": "Paro–Thimphu–Punakha–Paro",
+  "overview": "A flexible pace with shorter visits, craft activities, gentle nature walks and optional Tiger's Nest hike for suitable ages/fitness.",
+  "highlights": [],
+  "difficulty": "",
+  "season": "",
+  "requirements": "",
+  "places": [
+   "paro",
+   "thimphu",
+   "punakha"
+  ],
+  "days": [
+   {
+    "from": 1,
+    "to": 1,
+    "title": "Arrive in Paro and drive to Thimphu",
+    "text": "Rest and easy walk.",
+    "overnight": "Thimphu",
+    "place": "thimphu",
+    "stops": []
+   },
+   {
+    "from": 2,
+    "to": 2,
+    "title": "Buddha Dordenma",
+    "text": "Chorten and child-friendly museum/craft visit.",
+    "overnight": "Thimphu",
+    "place": "thimphu",
+    "stops": [
+     {
+      "name": "Buddha Dordenma",
+      "text": "A giant seated Buddha Shakyamuni statue on a ridge above the southern end of the valley, with wide views over the city.",
+      "destination": "thimphu"
+     }
+    ]
+   },
+   {
+    "from": 3,
+    "to": 3,
+    "title": "Thimphu to Punakha via Dochula",
+    "text": "Viewpoint and picnic stop.",
+    "overnight": "Punakha",
+    "place": "punakha",
+    "stops": [
+     {
+      "name": "Dochula pass",
+      "text": "The pass on the road between Thimphu and Punakha, crowned by the 108 Druk Wangyal chortens.",
+      "destination": "punakha"
+     }
+    ]
+   },
+   {
+    "from": 4,
+    "to": 4,
+    "title": "Punakha Dzong, suspension bridge and easy riverside walk",
+    "text": "",
+    "overnight": "Punakha",
+    "place": "punakha",
+    "stops": [
+     {
+      "name": "Punakha Dzong",
+      "text": "Built in 1637–38 at the confluence of two rivers, the dzong is the winter seat of the Je Khenpo, known for its carved woodwork and riverside setting.",
+      "destination": "punakha"
+     },
+     {
+      "name": "Punakha suspension bridge",
+      "text": "A long footbridge draped in prayer flags that spans the Pho Chhu near the dzong.",
+      "destination": "punakha"
+     }
+    ]
+   },
+   {
+    "from": 5,
+    "to": 5,
+    "title": "Farmhouse visit or cooking demonstration",
+    "text": "Return toward Paro.",
+    "overnight": "Paro",
+    "place": "paro",
+    "stops": []
+   },
+   {
+    "from": 6,
+    "to": 6,
+    "title": "Optional Tiger's Nest hike for fit participants",
+    "text": "Alternative Paro valley activity for others.",
+    "overnight": "Paro",
+    "place": "paro",
+    "stops": [
+     {
+      "name": "Taktsang Monastery",
+      "text": "Bhutan’s best-known monastery clings to a sheer cliff high above the valley floor. It was built in 1692 around a cave associated with Guru Rinpoche, badly damaged by fire in 1998 and later restored. Reached on foot by a steep forest trail.",
+      "destination": "paro"
+     }
+    ]
+   },
+   {
+    "from": 7,
+    "to": 7,
+    "title": "Kyichu Lhakhang, archery introduction or craft experience",
+    "text": "",
+    "overnight": "Paro",
+    "place": "paro",
+    "stops": [
+     {
+      "name": "Kyichu Lhakhang",
+      "text": "Among the oldest temples in Bhutan, and still an active place of worship visited by local families.",
+      "destination": "paro"
+     }
+    ]
+   },
+   {
+    "from": 8,
+    "to": 8,
+    "title": "Departure",
+    "text": "",
+    "overnight": null,
+    "place": "paro",
+    "stops": []
+   }
+  ]
+ },
+ {
+  "number": 21,
+  "name": "Seven-Day Bhutan Honeymoon Escape",
+  "category": "Honeymoon / luxury",
+  "durationText": "7 days, 6 nights",
+  "route": "Paro–Thimphu–Punakha–Paro",
+  "overview": "A private journey pairing signature cultural sites with quiet valley stays and optional romantic experiences.",
+  "highlights": [],
+  "difficulty": "",
+  "season": "",
+  "requirements": "",
+  "places": [
+   "paro",
+   "thimphu",
+   "punakha"
+  ],
+  "days": [
+   {
+    "from": 1,
+    "to": 1,
+    "title": "Arrive in Paro",
+    "text": "Private transfer and welcome dinner.",
+    "overnight": "Paro",
+    "place": "paro",
+    "stops": []
+   },
+   {
+    "from": 2,
+    "to": 2,
+    "title": "Paro heritage and gentle valley walk",
+    "text": "",
+    "overnight": "Paro",
+    "place": "paro",
+    "stops": []
+   },
+   {
+    "from": 3,
+    "to": 3,
+    "title": "Tiger's Nest hike or private scenic alternative",
+    "text": "Special dinner.",
+    "overnight": "Paro",
+    "place": "paro",
+    "stops": [
+     {
+      "name": "Taktsang Monastery",
+      "text": "Bhutan’s best-known monastery clings to a sheer cliff high above the valley floor. It was built in 1692 around a cave associated with Guru Rinpoche, badly damaged by fire in 1998 and later restored. Reached on foot by a steep forest trail.",
+      "destination": "paro"
+     }
+    ]
+   },
+   {
+    "from": 4,
+    "to": 4,
+    "title": "Drive via Dochula to Punakha",
+    "text": "Dzong and riverside.",
+    "overnight": "Punakha",
+    "place": "punakha",
+    "stops": [
+     {
+      "name": "Punakha Dzong",
+      "text": "Built in 1637–38 at the confluence of two rivers, the dzong is the winter seat of the Je Khenpo, known for its carved woodwork and riverside setting.",
+      "destination": "punakha"
+     },
+     {
+      "name": "Dochula pass",
+      "text": "The pass on the road between Thimphu and Punakha, crowned by the 108 Druk Wangyal chortens.",
+      "destination": "punakha"
+     }
+    ]
+   },
+   {
+    "from": 5,
+    "to": 5,
+    "title": "Private valley experience",
+    "text": "Hot-stone bath or picnic if arranged by provider.",
+    "overnight": "Punakha",
+    "place": "punakha",
+    "stops": []
+   },
+   {
+    "from": 6,
+    "to": 6,
+    "title": "Return to Paro/Thimphu with a scenic stop",
+    "text": "",
+    "overnight": null,
+    "place": "thimphu",
+    "stops": []
+   },
+   {
+    "from": 7,
+    "to": 7,
+    "title": "Departure",
+    "text": "",
+    "overnight": null,
+    "place": "thimphu",
+    "stops": []
+   }
+  ]
+ },
+ {
+  "number": 22,
+  "name": "Eight-Day Bhutan Wellness & Mindfulness Retreat",
+  "category": "Wellness / spiritual",
+  "durationText": "8 days, 7 nights",
+  "route": "Paro–Thimphu–Punakha or a retreat-led location plan",
+  "overview": "A gentle programme combining nature, guided reflection, meditation introductions, traditional wellbeing experiences and cultural context. It is not a medical treatment.",
+  "highlights": [],
+  "difficulty": "",
+  "season": "",
+  "requirements": "",
+  "places": [
+   "paro",
+   "thimphu",
+   "punakha"
+  ],
+  "days": [
+   {
+    "from": 1,
+    "to": 1,
+    "title": "Arrival and rest",
+    "text": "Orientation.",
+    "overnight": null,
+    "place": null,
+    "stops": []
+   },
+   {
+    "from": 2,
+    "to": 2,
+    "title": "Gentle walk",
+    "text": "Introduction to Bhutanese cultural values and optional meditation session.",
+    "overnight": null,
+    "place": null,
+    "stops": []
+   },
+   {
+    "from": 3,
+    "to": 3,
+    "title": "Sacred-site visit with guide and respectful interpretation",
+    "text": "",
+    "overnight": null,
+    "place": null,
+    "stops": []
+   },
+   {
+    "from": 4,
+    "to": 4,
+    "title": "Drive to Punakha",
+    "text": "Scenic stops and rest.",
+    "overnight": null,
+    "place": "punakha",
+    "stops": []
+   },
+   {
+    "from": 5,
+    "to": 5,
+    "title": "Valley walk, optional yoga/meditation and local meal",
+    "text": "",
+    "overnight": null,
+    "place": "punakha",
+    "stops": []
+   },
+   {
+    "from": 6,
+    "to": 6,
+    "title": "Traditional hot-stone bath or wellness treatment at a provider that offers it",
+    "text": "Book in advance.",
+    "overnight": null,
+    "place": "punakha",
+    "stops": []
+   },
+   {
+    "from": 7,
+    "to": 7,
+    "title": "Personal reflection, craft/farm visit or free time",
+    "text": "",
+    "overnight": null,
+    "place": "punakha",
+    "stops": []
+   },
+   {
+    "from": 8,
+    "to": 8,
+    "title": "Departure",
+    "text": "",
+    "overnight": null,
+    "place": "punakha",
+    "stops": []
+   }
+  ]
+ },
+ {
+  "number": 23,
+  "name": "Ten-Day Bhutan Birdwatching & Wildlife",
+  "category": "Wildlife / photography",
+  "durationText": "10 days, 9 nights",
+  "route": "Paro–Thimphu–Phobjikha–Bumthang or Bumdeling, with southern extension by separate routing",
+  "overview": "A specialist-led itinerary focused on habitats and responsible wildlife observation.",
+  "highlights": [],
+  "difficulty": "",
+  "season": "",
+  "requirements": "",
+  "places": [
+   "paro",
+   "thimphu",
+   "phobjikha",
+   "bumthang",
+   "trashiyangtse"
+  ],
+  "days": [
+   {
+    "from": 1,
+    "to": 1,
+    "title": "Arrive in Paro and drive to Thimphu",
+    "text": "",
+    "overnight": null,
+    "place": "thimphu",
+    "stops": []
+   },
+   {
+    "from": 2,
+    "to": 2,
+    "title": "Thimphu valley birding and orientation",
+    "text": "",
+    "overnight": null,
+    "place": "thimphu",
+    "stops": []
+   },
+   {
+    "from": 3,
+    "to": 3,
+    "title": "Drive to Punakha and lowland/river habitat stops",
+    "text": "",
+    "overnight": null,
+    "place": "punakha",
+    "stops": []
+   },
+   {
+    "from": 4,
+    "to": 4,
+    "title": "Travel to Phobjikha",
+    "text": "",
+    "overnight": null,
+    "place": "phobjikha",
+    "stops": []
+   },
+   {
+    "from": 5,
+    "to": 5,
+    "title": "Dawn birding and crane habitat interpretation in season",
+    "text": "",
+    "overnight": null,
+    "place": "phobjikha",
+    "stops": [
+     {
+      "name": "Black-necked cranes",
+      "text": "The cranes winter in the valley’s wetlands, arriving in late autumn and leaving towards the end of winter.",
+      "destination": "phobjikha"
+     }
+    ]
+   },
+   {
+    "from": 6,
+    "to": 6,
+    "title": "Drive toward Trongsa/Bumthang",
+    "text": "",
+    "overnight": null,
+    "place": "bumthang",
+    "stops": []
+   },
+   {
+    "from": 7,
+    "to": 7,
+    "title": "Bumthang habitat and valley birding",
+    "text": "",
+    "overnight": null,
+    "place": "bumthang",
+    "stops": []
+   },
+   {
+    "from": 8,
+    "to": 8,
+    "title": "Additional field day with specialist guide",
+    "text": "",
+    "overnight": null,
+    "place": "bumthang",
+    "stops": []
+   },
+   {
+    "from": 9,
+    "to": 9,
+    "title": "Return route and buffer",
+    "text": "",
+    "overnight": null,
+    "place": "bumthang",
+    "stops": []
+   },
+   {
+    "from": 10,
+    "to": 10,
+    "title": "Departure/connection",
+    "text": "",
+    "overnight": null,
+    "place": null,
+    "stops": []
+   }
+  ]
+ },
+ {
+  "number": 24,
+  "name": "Eight-Day Bhutan Cycling & Mountain Biking",
+  "category": "Cycling / adventure",
+  "durationText": "8 days, 7 nights",
+  "route": "Paro–Thimphu–Punakha–Paro or a specialist cross-country route",
+  "overview": "A supported cycling journey using road rides or selected off-road trails according to ability and conditions.",
+  "highlights": [],
+  "difficulty": "",
+  "season": "",
+  "requirements": "",
+  "places": [
+   "paro",
+   "thimphu",
+   "punakha"
+  ],
+  "days": [
+   {
+    "from": 1,
+    "to": 1,
+    "title": "Arrival, bike fitting and safety briefing",
+    "text": "",
+    "overnight": "Paro",
+    "place": "paro",
+    "stops": []
+   },
+   {
+    "from": 2,
+    "to": 2,
+    "title": "Easy Paro Valley ride",
+    "text": "",
+    "overnight": "Paro",
+    "place": "paro",
+    "stops": []
+   },
+   {
+    "from": 3,
+    "to": 3,
+    "title": "Drive to Thimphu",
+    "text": "Optional city ride and rest.",
+    "overnight": "Thimphu",
+    "place": "thimphu",
+    "stops": []
+   },
+   {
+    "from": 4,
+    "to": 4,
+    "title": "Ride a selected Thimphu valley route with support vehicle",
+    "text": "",
+    "overnight": "Thimphu",
+    "place": "thimphu",
+    "stops": []
+   },
+   {
+    "from": 5,
+    "to": 5,
+    "title": "Drive over Dochula to Punakha",
+    "text": "Optional ride section only if road safety permits.",
+    "overnight": "Punakha",
+    "place": "punakha",
+    "stops": [
+     {
+      "name": "Dochula pass",
+      "text": "The pass on the road between Thimphu and Punakha, crowned by the 108 Druk Wangyal chortens.",
+      "destination": "punakha"
+     }
+    ]
+   },
+   {
+    "from": 6,
+    "to": 6,
+    "title": "Punakha valley ride or trail session",
+    "text": "",
+    "overnight": "Punakha",
+    "place": "punakha",
+    "stops": []
+   },
+   {
+    "from": 7,
+    "to": 7,
+    "title": "Return to Paro",
+    "text": "",
+    "overnight": "Paro",
+    "place": "paro",
+    "stops": []
+   },
+   {
+    "from": 8,
+    "to": 8,
+    "title": "Departure",
+    "text": "",
+    "overnight": null,
+    "place": "paro",
+    "stops": []
+   }
+  ]
+ },
+ {
+  "number": 25,
+  "name": "Ten-Day Bhutan Motorcycle Expedition",
+  "category": "Motorcycle / adventure",
+  "durationText": "10 days, 9 nights",
+  "route": "Paro–Thimphu–Punakha–Trongsa–Bumthang–return",
+  "overview": "A guided road journey through Bhutan's mountain highways, valleys and cultural centres.",
+  "highlights": [],
+  "difficulty": "",
+  "season": "",
+  "requirements": "",
+  "places": [
+   "paro",
+   "thimphu",
+   "punakha",
+   "trongsa",
+   "bumthang"
+  ],
+  "days": [
+   {
+    "from": 1,
+    "to": 1,
+    "title": "Arrive in Paro",
+    "text": "Rest and rider briefing.",
+    "overnight": "Paro",
+    "place": "paro",
+    "stops": []
+   },
+   {
+    "from": 2,
+    "to": 2,
+    "title": "Paro valley ride and bike check",
+    "text": "",
+    "overnight": "Paro",
+    "place": "paro",
+    "stops": []
+   },
+   {
+    "from": 3,
+    "to": 3,
+    "title": "Ride to Thimphu",
+    "text": "City visit.",
+    "overnight": "Thimphu",
+    "place": "thimphu",
+    "stops": []
+   },
+   {
+    "from": 4,
+    "to": 4,
+    "title": "Ride via Dochula to Punakha",
+    "text": "",
+    "overnight": "Punakha",
+    "place": "punakha",
+    "stops": [
+     {
+      "name": "Dochula pass",
+      "text": "The pass on the road between Thimphu and Punakha, crowned by the 108 Druk Wangyal chortens.",
+      "destination": "punakha"
+     }
+    ]
+   },
+   {
+    "from": 5,
+    "to": 5,
+    "title": "Punakha valley and rest day",
+    "text": "",
+    "overnight": "Punakha",
+    "place": "punakha",
+    "stops": []
+   },
+   {
+    "from": 6,
+    "to": 6,
+    "title": "Ride to Trongsa via mountain roads",
+    "text": "",
+    "overnight": "Trongsa",
+    "place": "trongsa",
+    "stops": []
+   },
+   {
+    "from": 7,
+    "to": 7,
+    "title": "Ride to Bumthang",
+    "text": "",
+    "overnight": "Bumthang",
+    "place": "bumthang",
+    "stops": []
+   },
+   {
+    "from": 8,
+    "to": 8,
+    "title": "Bumthang sightseeing and local experience",
+    "text": "",
+    "overnight": "Bumthang",
+    "place": "bumthang",
+    "stops": []
+   },
+   {
+    "from": 9,
+    "to": 9,
+    "title": "Return leg to a safe overnight stop selected by operator",
+    "text": "",
+    "overnight": null,
+    "place": "bumthang",
+    "stops": []
+   },
+   {
+    "from": 10,
+    "to": 10,
+    "title": "Continue to Paro/transfer",
+    "text": "Departure may require an additional night.",
+    "overnight": null,
+    "place": "paro",
+    "stops": []
+   }
+  ]
+ }
+]

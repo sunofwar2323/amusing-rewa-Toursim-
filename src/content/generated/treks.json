@@ -1,0 +1,69 @@
+{
+ "treks": [
+  {
+   "slug": "druk-path",
+   "name": "Druk Path",
+   "duration": "5–6 trekking days",
+   "difficulty": "Moderate to strenuous",
+   "highPoint": 4200,
+   "highPointText": "A little over 4,200m",
+   "notes": "Paro–Thimphu ridge route; classic introductory trek"
+  },
+  {
+   "slug": "jomolhari",
+   "name": "Jomolhari",
+   "duration": "7–9 trekking days",
+   "difficulty": "Strenuous",
+   "highPoint": 4900,
+   "highPointText": "Passes approaching 4,900m",
+   "notes": "High-altitude route; acclimatisation and weather planning essential"
+  },
+  {
+   "slug": "snowman",
+   "name": "Snowman",
+   "duration": "Around 25 days or more; some products 34 days",
+   "difficulty": "Extreme",
+   "highPoint": 5300,
+   "highPointText": "Some passes above 5,300m",
+   "notes": "Remote expedition; specialist operator and strong preparation required"
+  },
+  {
+   "slug": "bumdra",
+   "name": "Bumdra",
+   "duration": "Commonly 1–2 trekking days within a longer tour",
+   "difficulty": "Moderate",
+   "highPoint": null,
+   "highPointText": "High camp above Paro",
+   "notes": "Overnight camp and descent toward Taktsang region"
+  },
+  {
+   "slug": "dagala-thousand-lakes",
+   "name": "Dagala Thousand Lakes",
+   "duration": "Around 5–6 trekking days",
+   "difficulty": "Moderate to strenuous",
+   "highPoint": 4500,
+   "highPointText": "Around 4,500m",
+   "notes": "Alpine lakes and high camps"
+  },
+  {
+   "slug": "nabji-korphu",
+   "name": "Nabji Korphu",
+   "duration": "Multi-day; route-specific",
+   "difficulty": "Moderate",
+   "highPoint": null,
+   "highPointText": "Lower altitude than northern high passes",
+   "notes": "Community and forest trek"
+  }
+ ],
+ "checklist": [
+  "Current route description with daily distance, elevation gain/loss and camp altitude.",
+  "Licensed trekking guide and operator.",
+  "Required permits for protected or restricted areas.",
+  "Safety and communication equipment.",
+  "Emergency evacuation and weather contingency plan.",
+  "Proper footwear, layered clothing, rain protection and personal medication.",
+  "Insurance that explicitly covers trekking altitude and evacuation.",
+  "Fitness and acclimatisation plan appropriate to the trek.",
+  "Waste management and campsite rules."
+ ]
+}

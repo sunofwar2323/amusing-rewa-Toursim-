@@ -1,0 +1,704 @@
+[
+ {
+  "slug": "paro",
+  "name": "Paro",
+  "region": "Western Bhutan",
+  "summary": "A broad river valley that is home to Bhutan’s only international airport, Rinpung Dzong and the cliffside Taktsang Monastery.",
+  "elevation": 2280,
+  "stay": "2–3 nights; add time for hiking and a slower valley experience.",
+  "gettingThere": "Paro International Airport; road transfer to Thimphu is commonly around 1–1.5 hours, depending on traffic and stops.",
+  "note": "",
+  "highlights": [
+   "Taktsang Monastery",
+   "Rinpung Dzong",
+   "National Museum"
+  ],
+  "history": [
+   "Paro is one of the kingdom’s oldest settled valleys, and many of its sacred places are tied to the arrival of Buddhism. Kyichu Lhakhang is traditionally attributed to the 7th-century Tibetan king Songtsen Gampo, and the cliff at Taktsang is revered as a place where Guru Rinpoche meditated in the 8th century.",
+   "In the 17th century Zhabdrung Ngawang Namgyal, who unified much of Bhutan, built Rinpung Dzong above the river. Drukgyel Dzong, at the head of the valley, was raised to commemorate victory over Tibetan forces. Together they show how Paro served as both a spiritual centre and a guarded gateway to the west."
+  ],
+  "today": [
+   "Today the valley is a patchwork of rice fields, traditional farmhouses and a small town along the Paro Chhu. Because most visitors arrive and depart through Paro International Airport, the valley often frames the first and last days of a journey.",
+   "The road west climbs over Chele La to the Haa valley, while the road east follows the river towards Thimphu."
+  ],
+  "places": [
+   {
+    "name": "Taktsang Monastery (Tiger’s Nest)",
+    "text": "Bhutan’s best-known monastery clings to a sheer cliff high above the valley floor. It was built in 1692 around a cave associated with Guru Rinpoche, badly damaged by fire in 1998 and later restored. Reached on foot by a steep forest trail."
+   },
+   {
+    "name": "Rinpung Dzong",
+    "text": "Built in the 17th century under Zhabdrung Ngawang Namgyal, the “fortress on a heap of jewels” houses Paro’s district administration and monastic body. Its courtyard hosts the annual Paro Tshechu."
+   },
+   {
+    "name": "National Museum (Ta Dzong)",
+    "text": "The round Ta Dzong watchtower above Rinpung Dzong became the National Museum of Bhutan in 1968. Its collections span Bhutanese art, ritual objects and natural history."
+   },
+   {
+    "name": "Kyichu Lhakhang",
+    "text": "Among the oldest temples in Bhutan, and still an active place of worship visited by local families."
+   },
+   {
+    "name": "Drukgyel Dzong",
+    "text": "The fortress at the head of the valley commemorates victory over Tibetan forces. It was gutted by fire in 1951 and has since been undergoing reconstruction."
+   },
+   {
+    "name": "Chele La",
+    "text": "A high road pass between Paro and Haa, strung with prayer flags. On clear days the views reach across forested ridges towards the mountains."
+   }
+  ],
+  "experiences": [
+   {
+    "name": "Walk to Taktsang",
+    "text": "A steady climb through blue pine forest to a viewpoint facing the monastery, then on to the temple itself. Allow most of a day."
+   },
+   {
+    "name": "Paro Tshechu",
+    "text": "The spring festival at Rinpung Dzong fills the courtyard with masked dances. Dates follow the lunar calendar and change each year."
+   },
+   {
+    "name": "Valley life",
+    "text": "Farmhouses, rice terraces and the small town along the river show everyday life in the west."
+   }
+  ],
+  "seasonNote": "The Paro Tshechu falls in spring. Its dates move each year, so we check them before you book flights.",
+  "detailed": true
+ },
+ {
+  "slug": "thimphu",
+  "name": "Thimphu",
+  "region": "Western Bhutan",
+  "summary": "Bhutan’s capital since 1955, where Tashichho Dzong sits beside markets, monuments and the national archery ground.",
+  "elevation": 2320,
+  "stay": "1–3 nights.",
+  "gettingThere": "Road from Paro; no self-drive rental for visitors according to official tourism guidance. Arrange transport through an approved provider.",
+  "note": "",
+  "highlights": [
+   "Tashichho Dzong",
+   "National Memorial Chorten",
+   "Buddha Dordenma"
+  ],
+  "history": [
+   "Thimphu became the capital of Bhutan in 1955, taking over the role from Punakha. Tashichho Dzong, on the west bank of the Wang Chhu, is the seat of the government and of the King’s office, and the summer residence of the Central Monk Body.",
+   "South of the city, Simtokha Dzong was built in 1629 by Zhabdrung Ngawang Namgyal and is among the oldest dzongs in the country. The National Memorial Chorten was completed in 1974 in memory of the Third King, Jigme Dorji Wangchuck."
+  ],
+  "today": [
+   "Thimphu is the country’s largest town, yet it keeps a human scale: traffic police still direct the main junction, and traditional architecture is required for new buildings.",
+   "It is a natural place to meet Bhutanese culture up close, from the weekend market to archery matches and weaving."
+  ],
+  "places": [
+   {
+    "name": "Tashichho Dzong",
+    "text": "The seat of Bhutan’s government and the summer home of the Central Monk Body, set among lawns beside the Wang Chhu."
+   },
+   {
+    "name": "National Memorial Chorten",
+    "text": "Completed in 1974 in memory of the Third King. Throughout the day, residents walk clockwise around the white chorten in prayer."
+   },
+   {
+    "name": "Buddha Dordenma",
+    "text": "A giant seated Buddha Shakyamuni statue on a ridge above the southern end of the valley, with wide views over the city."
+   },
+   {
+    "name": "Simtokha Dzong",
+    "text": "Built in 1629 by Zhabdrung Ngawang Namgyal, this compact fortress guarding the valley is one of the oldest dzongs in Bhutan."
+   },
+   {
+    "name": "Centenary Farmers Market",
+    "text": "The riverside market where farmers from across the region sell vegetables, chillies, cheese and dried goods."
+   },
+   {
+    "name": "Changlimithang Archery Ground",
+    "text": "Archery is Bhutan’s national sport, and matches here come with songs, dances and good-natured rivalry."
+   }
+  ],
+  "experiences": [
+   {
+    "name": "Archery",
+    "text": "Watch teams compete over long distances, with cheering and celebration after every hit."
+   },
+   {
+    "name": "Weaving and crafts",
+    "text": "Bhutanese textiles such as the kira are woven by hand on traditional looms."
+   },
+   {
+    "name": "Thimphu Tshechu",
+    "text": "A major autumn festival of masked dances in the courtyard of Tashichho Dzong."
+   }
+  ],
+  "seasonNote": "Autumn brings the Thimphu Tshechu and some of the clearest weather of the year; festival dates change annually.",
+  "detailed": true
+ },
+ {
+  "slug": "punakha",
+  "name": "Punakha",
+  "region": "Western Bhutan",
+  "summary": "A warm, low valley where Punakha Dzong stands at the meeting of the Pho Chhu and Mo Chhu rivers.",
+  "elevation": 1250,
+  "stay": "1–2 nights.",
+  "gettingThere": "Usually reached from Thimphu over Dochula Pass; driving time varies with weather, traffic and stops.",
+  "note": "",
+  "highlights": [
+   "Punakha Dzong",
+   "Chimi Lhakhang",
+   "Dochula pass"
+  ],
+  "history": [
+   "Punakha served as Bhutan’s capital until 1955. Punakha Dzong was built in 1637–38 by Zhabdrung Ngawang Namgyal and remains the winter residence of the Je Khenpo and the Central Monk Body.",
+   "In 1907 the dzong hosted the coronation of Ugyen Wangchuck, the first King of Bhutan, a defining moment in the kingdom’s history."
+  ],
+  "today": [
+   "Lower and warmer than Thimphu, the valley is known for rice fields and mild winters. The road from Thimphu crosses Dochula, where 108 chortens stand on the pass.",
+   "Footpaths lead through the fields to village temples and across long suspension bridges over the rivers."
+  ],
+  "places": [
+   {
+    "name": "Punakha Dzong",
+    "text": "Built in 1637–38 at the confluence of two rivers, the dzong is the winter seat of the Je Khenpo, known for its carved woodwork and riverside setting."
+   },
+   {
+    "name": "Chimi Lhakhang",
+    "text": "A temple on a low hill among rice fields, associated with the 15th-century saint Drukpa Kunley, known as the Divine Madman."
+   },
+   {
+    "name": "Khamsum Yulley Namgyal Chorten",
+    "text": "A tiered hilltop temple above the Mo Chhu, reached by a walk up through fields and pine forest."
+   },
+   {
+    "name": "Punakha suspension bridge",
+    "text": "A long footbridge draped in prayer flags that spans the Pho Chhu near the dzong."
+   },
+   {
+    "name": "Dochula pass",
+    "text": "The pass on the road between Thimphu and Punakha, crowned by the 108 Druk Wangyal chortens."
+   }
+  ],
+  "experiences": [
+   {
+    "name": "Walks through the fields",
+    "text": "Easy footpaths connect farm villages, temples and viewpoints across the valley floor."
+   },
+   {
+    "name": "The rivers",
+    "text": "The Pho Chhu and Mo Chhu shape the valley; ask us which river activities are possible in your season."
+   },
+   {
+    "name": "Punakha festivals",
+    "text": "The Punakha Drubchen and Tshechu are held in late winter or early spring, following the lunar calendar."
+   }
+  ],
+  "seasonNote": "Punakha’s lower altitude makes it noticeably milder than Thimphu or Paro in winter.",
+  "detailed": true
+ },
+ {
+  "slug": "phobjikha",
+  "name": "Phobjikha",
+  "region": "Central Bhutan",
+  "summary": "A wide glacial valley on the western slopes of the Black Mountains and the winter home of black-necked cranes.",
+  "elevation": 2950,
+  "stay": "1–2 nights.",
+  "gettingThere": "Road from Punakha via mountain routes; allow several hours and confirm conditions.",
+  "note": "",
+  "highlights": [
+   "Gangtey Goenpa",
+   "Black-necked cranes",
+   "Valley trails"
+  ],
+  "history": [
+   "Gangtey Goenpa, on a ridge above the valley, was founded in the early 17th century by Pema Thinley, grandson of the treasure revealer Pema Lingpa. It is an important seat of the Nyingma tradition.",
+   "Each autumn, endangered black-necked cranes arrive from the Tibetan plateau to spend the winter in the valley’s wetlands. Their return is celebrated with the Black-necked Crane Festival in the courtyard of Gangtey Goenpa."
+  ],
+  "today": [
+   "Phobjikha is broad, open and quiet, with farmhouses on the edge of marshland and pine-covered hills around it.",
+   "Much of the valley floor is protected for the cranes, and walking trails cross the fields and forest edges."
+  ],
+  "places": [
+   {
+    "name": "Gangtey Goenpa",
+    "text": "The 17th-century monastery overlooking the valley, and the setting of the annual Black-necked Crane Festival."
+   },
+   {
+    "name": "The valley floor",
+    "text": "Wetlands and fields where farmhouses sit on the edge of open grassland, framed by forested hills."
+   },
+   {
+    "name": "Black-necked cranes",
+    "text": "The cranes winter in the valley’s wetlands, arriving in late autumn and leaving towards the end of winter."
+   }
+  ],
+  "experiences": [
+   {
+    "name": "Crane watching",
+    "text": "In winter the cranes can be seen feeding in the marshland from the valley edge."
+   },
+   {
+    "name": "Black-necked Crane Festival",
+    "text": "Held each year on 11 November at Gangtey Goenpa, with dances that celebrate the cranes’ return."
+   },
+   {
+    "name": "Valley walks",
+    "text": "Gentle trails cross the fields and forest edges around the valley."
+   }
+  ],
+  "seasonNote": "The cranes are usually present from late autumn to late winter; the festival falls on 11 November.",
+  "detailed": true
+ },
+ {
+  "slug": "haa",
+  "name": "Haa",
+  "region": "Western Bhutan",
+  "summary": "A quiet valley reached from Paro over Chele La, opened to visitors in 2002 and known for its White and Black temples.",
+  "elevation": 2685,
+  "stay": "1–2 nights.",
+  "gettingThere": "",
+  "note": "The high pass can be affected by snow, fog and road conditions. Confirm route before departure.",
+  "highlights": [
+   "Lhakhang Karpo",
+   "Lhakhang Nagpo",
+   "Chele La"
+  ],
+  "history": [
+   "Haa’s two best-known temples, Lhakhang Karpo (the White Temple) and Lhakhang Nagpo (the Black Temple), are traditionally linked to the 7th-century Tibetan king Songtsen Gampo.",
+   "The valley was opened to tourism in 2002, so it remains one of the least visited parts of western Bhutan."
+  ],
+  "today": [
+   "Haa is a narrow, high valley of farmhouses, forest and pasture close to the western border.",
+   "The drive from Paro crosses Chele La, one of the highest road passes in the country."
+  ],
+  "places": [
+   {
+    "name": "Lhakhang Karpo",
+    "text": "The White Temple, traditionally linked to Songtsen Gampo, at the heart of the valley."
+   },
+   {
+    "name": "Lhakhang Nagpo",
+    "text": "The Black Temple, a short distance from Lhakhang Karpo and part of the same tradition."
+   },
+   {
+    "name": "Chele La",
+    "text": "The high pass between Paro and Haa, with prayer flags and views over forested ridges."
+   }
+  ],
+  "experiences": [
+   {
+    "name": "Crossing Chele La",
+    "text": "The road over the pass is a journey in itself, rising through forest to open ridges."
+   },
+   {
+    "name": "Village life",
+    "text": "Haa’s farmhouses and pastures give a quiet view of rural life in the west."
+   }
+  ],
+  "seasonNote": "Chele La can see snow in winter; ask us about road conditions for your dates.",
+  "detailed": true
+ },
+ {
+  "slug": "gasa",
+  "name": "Gasa",
+  "region": "Western Bhutan",
+  "summary": "Gasa is a remote northern district known for high mountain landscapes, hot springs and access to protected areas and trekking regions.",
+  "elevation": null,
+  "stay": "2–4 nights for a focused visit; longer for trekking.",
+  "gettingThere": "Road travel is long and weather-sensitive. Some trekking and highland routes require specialist logistics and permissions.",
+  "note": "Confirm road access, accommodation, guide and emergency arrangements.",
+  "highlights": [
+   "Gasa Dzong",
+   "Hot springs",
+   "Remote villages and trekking approaches"
+  ],
+  "history": [],
+  "today": [],
+  "places": [],
+  "experiences": [],
+  "seasonNote": "",
+  "detailed": false
+ },
+ {
+  "slug": "bumthang",
+  "name": "Bumthang",
+  "region": "Central Bhutan",
+  "summary": "Four high valleys in central Bhutan — Chumey, Choekhor, Tang and Ura — with some of the kingdom’s oldest temples.",
+  "elevation": 2625,
+  "stay": "2–4 nights.",
+  "gettingThere": "Long mountain-road journey via Trongsa, or domestic flight to Bathpalathang/Bumthang when operating. Check schedules and weather.",
+  "note": "",
+  "highlights": [
+   "Jambay Lhakhang",
+   "Kurjey Lhakhang",
+   "Jakar Dzong"
+  ],
+  "history": [
+   "Bumthang is often described as Bhutan’s spiritual heartland. Jambay Lhakhang is traditionally attributed to Songtsen Gampo in the 7th century, and Kurjey Lhakhang is built around a rock that is said to carry the body imprint of Guru Rinpoche.",
+   "The treasure revealer Pema Lingpa was born in Bumthang, and in 1501 he founded Tamshing Lhakhang, whose old wall paintings survive today."
+  ],
+  "today": [
+   "The district’s valleys are higher and cooler than those of the west, with buckwheat fields, pine forests and wooden farmhouses.",
+   "The Chumey valley is known for yathra, a woven woollen textile, and Jakar is the main town."
+  ],
+  "places": [
+   {
+    "name": "Jambay Lhakhang",
+    "text": "An ancient temple in the Choekhor valley and the setting of the autumn Jambay Lhakhang Drup."
+   },
+   {
+    "name": "Kurjey Lhakhang",
+    "text": "A temple complex built around the rock where Guru Rinpoche is said to have meditated and left the imprint of his body."
+   },
+   {
+    "name": "Tamshing Lhakhang",
+    "text": "Founded in 1501 by Pema Lingpa, the temple is known for its old wall paintings."
+   },
+   {
+    "name": "Jakar Dzong",
+    "text": "The district’s fortress on a ridge above the Choekhor valley and the town of Jakar."
+   }
+  ],
+  "experiences": [
+   {
+    "name": "Temple visits",
+    "text": "Several of Bhutan’s oldest temples stand within a short distance of each other in the Choekhor valley."
+   },
+   {
+    "name": "Jambay Lhakhang Drup",
+    "text": "An autumn festival at Jambay Lhakhang, with masked dances and a night-time fire ritual. Dates follow the lunar calendar."
+   },
+   {
+    "name": "Weaving in Chumey",
+    "text": "The Chumey valley is known for yathra, a brightly patterned woollen cloth."
+   }
+  ],
+  "seasonNote": "Bumthang is higher and colder than the western valleys, so winter days are crisp and nights can be very cold.",
+  "detailed": true
+ },
+ {
+  "slug": "trongsa",
+  "name": "Trongsa",
+  "region": "Central Bhutan",
+  "summary": "The geographic heart of Bhutan, where Trongsa Dzong commands the historic route between east and west.",
+  "elevation": 2255,
+  "stay": "1 night, or a longer stop for nearby trails.",
+  "gettingThere": "Road from Punakha or Bumthang via mountain passes; travel times depend on road conditions.",
+  "note": "",
+  "highlights": [
+   "Trongsa Dzong",
+   "Ta Dzong watchtower"
+  ],
+  "history": [
+   "Trongsa Dzong was founded in the 17th century and grew into the largest dzong in Bhutan. From here the Trongsa Penlop controlled the road between the eastern and western parts of the country.",
+   "The dzong is the ancestral seat of the Wangchuck dynasty: the first two Kings ruled from Trongsa, and the heir to the throne traditionally holds the title of Trongsa Penlop before becoming King."
+  ],
+  "today": [
+   "The town sits high on a ridge above the Mangde Chhu gorge, with the dzong spread along the slope below.",
+   "Above the dzong, the Ta Dzong watchtower now houses a museum."
+  ],
+  "places": [
+   {
+    "name": "Trongsa Dzong",
+    "text": "A long, layered fortress above the gorge, and the ancestral seat of Bhutan’s royal family."
+   },
+   {
+    "name": "Ta Dzong, Trongsa",
+    "text": "The watchtower above the dzong, which once guarded it and now houses a museum."
+   }
+  ],
+  "experiences": [
+   {
+    "name": "Royal history",
+    "text": "The dzong and watchtower tell the story of how the Wangchuck dynasty rose to unify the country."
+   },
+   {
+    "name": "The road east and west",
+    "text": "Trongsa is the meeting point of journeys between western, central and eastern Bhutan."
+   }
+  ],
+  "seasonNote": "",
+  "detailed": true
+ },
+ {
+  "slug": "zhemgang",
+  "name": "Zhemgang",
+  "region": "Central Bhutan",
+  "summary": "Zhemgang is a forest-rich central-southern district with important biodiversity and communities connected to the surrounding landscape.",
+  "elevation": null,
+  "stay": "2–4 nights for nature-led travel.",
+  "gettingThere": "Routes can be remote and road conditions variable. Arrange specialist local guidance and confirm park rules.",
+  "note": "",
+  "highlights": [
+   "Royal Manas National Park access areas",
+   "Berti and rural cultural experiences",
+   "Forest and river landscapes"
+  ],
+  "history": [],
+  "today": [],
+  "places": [],
+  "experiences": [],
+  "seasonNote": "",
+  "detailed": false
+ },
+ {
+  "slug": "mongar",
+  "name": "Mongar",
+  "region": "Eastern Bhutan",
+  "summary": "Eastern regional centre and gateway between central and eastern Bhutan.",
+  "elevation": null,
+  "stay": "1–2 nights.",
+  "gettingThere": "",
+  "note": "Check road conditions and travel time from Bumthang/Lhuentse.",
+  "highlights": [
+   "Mongar Dzong",
+   "Town markets",
+   "Surrounding villages and scenic mountain roads"
+  ],
+  "history": [],
+  "today": [],
+  "places": [],
+  "experiences": [
+   {
+    "name": "Local food",
+    "text": ""
+   },
+   {
+    "name": "Crafts and day walks where locally arranged",
+    "text": ""
+   }
+  ],
+  "seasonNote": "",
+  "detailed": false
+ },
+ {
+  "slug": "lhuentse",
+  "name": "Lhuentse",
+  "region": "Eastern Bhutan",
+  "summary": "Remote eastern district known for rugged valleys, monasteries and fine weaving traditions.",
+  "elevation": null,
+  "stay": "1–2 nights; more for a slow cultural journey.",
+  "gettingThere": "",
+  "note": "Weaving is a skilled livelihood; pay fairly for demonstrations and purchases, and ask before photographing artisans.",
+  "highlights": [
+   "Lhuentse Dzong",
+   "Khoma village and kishuthara weaving"
+  ],
+  "history": [],
+  "today": [],
+  "places": [],
+  "experiences": [
+   {
+    "name": "Artisan-led textile interpretation and village visits with prior consent",
+    "text": ""
+   }
+  ],
+  "seasonNote": "",
+  "detailed": false
+ },
+ {
+  "slug": "trashigang",
+  "name": "Trashigang",
+  "region": "Eastern Bhutan",
+  "summary": "Eastern Bhutan’s largest district, with a 17th-century dzong above the river and routes to the highland communities of Merak and Sakteng.",
+  "elevation": null,
+  "stay": "1–2 nights, longer for highland travel.",
+  "gettingThere": "",
+  "note": "Remote highland routes require current local arrangements and confirmation of any access restrictions.",
+  "highlights": [
+   "Trashigang Dzong",
+   "Gom Kora",
+   "Chorten Kora"
+  ],
+  "history": [
+   "Trashigang Dzong was built in the mid-17th century on a spur high above the Drangme Chhu, guarding the east against invasion from Tibet.",
+   "Nearby, Gom Kora is associated with Guru Rinpoche, who is said to have meditated there. Further north in Trashi Yangtse, the great stupa of Chorten Kora was built in the 18th century and modelled on Boudhanath in Kathmandu."
+  ],
+  "today": [
+   "The east is warmer, greener and far less visited than the western valleys, with roads winding through deep river gorges.",
+   "Trashigang is the gateway to Merak and Sakteng, home of the semi-nomadic Brokpa people."
+  ],
+  "places": [
+   {
+    "name": "Trashigang Dzong",
+    "text": "The 17th-century fortress on a spur above the Drangme Chhu, and the setting of the winter Trashigang Tshechu."
+   },
+   {
+    "name": "Gom Kora",
+    "text": "A temple on the banks of the Drangme Chhu, associated with Guru Rinpoche."
+   },
+   {
+    "name": "Chorten Kora (Trashi Yangtse)",
+    "text": "A large white stupa in neighbouring Trashi Yangtse, built in the 18th century and modelled on Boudhanath in Kathmandu."
+   }
+  ],
+  "experiences": [
+   {
+    "name": "Trashigang Tshechu",
+    "text": "The winter festival fills the dzong courtyard with masked dances. Dates follow the lunar calendar."
+   },
+   {
+    "name": "The far east",
+    "text": "Long drives through gorges and terraced hills reveal a side of Bhutan few visitors see."
+   }
+  ],
+  "seasonNote": "The Trashigang Tshechu takes place in winter. Ask us for this year’s dates, as they shift with the Bhutanese calendar.",
+  "detailed": true
+ },
+ {
+  "slug": "trashiyangtse",
+  "name": "Trashiyangtse",
+  "region": "Eastern Bhutan",
+  "summary": "Eastern district with cultural heritage, forested landscapes and traditional craft.",
+  "elevation": null,
+  "stay": "1–2 nights.",
+  "gettingThere": "",
+  "note": "",
+  "highlights": [
+   "Chorten Kora",
+   "Bumdeling Wildlife Sanctuary area",
+   "Traditional woodcraft and village life"
+  ],
+  "history": [],
+  "today": [],
+  "places": [],
+  "experiences": [],
+  "seasonNote": "",
+  "detailed": false
+ },
+ {
+  "slug": "samdrup-jongkhar",
+  "name": "Samdrup Jongkhar",
+  "region": "Eastern Bhutan",
+  "summary": "Southeastern border town and road gateway to India.",
+  "elevation": null,
+  "stay": "",
+  "gettingThere": "",
+  "note": "Confirm border opening times, immigration requirements and onward transport before departure.",
+  "highlights": [
+   "Border-town commerce",
+   "Local markets and access to eastern/southern routes"
+  ],
+  "history": [],
+  "today": [],
+  "places": [],
+  "experiences": [],
+  "seasonNote": "",
+  "detailed": false
+ },
+ {
+  "slug": "merak-and-sakteng",
+  "name": "Merak & Sakteng",
+  "region": "Eastern Bhutan",
+  "summary": "High-altitude eastern communities with distinctive semi-nomadic pastoral culture and local dress traditions.",
+  "elevation": null,
+  "stay": "Several days beyond the eastern gateway towns.",
+  "gettingThere": "Remote and weather-sensitive. Confirm current permits, community access, guide, accommodation and road/trek conditions.",
+  "note": "",
+  "highlights": [],
+  "history": [],
+  "today": [],
+  "places": [],
+  "experiences": [
+   {
+    "name": "Community-led cultural visits",
+    "text": ""
+   },
+   {
+    "name": "Highland landscapes and walking",
+    "text": ""
+   }
+  ],
+  "seasonNote": "",
+  "detailed": false
+ },
+ {
+  "slug": "gelephu",
+  "name": "Gelephu",
+  "region": "Southern Bhutan",
+  "summary": "Gelephu is a south-central commercial and administrative centre near the Assam border, with subtropical climate and agricultural surroundings.",
+  "elevation": null,
+  "stay": "1–3 nights for a regional visit; longer only with confirmed experiences.",
+  "gettingThere": "",
+  "note": "",
+  "highlights": [
+   "Local markets",
+   "Surrounding farmland",
+   "Regional food",
+   "River and forest landscapes",
+   "The emerging Gelephu Mindfulness City initiative"
+  ],
+  "history": [],
+  "today": [],
+  "places": [],
+  "experiences": [],
+  "seasonNote": "",
+  "detailed": false
+ },
+ {
+  "slug": "phuentsholing",
+  "name": "Phuentsholing",
+  "region": "Southern Bhutan",
+  "summary": "Major western land-entry town on the India–Bhutan border.",
+  "elevation": null,
+  "stay": "1 night for transit, or 2 nights for a local stay.",
+  "gettingThere": "",
+  "note": "Immigration and permit requirements vary by nationality; confirm the current process before travel.",
+  "highlights": [
+   "Border-town atmosphere",
+   "Markets",
+   "Zangto Pelri Lhakhang and gateway services"
+  ],
+  "history": [],
+  "today": [],
+  "places": [],
+  "experiences": [],
+  "seasonNote": "",
+  "detailed": false
+ },
+ {
+  "slug": "samtse",
+  "name": "Samtse",
+  "region": "Southern Bhutan",
+  "summary": "Southwestern district with subtropical landscape, rural settlements and border-region culture.",
+  "elevation": null,
+  "stay": "",
+  "gettingThere": "",
+  "note": "",
+  "highlights": [],
+  "history": [],
+  "today": [],
+  "places": [],
+  "experiences": [],
+  "seasonNote": "",
+  "detailed": false
+ },
+ {
+  "slug": "dagana",
+  "name": "Dagana",
+  "region": "Southern Bhutan",
+  "summary": "Southern-central district with rural settlements, forest and river landscapes.",
+  "elevation": null,
+  "stay": "",
+  "gettingThere": "",
+  "note": "",
+  "highlights": [],
+  "history": [],
+  "today": [],
+  "places": [],
+  "experiences": [],
+  "seasonNote": "",
+  "detailed": false
+ },
+ {
+  "slug": "tsirang",
+  "name": "Tsirang",
+  "region": "Southern Bhutan",
+  "summary": "Southern district with agricultural valleys, villages and subtropical-to-temperate transition landscapes.",
+  "elevation": null,
+  "stay": "",
+  "gettingThere": "",
+  "note": "",
+  "highlights": [],
+  "history": [],
+  "today": [],
+  "places": [],
+  "experiences": [],
+  "seasonNote": "",
+  "detailed": false
+ }
+]

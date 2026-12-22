@@ -1,0 +1,25 @@
+{
+ "inclusions": [
+  "Accommodation at the named hotel category and room basis.",
+  "Meals explicitly listed in the itinerary (e.g. breakfast, lunch and dinner).",
+  "Private or shared ground transportation and airport transfers.",
+  "Licensed Bhutanese tour guide; licensed trekking guide for trekking products.",
+  "Driver, fuel, parking and road tolls where applicable.",
+  "Visa application assistance and visa fee, if included in the quote.",
+  "Sustainable Development Fee, if included and calculated for the guest's nationality/age/nights.",
+  "Monument and museum entrance fees, where included.",
+  "Trekking permits, camping equipment, crew and pack animals where relevant.",
+  "Activities and equipment specifically named in the package."
+ ],
+ "exclusions": [
+  "International flights and any domestic flights not explicitly listed.",
+  "Travel insurance, including evacuation and high-altitude trekking cover.",
+  "Personal expenses, laundry, minibar, phone and internet charges.",
+  "Tips and gratuities.",
+  "Alcoholic beverages and meals not listed.",
+  "Optional experiences, room upgrades and single-room supplements.",
+  "Extra nights caused by flight disruption or traveller changes.",
+  "Government fees, taxes or permits not expressly included.",
+  "Personal trekking clothing, boots and equipment unless supplied."
+ ]
+}

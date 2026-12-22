@@ -1,0 +1,138 @@
+[
+ {
+  "slug": "tigers-nest-hike",
+  "name": "Tiger's Nest hike",
+  "description": "Guided hike to Paro Taktsang; steep uphill trail and high-altitude setting",
+  "duration": "4–6+ hours, often most of day",
+  "difficulty": "Moderate–strenuous",
+  "note": ""
+ },
+ {
+  "slug": "traditional-hot-stone-bath",
+  "name": "Traditional hot-stone bath",
+  "description": "Wooden tub heated with river stones; often offered by farmhouses, hotels and wellness providers",
+  "duration": "1–2 hours",
+  "difficulty": "Easy",
+  "note": ""
+ },
+ {
+  "slug": "archery-experience",
+  "name": "Archery experience",
+  "description": "Introduction to Bhutan's national sport, equipment and etiquette",
+  "duration": "1–2 hours",
+  "difficulty": "Easy",
+  "note": ""
+ },
+ {
+  "slug": "bhutanese-cooking-class",
+  "name": "Bhutanese cooking class",
+  "description": "Prepare dishes such as ema datshi, kewa datshi or local seasonal food",
+  "duration": "2–3 hours",
+  "difficulty": "Easy",
+  "note": ""
+ },
+ {
+  "slug": "farmhouse-visit",
+  "name": "Farmhouse visit",
+  "description": "Meet a local host, learn about farming and enjoy a home-style meal",
+  "duration": "2–4 hours",
+  "difficulty": "Easy",
+  "note": ""
+ },
+ {
+  "slug": "monastery-meditation",
+  "name": "Monastery meditation",
+  "description": "Introductory guided session where a host institution agrees to receive visitors",
+  "duration": "1–2 hours",
+  "difficulty": "Easy",
+  "note": ""
+ },
+ {
+  "slug": "village-walk",
+  "name": "Village walk",
+  "description": "Guided walk through a settlement with cultural interpretation",
+  "duration": "1–3 hours",
+  "difficulty": "Easy–moderate",
+  "note": ""
+ },
+ {
+  "slug": "gho-and-kira-experience",
+  "name": "Gho and kira experience",
+  "description": "Learn about traditional dress and try garments with consent and cultural context",
+  "duration": "1–2 hours",
+  "difficulty": "Easy",
+  "note": ""
+ },
+ {
+  "slug": "white-water-rafting",
+  "name": "White-water rafting",
+  "description": "Guided rafting on suitable sections of rivers such as Mo Chhu or Pho Chhu",
+  "duration": "Half day",
+  "difficulty": "Moderate; river grade varies",
+  "note": ""
+ },
+ {
+  "slug": "mountain-biking",
+  "name": "Mountain biking",
+  "description": "Guided road or trail ride in valleys such as Gangtey or Paro",
+  "duration": "2 hours to full day",
+  "difficulty": "Easy–strenuous",
+  "note": ""
+ },
+ {
+  "slug": "photography-excursion",
+  "name": "Photography excursion",
+  "description": "Guide-led sunrise, landscape, architecture or wildlife outing",
+  "duration": "2–5 hours",
+  "difficulty": "Easy–moderate",
+  "note": ""
+ },
+ {
+  "slug": "festival-visit",
+  "name": "Festival visit",
+  "description": "Attend a Tshechu or local festival as a respectful observer",
+  "duration": "Half day to full day",
+  "difficulty": "Easy",
+  "note": ""
+ },
+ {
+  "slug": "himalayan-camping",
+  "name": "Himalayan camping",
+  "description": "Guided camp on an authorised trekking route",
+  "duration": "1 night or multi-day",
+  "difficulty": "Moderate–strenuous",
+  "note": ""
+ },
+ {
+  "slug": "birdwatching",
+  "name": "Birdwatching",
+  "description": "Dawn/dusk field observation with a knowledgeable guide",
+  "duration": "2–6 hours",
+  "difficulty": "Easy–moderate",
+  "note": ""
+ },
+ {
+  "slug": "spiritual-retreat",
+  "name": "Spiritual retreat",
+  "description": "Multi-day programme combining guided learning, meditation and nature",
+  "duration": "2–7+ days",
+  "difficulty": "Easy–moderate",
+  "note": ""
+ },
+ {
+  "slug": "bhutanese-textile-encounter",
+  "name": "Bhutanese textile encounter",
+  "description": "Visit weaving centre or artisan household, learn about local patterns and fibres",
+  "duration": "1–3 hours",
+  "difficulty": "Easy",
+  "note": ""
+ },
+ {
+  "slug": "traditional-arts-demonstration",
+  "name": "Traditional arts demonstration",
+  "description": "Observe painting, woodwork, sculpture or other zorig chusum disciplines",
+  "duration": "1–2 hours",
+  "difficulty": "Easy",
+  "note": ""
+ }
+]

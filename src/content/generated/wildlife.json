@@ -1,0 +1,49 @@
+{
+ "areas": [
+  {
+   "name": "Jigme Dorji National Park",
+   "region": "Northwest",
+   "text": "High Himalayan ecosystems and trekking landscapes"
+  },
+  {
+   "name": "Jigme Singye Wangchuck National Park",
+   "region": "Central",
+   "text": "Forest biodiversity and golden langur habitat"
+  },
+  {
+   "name": "Royal Manas National Park",
+   "region": "South-central",
+   "text": "Tropical/subtropical forest and wildlife"
+  },
+  {
+   "name": "Phibsoo Wildlife Sanctuary",
+   "region": "South",
+   "text": "Forest and wildlife habitat"
+  },
+  {
+   "name": "Bumdeling Wildlife Sanctuary",
+   "region": "Northeast",
+   "text": "Black-necked crane wintering habitat and wetlands"
+  },
+  {
+   "name": "Phobjikha Valley",
+   "region": "Wangdue Phodrang",
+   "text": "Black-necked cranes and wetland ecology"
+  },
+  {
+   "name": "Zhemgang forests",
+   "region": "Zhemgang",
+   "text": "Golden langur habitat and forest landscapes"
+  },
+  {
+   "name": "Eastern Himalayan forests",
+   "region": "Multiple eastern districts",
+   "text": "Birds, butterflies and red panda habitat"
+  }
+ ],
+ "rules": [
+  "Keep distance and use binoculars or a long lens.",
+  "Never feed, call, chase or surround wildlife.",
+  "Stay on designated paths and respect protected-area rules."
+ ]
+}
