@@ -5,7 +5,7 @@
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { join } from "node:path";
 import { feature } from "topojson-client";
-import { geoMercator, geoPath } from "d3-geo";
+import { geoEquirectangular, geoMercator, geoPath } from "d3-geo";
 import { contours } from "d3-contour";
 import { SITE, GENERATED } from "./lib/paths.mjs";
 
@@ -16,8 +16,17 @@ const W = 1000, H = 560, projection = geoMercator().fitExtent([[24, 24], [W - 24
 const at = { paro: [89.42, 27.43], thimphu: [89.64, 27.47], punakha: [89.86, 27.59], phobjikha: [90.18, 27.46], haa: [89.28, 27.38], gasa: [89.73, 27.9], trongsa: [90.51, 27.5], bumthang: [90.75, 27.56], zhemgang: [90.66, 27.21], mongar: [91.24, 27.27], lhuentse: [91.18, 27.67], trashigang: [91.55, 27.33], trashiyangtse: [91.5, 27.61], "samdrup-jongkhar": [91.5, 26.82], "merak-and-sakteng": [91.87, 27.34], gelephu: [90.49, 26.88], phuentsholing: [89.39, 26.87], samtse: [89.1, 26.92], dagana: [89.88, 27.07], tsirang: [90.12, 27.01] };
 const round = (d) => d.replace(/-?\d+\.\d+/g, (n) => (+n).toFixed(1));
 const points = Object.fromEntries(Object.entries(at).map(([k, v]) => [k, projection(v).map((n) => +n.toFixed(1))]));
+// the same frame in web map metres, for scripts/satellite.mjs
+const metres = ([lon, lat]) => [(lon * Math.PI / 180) * 6378137, Math.log(Math.tan(Math.PI / 4 + (lat * Math.PI) / 360)) * 6378137];
+const [west, south] = metres(projection.invert([0, H])), [east, north] = metres(projection.invert([W, 0])), bounds = [west, south, east, north].map((n) => +n.toFixed(1));
 mkdirSync(GENERATED, { recursive: true });
-writeFileSync(join(GENERATED, "map.json"), JSON.stringify({ width: W, height: H, outline: round(geoPath(projection)(bhutan)), points }) + "\n");
+writeFileSync(join(GENERATED, "map.json"), JSON.stringify({ width: W, height: H, bounds, outline: round(geoPath(projection)(bhutan)), points }) + "\n");
+
+/* the part of the world between London, Singapore and Shanghai, for the company page */
+const landTopo = JSON.parse(readFileSync(join(SITE, "node_modules/world-atlas/land-110m.json"), "utf8"));
+const WW = 1000, WH = 560, world = geoEquirectangular().scale(334).center([63, 30]).translate([WW / 2, WH / 2]).clipExtent([[0, 0], [WW, WH]]);
+const cities = { bhutan: [89.64, 27.47], london: [-0.13, 51.51], shanghai: [121.47, 31.23], singapore: [103.82, 1.35], thailand: [100.5, 13.75] };
+writeFileSync(join(GENERATED, "world.json"), JSON.stringify({ width: WW, height: WH, land: round(geoPath(world)(feature(landTopo, landTopo.objects.land))), points: Object.fromEntries(Object.entries(cities).map(([k, v]) => [k, world(v).map((n) => +n.toFixed(1))])) }) + "\n");
 
 /* contour texture: a smooth ridge field, drawn as thin lines */
 function field(w, h, seed) {

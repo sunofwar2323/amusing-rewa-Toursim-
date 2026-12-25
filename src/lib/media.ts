@@ -1,7 +1,10 @@
 import manifest from "@/content/generated/media.json";
+import credits from "../../content/images/credits.json";
 
-export type Media = { id: string; folder: string; name: string; src: string; width: number; height: number; blur: string; tone: string; alt: string; focus?: string; cardFocus?: string };
-type Raw = Omit<Media, "alt" | "focus" | "cardFocus">;
+/** Who took a free-licence photo, and on what terms. Our own photos have none. */
+export type Credit = { title: string; by: string; licence: string; licenceUrl: string; source: string };
+export type Media = { id: string; folder: string; name: string; src: string; width: number; height: number; blur: string; tone: string; alt: string; focus?: string; cardFocus?: string; credit?: Credit };
+type Raw = Omit<Media, "alt" | "focus" | "cardFocus" | "credit"> & { stock?: true };
 const all = manifest as unknown as Record<string, Raw>;
 
 /** Written descriptions. A new photo without one is described by its file name. */
@@ -19,6 +22,20 @@ const ALT: Record<string, string> = {
   "destinations-phobjikha": "Cranes feeding on the valley floor at Phobjikha in morning mist",
   "destinations-punkha4": "Punakha Dzong stretched along the riverbank below a wooded hill",
   "destinations-thimphu": "Buddha Dordenma in profile, seen through pine branches",
+  "destinations-haa": "Shelkardra temple on a wooded cliff in Haa",
+  "destinations-trongsa": "Trongsa Dzong stretched along its ridge under broken cloud",
+  "destinations-zhemgang": "A large white building with red roofs and carved windows above the trees in Zhemgang",
+  "destinations-mongar": "Tsakaling Naktsang, a traditional manor with painted timber windows, in Mongar district",
+  "destinations-lhuentse": "The white walls and red roofs of Lhuentse Dzong on its green hilltop",
+  "destinations-trashigang": "Trashigang Dzong in sunlight against a dark hillside",
+  "destinations-trashiyangtse": "People walking around the white stupa of Chorten Kora in Trashiyangtse",
+  "destinations-samdrup-jongkhar": "Flower beds leading to the district administration building in Samdrup Jongkhar",
+  "destinations-merak-and-sakteng": "Brokpa dancers leaping on a high meadow in wool costumes, two of them masked",
+  "destinations-gelephu": "Trees and rooftops of Gelephu with the first hills beyond",
+  "destinations-phuentsholing": "Phuentsholing spread below the hills, seen past a white prayer flag",
+  "destinations-samtse": "Pemaling temple among bright green terraced fields in Samtse",
+  "destinations-dagana": "Horses on the unpaved main road of Dagapela in Dagana",
+  "destinations-tsirang": "A Buddhist prayer hall and tall prayer flag at Damphu, Tsirang",
   "gallery-bhutanese-dishes": "Wooden bowls of Bhutanese dishes, red rice and chillies on striped cloth",
   "gallery-countryside-mountains": "Walkers on a dirt road through farmland below forested hills",
   "gallery-dochula-chortens": "Chortens at Dochula seen from above through cypress branches",
@@ -45,11 +62,11 @@ const ALT: Record<string, string> = {
 };
 
 /** Where a wide crop should sit. The Gasa photo holds royal portraits: no text is set over them. */
-const FOCUS: Record<string, string> = { "destinations-mobile-view-gasa": "50% 0%" };
+const FOCUS: Record<string, string> = { "destinations-mobile-view-gasa": "50% 0%", "destinations-trashigang": "72% 50%", "destinations-trongsa": "80% 50%", "destinations-zhemgang": "38% 50%", "destinations-lhuentse": "70% 50%", "destinations-samtse": "62% 50%" };
 
-const CARD_FOCUS: Record<string, string> = { "destinations-mobile-view-gasa": "50% 100%" };
+const CARD_FOCUS: Record<string, string> = { ...FOCUS, "destinations-mobile-view-gasa": "50% 100%" };
 
-const describe = (r: Raw): Media => ({ ...r, focus: FOCUS[r.id], cardFocus: CARD_FOCUS[r.id], alt: ALT[r.id] ?? r.name.replace(/[-_]+/g, " ") });
+const describe = ({ stock, ...r }: Raw): Media => ({ ...r, credit: stock && (credits as Record<string, Credit>)[r.id], focus: FOCUS[r.id], cardFocus: CARD_FOCUS[r.id], alt: ALT[r.id] ?? r.name.replace(/[-_]+/g, " ") });
 
 export function media(id: string): Media {
   const hit = all[id];
@@ -77,3 +94,6 @@ const NEAR_DUPLICATES = new Set(["destinations-mobile-view-punakha", "gallery-do
 
 /** Every usable photo, new arrivals included. */
 export const galleryMedia = (): Media[] => Object.values(all).filter((m) => !HIDDEN.has(m.id) && !NEAR_DUPLICATES.has(m.id)).map(describe);
+
+/** Photos on the site that need a credit. One replaced by our own photo drops out by itself. */
+export const creditedMedia = () => Object.values(all).map(describe).filter((m): m is Media & { credit: Credit } => Boolean(m.credit));

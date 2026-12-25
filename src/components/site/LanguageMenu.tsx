@@ -1,6 +1,7 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useCallback, useRef, useState } from "react";
+import { useDismiss } from "@/components/useDismiss";
 import { useT } from "@/i18n/client";
 import { LOCALES, localeOf, localPath } from "@/i18n/locales";
 import { Globe } from "./icons";
@@ -10,14 +11,9 @@ export function LanguageMenu({ path }: { path: string }) {
   const t = useT();
   const box = useRef<HTMLDivElement>(null), button = useRef<HTMLButtonElement>(null);
   const [open, setOpen] = useState(false);
+  const close = useCallback(() => setOpen(false), []);
 
-  useEffect(() => {
-    if (!open) return;
-    const away = (e: Event) => { if (!box.current?.contains(e.target as Node)) setOpen(false); };
-    const key = (e: KeyboardEvent) => { if (e.key === "Escape") { setOpen(false); button.current?.focus(); } };
-    document.addEventListener("pointerdown", away); document.addEventListener("focusin", away); document.addEventListener("keydown", key);
-    return () => { document.removeEventListener("pointerdown", away); document.removeEventListener("focusin", away); document.removeEventListener("keydown", key); };
-  }, [open]);
+  useDismiss(open, close, box, button);
 
   // Plain links: a full load swaps every part of the page, <html lang> included.
   const keep = (e: React.MouseEvent<HTMLAnchorElement>) => { e.currentTarget.href += window.location.search + window.location.hash; };

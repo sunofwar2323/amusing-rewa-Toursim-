@@ -35,7 +35,9 @@ export default async function Page({ params }: PageProps<"/[lang]/destinations/[
       <PhotoHero title={d.name} lead={d.summary} image={d.wide} morph={`place-${d.slug}`} crumbs={[{ href: "/", label: "Home" }, { href: "/destinations", label: "Destinations" }]}>
         {through.length > 0 && <div className="btn-row"><a href="#journeys" className="btn light">{through.length === 1 ? t("1 journey stops here") : t("{n} journeys stop here", { n: through.length })} <ArrowRight /></a></div>}
       </PhotoHero>
-      <div className="wrap"><dl className="facts">{facts.map(([k, v]) => <div key={k}><dt>{t(k)}</dt><dd>{t(v)}</dd></div>)}</dl></div>
+      <div className="wrap"><dl className="facts">{facts.map(([k, v]) => <div key={k}><dt>{t(k)}</dt><dd>{t(v)}</dd></div>)}</dl>
+        {d.wide?.credit && <p className="photo-by"><a href={d.wide.credit.source}>{t("Photo: {name}", { name: d.wide.credit.by })}</a>, <a href={d.wide.credit.licenceUrl}>{d.wide.credit.licence}</a></p>}
+      </div>
 
       {story.length > 0 && (
         <section className="section wrap split wide-right">

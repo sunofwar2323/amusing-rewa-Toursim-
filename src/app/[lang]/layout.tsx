@@ -4,11 +4,12 @@ import { Motion } from "@/components/motion/Motion";
 import { Footer } from "@/components/site/Footer";
 import { Header } from "@/components/site/Header";
 import { JsonLd } from "@/components/site/JsonLd";
-import { NAV, SITE } from "@/lib/site";
+import { ABOUT, NAV, SITE } from "@/lib/site";
 import "@/styles/base.css";
 import "@/styles/site.css";
 import "@/styles/home.css";
 import "@/styles/pages.css";
+import "@/styles/about.css";
 import "@/styles/languages.css";
 import { I18nProvider } from "@/i18n/client";
 import { LOCALES, localeOf, localPath } from "@/i18n/locales";
@@ -41,7 +42,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
       <body>
         <I18nProvider lang={t.lang} dict={await clientDict()}>
         <a href="#main" className="skip">{t("Skip to content")}</a>
-        <Header name={SITE.name} nav={NAV.map((n) => ({ ...n, label: t(n.label) }))} />
+        <Header name={SITE.name} nav={NAV.map((n) => ({ ...n, label: t(n.label) }))} about={ABOUT.map((n) => ({ ...n, label: t(n.label) }))} />
         <main id="main" tabIndex={-1} style={{ outline: 0 }}>{children}</main>
         <Footer />
         <Motion />

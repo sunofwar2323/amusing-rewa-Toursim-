@@ -19,12 +19,17 @@ The original folders are only ever read.
 | --- | --- |
 | `../Details/*.md`, `content/*.md` | `src/content/generated/*.json` (`scripts/content.mjs`) |
 | `../Image/**` | `public/media/*.webp` and `media.json` (`scripts/images.mjs`) |
+| `content/images/**` | Free-licence photos for places with none in `../Image`, credited on `/photo-credits` |
+| Logo, browser icon and the picture beside "Our story" | `../Image/logo/logo.png`, then `npm run logo` |
+| Satellite picture under the maps | `public/maps/bhutan.webp` (`npm run satellite`; credit required, see the script) |
 | Map outline and contour art | `map.json`, `public/contours-*.svg` (`npm run geo`) |
 
 Generated files are kept in the project, so it also builds on a server that has no `Details/` or `Image/` folder.
 
-- **New photo of a place:** save it as `Image/destinations/<place>.jpg`, for example `haa.jpg`. It is picked up by name.
+- **New photo of a place:** save it as `Image/destinations/<place>.jpg`, for example `haa.jpg`. It is picked up by name and replaces the free-licence photo and its credit. Then update its description in `src/lib/media.ts`.
+- **Another free-licence photo:** put it in `content/images/destinations/` and add its photographer, licence and source to `content/images/credits.json`.
 - **New photo in general:** it appears in the gallery. Give it a description in `src/lib/media.ts`.
+- **Photos on the About pages:** save each one in `public/images/about/` under the name shown on its placeholder. Paths, shapes and descriptions are all in `src/content/about-images.ts`.
 - **Company details:** see [content/README.md](content/README.md).
 - **Which photo leads, short lines, grouping:** `src/content/curation.ts`. Facts stay in `Details/`.
 

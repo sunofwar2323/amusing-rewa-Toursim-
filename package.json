@@ -5,6 +5,8 @@
   "scripts": {
     "content": "node scripts/content.mjs && node scripts/images.mjs",
     "geo": "node scripts/geo.mjs",
+    "logo": "node scripts/logo.mjs",
+    "satellite": "node scripts/satellite.mjs",
     "content:watch": "node scripts/watch.mjs",
     "predev": "npm run content",
     "dev": "node scripts/dev.mjs",

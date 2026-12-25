@@ -36,6 +36,13 @@ export const SITE = {
   },
 };
 
+/** The "About Us" dropdown. */
+export const ABOUT = [
+  { href: "/about", label: "About the Company" },
+  { href: "/about/founder", label: "About the Founder" },
+  { href: "/about/memories", label: "Visitors’ Memories" },
+];
+
 export const NAV = [
   { href: "/journeys", label: "Journeys" },
   { href: "/destinations", label: "Destinations" },

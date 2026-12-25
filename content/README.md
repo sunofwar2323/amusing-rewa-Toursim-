@@ -4,8 +4,8 @@ The site reads Markdown from two places: `../Details/` first, then this folder. 
 
 | File | Where it appears |
 | --- | --- |
-| `company-profile.md` | About: "Who we are". `Name:` also sets the site name |
-| `brand-story.md` | About: story section |
+| `company-profile.md` | About the Company: added below "Our story". `Name:` also sets the site name |
+| `brand-story.md` | About the Company: added below "Our story" |
 | `client-journey.md` | About: "How a journey is planned", replacing the general steps |
 | `business-details.md` | Footer and About: contact |
 | `policies.md` | About: payment, cancellation and refund terms |

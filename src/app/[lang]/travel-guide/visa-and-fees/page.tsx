@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Faq } from "@/components/site/Faq";
 import { PhotoHero } from "@/components/site/PhotoHero";
 import { visa } from "@/lib/content";
+import { media } from "@/lib/media";
 import { pageMeta } from "@/i18n/meta";
 import { getT } from "@/i18n/server";
 
@@ -15,7 +16,7 @@ export default async function Page() {
   const t = await getT();
   return (
     <>
-      <PhotoHero short title="Visa and fees" lead="A practical summary, not immigration advice. The official portal always has the final word." crumbs={[{ href: "/", label: "Home" }, { href: "/travel-guide", label: "Travel guide" }]} />
+      <PhotoHero short title="Visa and fees" lead="A practical summary, not immigration advice. The official portal always has the final word." image={media("gallery-thimphu-valley")} crumbs={[{ href: "/", label: "Home" }, { href: "/travel-guide", label: "Travel guide" }]} />
       <div className="wrap"><p className="checked"><strong>{t("Last checked {date}.", { date: t(visa.checked) })}</strong> {t("Rules and concessions change. Confirm yours on the official immigration site before booking flights:")} <a href="https://www.immi.gov.bt/">immi.gov.bt</a>. {t("A permit or visa does not guarantee entry; the officer at the border decides.")}{t.lang !== "en" && <> {t("This page is a translation. If it differs from the official sources, the official sources apply.")}</>}</p></div>
       <section className="section wrap" style={{ paddingTop: "3.5rem" }}><h2 data-reveal style={{ marginBottom: "2rem" }}>{t("What you need to enter")}</h2>
         <ul className="rows">{visa.glance.map((g) => <li key={g.who}><div><h3>{t(g.who)}</h3><p style={{ marginTop: "0.3rem" }}>{t(g.document)}</p></div><div><p>{t.s(g.route)}</p><p style={{ marginTop: "0.5rem" }}><strong style={{ color: "var(--ink)" }}>SDF:</strong> {t(clean(g.sdf))}</p></div></li>)}</ul></section>

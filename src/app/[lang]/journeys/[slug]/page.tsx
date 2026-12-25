@@ -64,7 +64,7 @@ export default async function Page({ params }: PageProps<"/[lang]/journeys/[slug
       <section className="section deep" id="days">
         <div className="wrap">
           <div className="head"><h2 data-reveal>{t("Day by day")}</h2><p className="lead soft" data-reveal>{t("Mountain roads, weather and opening hours can change the order. Drive times are approximate.")}</p></div>
-          {days.length ? <Itinerary days={days} photos={photos} /> : (
+          {days.length ? <Itinerary days={days} photos={photos} map={map} /> : (
             <div className="split">
               <p className="prose">{t("This route is not fixed in advance. Camps, stages, weather alternatives and the evacuation plan are set out with a licensed trekking specialist for your dates and experience.")}</p>
               <ul className="ticks">{treks.checklist.map((c) => <li key={c}>{t(c)}</li>)}</ul>

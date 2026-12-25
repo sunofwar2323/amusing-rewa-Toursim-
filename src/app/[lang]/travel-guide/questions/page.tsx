@@ -3,6 +3,7 @@ import { Closing } from "@/components/site/Closing";
 import { Faq } from "@/components/site/Faq";
 import { PhotoHero } from "@/components/site/PhotoHero";
 import { guide } from "@/lib/content";
+import { media } from "@/lib/media";
 import { pageMeta } from "@/i18n/meta";
 import { getT } from "@/i18n/server";
 
@@ -23,7 +24,7 @@ export default async function Page() {
   const groups = GROUPS.map(([title, re]) => { const items = left.filter((f) => re.test(f.q)); items.forEach((f) => left.splice(left.indexOf(f), 1)); return { title, items }; });
   return (
     <>
-      <PhotoHero short title="Questions" lead="Short answers to what visitors ask most." crumbs={[{ href: "/", label: "Home" }, { href: "/travel-guide", label: "Travel guide" }]} />
+      <PhotoHero short title="Questions" lead="Short answers to what visitors ask most." image={media("destinations-thimphu")} crumbs={[{ href: "/", label: "Home" }, { href: "/travel-guide", label: "Travel guide" }]} />
       {groups.map((g, i) => <section key={g.title} className={`section${i % 2 ? " deep" : ""}`}><div className="wrap split wide-right"><h2 className="sticky" data-reveal>{t(g.title)}</h2><Faq items={g.items} schema={i === 0} /></div></section>)}
       <Closing title="Still wondering?" text="Send the question with your travel dates, if you have them." />
     </>

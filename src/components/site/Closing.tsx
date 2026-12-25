@@ -10,7 +10,7 @@ export async function Closing({ title = "Start with a date and a valley.", text 
     <section className="closing night">
       <div className="frame" data-parallax="10"><Photo media={media(image)} sizes="100vw" alt="" /></div>
       <div className="wrap">
-        <h2 data-reveal>{t(title)}</h2>
+        <h2 data-reveal className={title.includes("\n") ? "lines" : undefined}>{t(title)}</h2>
         <p className="lead" data-reveal style={{ "--i": 1 } as React.CSSProperties}>{t(text)}</p>
         <Link href={href} className="btn light" data-reveal>{t("Plan your trip")} <ArrowRight /></Link>
       </div>
