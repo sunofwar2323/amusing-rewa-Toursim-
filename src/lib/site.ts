@@ -40,6 +40,7 @@ export const SITE = {
 export const ABOUT = [
   { href: "/about", label: "About the Company" },
   { href: "/about/founder", label: "About the Founder" },
+  { href: "/about/charity", label: "Charity and Foundation" },
   { href: "/about/memories", label: "Visitors’ Memories" },
 ];
 

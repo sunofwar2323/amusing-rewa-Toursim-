@@ -21,8 +21,8 @@ const old = existsSync(manifestPath) ? JSON.parse(readFileSync(manifestPath, "ut
 const walk = (d) => readdirSync(d, { withFileTypes: true }).flatMap((e) => e.isDirectory() ? walk(join(d, e.name)) : /\.(jpe?g|png|webp|avif)$/i.test(e.name) ? [join(d, e.name)] : []);
 // extra-image mostly repeats the other folders, so it is read last and duplicates are dropped
 const order = (f) => (f.includes("extra-image") ? 1 : 0);
-// placed separately: the About and guest photos (src/content/about-images.ts) and the logo (scripts/logo.mjs)
-const files = walk(src).filter((f) => !/\/(about-us[^/]*|guest[^/]*|logo)\//i.test(f)).sort((a, b) => order(a) - order(b) || a.localeCompare(b)).map((f) => [src, f]);
+// placed separately: the About, guest and charity photos (src/content/about-images.ts) and the logo (scripts/logo.mjs)
+const files = walk(src).filter((f) => !/\/(about-us[^/]*|guest[^/]*|new image|logo)\//i.test(f)).sort((a, b) => order(a) - order(b) || a.localeCompare(b)).map((f) => [src, f]);
 // read last: a photo with the same name in ../Image replaces the free one
 if (existsSync(stock)) files.push(...walk(stock).sort().map((f) => [stock, f]));
 

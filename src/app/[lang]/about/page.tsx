@@ -50,7 +50,7 @@ const nth = (i: number) => ({ "--i": i }) as React.CSSProperties;
 export default async function Page() {
   const t = await getT();
   const { profile, story, journey, business, policies } = COMPANY;
-  const [hero, team, ...kinds] = await Promise.all([slot("companyHero"), slot("companyStory"), ...KINDS.map((k) => slot(k.shot))]);
+  const [hero, team, shanghai, ...kinds] = await Promise.all([slot("companyHero"), slot("companyStory"), slot("contactShanghai"), ...KINDS.map((k) => slot(k.shot))]);
   return (
     <>
       <PhotoHero title="Explore the Unseen, Experience the Extraordinary" lead="Amusing Rewa Travels (ART) is a Bhutanese travel company dedicated to creating authentic, personalised, and unforgettable travel experiences in the beautiful Kingdom of Bhutan." shot={hero}>
@@ -75,7 +75,7 @@ export default async function Page() {
       <section className="section night"><div className="contours" /><div className="wrap" style={{ position: "relative" }}>
         <div className="head"><h2 data-reveal>{t("Our international presence")}</h2><p className="lead soft" data-reveal>{t("To make travel planning easier and more convenient, we have offices and contact representatives in Shanghai, Singapore, London, and Thailand.")}</p></div>
         <Reach />
-        <div className="reach-foot"><p className="lead">{t("Travellers can communicate directly with our international representatives through email for assistance with travel enquiries, personalised itineraries, and Bhutan tour arrangements.")}</p><Pending what="The email address of each international representative" file="business-details.md" /></div>
+        <div className="reach-foot"><figure data-reveal><Slot shot={shanghai} alt="" sizes="(max-width: 860px) 70vw, 280px" /><figcaption>{t("Our contact representative in Shanghai")}</figcaption></figure><div><p className="lead">{t("Travellers can communicate directly with our international representatives through email for assistance with travel enquiries, personalised itineraries, and Bhutan tour arrangements.")}</p><Pending what="The email address of each international representative" file="business-details.md" /></div></div>
       </div></section>
 
       <section className="section wrap"><p className="statement" data-reveal>{t("At Amusing Rewa Travels, we believe that great journeys begin with genuine connections, thoughtful planning, and exceptional hospitality.")}</p></section>

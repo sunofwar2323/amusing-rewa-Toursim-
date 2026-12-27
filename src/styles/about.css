@@ -75,7 +75,10 @@
 .reach-home circle { fill: var(--lac); stroke: var(--paper); stroke-width: 2.5; }
 .reach ul { border-top: 1px solid var(--line-night); }
 .reach li { padding-block: 1.1rem; border-bottom: 1px solid var(--line-night); font-size: var(--t-2); font-weight: 600; font-stretch: 110%; letter-spacing: -0.03em; line-height: 1.15; }
-.reach-foot { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 1.6rem clamp(2rem, 5vw, 5rem); align-items: center; margin-top: clamp(2.5rem, 5vw, 4rem); }
+.reach-foot .pending { margin-top: 1.6rem; }
+.reach-foot figure { max-width: 280px; }
+.reach-foot figcaption { margin-top: 0.9rem; color: var(--night-soft); line-height: 1.4; }
+.reach-foot { display: grid; grid-template-columns: 280px minmax(0, 1fr); gap: 1.6rem clamp(2rem, 5vw, 5rem); align-items: center; margin-top: clamp(2.5rem, 5vw, 4rem); }
 @media (max-width: 860px) { .reach, .reach-foot { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 700px) { .reach text { display: none; } .reach circle { r: 13px; } .reach-arc { stroke-width: 4; } }
 
@@ -93,7 +96,8 @@
 .path li { position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: clamp(4rem, 10vw, 10rem); align-items: center; }
 .path li + li { margin-top: clamp(3.5rem, 8vw, 7rem); }
 .path li::before { content: ""; position: absolute; left: 50%; top: 50%; width: 20px; height: 20px; margin: -10px; border-radius: 50%; background: var(--saffron); box-shadow: 0 0 0 7px var(--paper-deep), 0 0 0 9px var(--lac); }
-.path li:nth-child(even) .path-pic { order: 2; }
+.path-pic { width: 100%; max-width: 460px; justify-self: end; }
+.path li:nth-child(even) .path-pic { order: 2; justify-self: start; }
 .path-place { font-size: var(--t-1); font-weight: 640; font-stretch: 112%; letter-spacing: -0.035em; line-height: 1; overflow-wrap: break-word; }
 .path-text h3 { margin-top: 0.9rem; color: var(--lac); }
 .path-text > p:not(.path-place) { margin-top: 0.9rem; max-width: 36em; }
@@ -104,6 +108,7 @@
 }
 .care { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: clamp(2.5rem, 6vw, 6rem) clamp(1.5rem, 4vw, 4rem); align-items: center; }
 .care-wide { grid-column: span 7; } .care-wide + .prose { grid-column: span 5; } .care-tall { grid-column: 2 / span 4; } .care-dream { grid-column: 7 / span 6; }
+.care-dream .link { margin-top: 1.6rem; }
 .care-dream h3 { font-size: var(--t-2); margin-bottom: 1.2rem; }
 .vision { font-size: var(--t-2); font-weight: 560; font-stretch: 106%; letter-spacing: -0.025em; line-height: 1.22; margin-bottom: 2rem; }
 .letter { max-width: 54rem; margin-inline: auto; padding: clamp(1.6rem, 6vw, 5.5rem); border-radius: var(--radius); background: var(--paper); }
@@ -122,11 +127,20 @@
   .leader { grid-template-columns: minmax(0, 1fr); } .care-tall { max-width: 460px; }
   .leader-photo { position: static; }
   .path::before, .path-line { left: 9px; } .path li { grid-template-columns: minmax(0, 1fr); gap: 1.4rem; padding-left: 2.6rem; } .path li::before { left: 9px; top: 12px; width: 14px; height: 14px; margin: -7px; box-shadow: 0 0 0 4px var(--paper-deep), 0 0 0 6px var(--lac); }
-  .path li:nth-child(even) .path-pic { order: 0; } .path-place { font-size: var(--t-2); }
+  .path li .path-pic, .path li:nth-child(even) .path-pic { order: 0; justify-self: start; } .path-place { font-size: var(--t-2); }
   .care > * { grid-column: 1 / -1 !important; }
 }
 
 @media (max-width: 700px) { .founder-hero .inner { grid-template-columns: minmax(0, 1fr); } .founder-photo { justify-self: start; width: min(100%, 460px); } }
+
+/* ---------- charity and foundation ---------- */
+/* a 4:3 and a 3:4 photo side by side come out the same height at 16:9 widths */
+.visits { display: grid; gap: clamp(2.2rem, 4vw, 3.6rem); }
+.visits > div { display: grid; grid-template-columns: minmax(0, 16fr) minmax(0, 9fr); gap: clamp(1rem, 2vw, 2rem); }
+.visits > div:nth-child(even) { grid-template-columns: minmax(0, 9fr) minmax(0, 16fr); }
+.visits figcaption { margin-top: 0.9rem; color: var(--ink-soft); line-height: 1.45; max-width: 34em; }
+@media (max-width: 700px) { .visits > div, .visits > div:nth-child(even) { grid-template-columns: minmax(0, 1fr); gap: 2.2rem; } }
+.dream { position: relative; } .dream .signed { max-width: 38em; } .dream .signed span { color: var(--night-soft); }
 
 /* ---------- visitors' memories ---------- */
 .stories { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }

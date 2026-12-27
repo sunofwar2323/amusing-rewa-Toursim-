@@ -1,6 +1,9 @@
 import type { Metadata } from "next";
 import { Closing } from "@/components/site/Closing";
+import Link from "@/components/site/Link";
 import { Slot } from "@/components/site/Slot";
+import { ArrowRight } from "@/components/site/icons";
+import { DREAM, TOGETHER, TRAVELLERS } from "@/content/founder-words";
 import { slot } from "@/lib/slots";
 import { pageMeta } from "@/i18n/meta";
 import { getT } from "@/i18n/server";
@@ -21,10 +24,6 @@ const COMPASSION = [
   "During a visit to a remote monastery in the mountains of Bhutan, I witnessed the challenging living conditions of young monks. That experience touched my heart and inspired me to take action.",
   "Since then, I have been personally involved in supporting these young monks by providing food and clothing to help improve their daily lives. What began as a simple act of compassion has become a meaningful part of my life’s journey.",
 ];
-const DREAM = [
-  "One of my greatest dreams is to establish a charitable foundation dedicated to supporting orphaned and underprivileged young monks in Bhutan.",
-  "I envision Amusing Rewa Travels as more than a successful tourism business. I hope it will also become a sustainable source of support for my future charitable initiatives, allowing me to continue giving back to my community.",
-];
 const VISION = [
   "I believe that travelling is not simply about visiting beautiful destinations. It is about experiencing different cultures, connecting with local communities, discovering new perspectives, and creating memories that remain with us long after the journey ends.",
   "With my background in Mandarin Chinese, professional tour guiding, and international hospitality, I am particularly passionate about creating personalised journeys for Chinese-speaking travellers while warmly welcoming guests from around the world.",
@@ -33,8 +32,8 @@ const VISION = [
 const MESSAGE = [
   "Bhutan is more than the country where I was born. It is my home, my inspiration, and a place that has shaped who I am today.",
   "Through Amusing Rewa Travels, I hope to share the beauty of my homeland with the world while building something that carries a deeper meaning.",
-  "My dream is to create a company where tourism and compassion can grow together, where unforgettable journeys create lasting memories, and where the success of my business helps me continue supporting those in need.",
-  "Every traveller who chooses Amusing Rewa Travels becomes part of a journey that means so much more to me.",
+  TOGETHER,
+  TRAVELLERS,
 ];
 const CEO = [
   { title: "", text: ["At Amusing Rewa Travels, we believe that exceptional travel experiences are created through thoughtful planning, reliable service, and genuine Bhutanese hospitality.", "As the Chief Executive Officer of Amusing Rewa Travels, Karma Chophel brings valuable experience in tourism transportation management, logistics coordination, and travel operations.", "Having worked as a Tourism Transport Manager, Karma has developed practical expertise in organising transportation services, coordinating travel logistics, and ensuring that arrangements are carefully managed to provide travellers with a comfortable and seamless journey.", "His hands-on experience in the tourism industry has given him a strong understanding of the importance of reliability, punctuality, attention to detail, and effective coordination."] },
@@ -68,7 +67,7 @@ export default async function Page() {
           <span className="path-line" data-draw aria-hidden="true" />
           <ol>{JOURNEY.map((j, i) => (
             <li key={j.place} data-reveal>
-              <div className="path-pic"><Slot shot={stops[i]} sizes="(max-width: 860px) 90vw, 42vw" /></div>
+              <div className="path-pic"><Slot shot={stops[i]} sizes="(max-width: 860px) 90vw, 460px" /></div>
               <div className="path-text"><p className="path-place">{t(j.place)}</p><h3>{t(j.title)}</h3>{paras(j.text)}</div>
             </li>
           ))}</ol>
@@ -82,7 +81,7 @@ export default async function Page() {
           <div className="care-wide" data-reveal="clip"><Slot shot={monastery} sizes="(max-width: 860px) 100vw, 58vw" /></div>
           <div className="prose" data-reveal>{paras(COMPASSION)}</div>
           <div className="care-tall" data-reveal="clip"><Slot shot={monks} sizes="(max-width: 860px) 100vw, 36vw" /></div>
-          <div className="care-dream" data-reveal><h3>{t("A foundation for young monks")}</h3><div className="prose">{paras(DREAM)}</div></div>
+          <div className="care-dream" data-reveal><h3>{t("A foundation for young monks")}</h3><div className="prose">{paras(DREAM)}</div><Link href="/about/charity" className="link">{t("See the charity work")} <ArrowRight /></Link></div>
         </div>
       </section>
 
