@@ -53,7 +53,7 @@ function Form({ journeys, places, styles, email, initial = "" }: Props) {
         <label className="wide">{t("Nationality")} <span className="hint">{t("Entry documents and government fees depend on it")}</span><input name="nationality" autoComplete="country-name" maxLength={80} /></label>
         <label className="trap" aria-hidden="true">{t("Leave empty")}<input name="website" tabIndex={-1} autoComplete="off" /></label>
       </fieldset>
-      {state.kind === "error" && <div className="form-error" ref={note} tabIndex={-1} role="alert"><p>{state.text}</p>{state.brief && <button type="button" className="link" onClick={async () => { try { await navigator.clipboard.writeText(state.brief!); setCopied(true); } catch { setCopied(false); } }}>{copied ? t("Copied") : t("Copy my details")}</button>}</div>}
+      {state.kind === "error" && <div className="form-error" ref={note} tabIndex={-1} role="alert"><p>{state.text}</p>{state.brief && email && <a className="link" style={{ marginRight: "1.4rem" }} href={`mailto:${email}?subject=${encodeURIComponent(t("Plan your trip"))}&body=${encodeURIComponent(state.brief)}`}>{t("Send by email instead")}</a>}{state.brief && <button type="button" className="link" onClick={async () => { try { await navigator.clipboard.writeText(state.brief!); setCopied(true); } catch { setCopied(false); } }}>{copied ? t("Copied") : t("Copy my details")}</button>}</div>}
       <button className="btn" disabled={state.kind === "sending"}>{state.kind === "sending" ? t("Sending") : t("Send enquiry")} <ArrowRight /></button>
     </form>
   );

@@ -62,7 +62,7 @@ The translations were written by Claude. A native speaker should review them bef
 
 ## Before going live
 
-Copy `.env.example` to `.env.local` and set the values. Until `NEXT_PUBLIC_SITE_URL` is set, search engines are told not to index the site. Until `ENQUIRY_WEBHOOK_URL` is set, the enquiry form tells visitors that nothing was sent.
+Copy `.env.example` to `.env.local` and set the values. Until `NEXT_PUBLIC_SITE_URL` is set, search engines are told not to index the site. Until `RESEND_API_KEY` (or `ENQUIRY_WEBHOOK_URL`) is set, the enquiry form tells visitors that nothing was sent.
 
 ## Content rules
 
