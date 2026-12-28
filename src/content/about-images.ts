@@ -17,7 +17,6 @@ const slots = {
   /* About the Company */
   companyHero: { src: "/images/about/company-hero.jpg", ratio: [16, 9], alt: "Bhutan’s mountains and valleys", fallback: "hero-thimphu-mobile", position: "50% 80%" },
   companyStory: { src: "/images/about/company-story.jpg", ratio: [3, 2], alt: "Amusing Rewa Travels logo: a plane and ribbon above snowy mountains" },
-  contactShanghai: { src: "/images/about/contact-shanghai.jpg", ratio: [4, 5], alt: "Our contact representative in Shanghai" },
   journeyCultural: { src: "/images/about/journey-cultural.jpg", ratio: [4, 5], alt: "Masked dancers gathered under a yellow canopy at a festival" },
   journeyLuxury: { src: "/images/about/journey-luxury.jpg", ratio: [4, 5], alt: "A luxury stay in Bhutan", fallback: "hero-punakha-mobile", position: "50% 60%" },
   journeySpiritual: { src: "/images/about/journey-spiritual.jpg", ratio: [4, 5], alt: "A spiritual retreat in Bhutan", fallback: "hero-bumthang-mobile", position: "50% 75%" },
@@ -32,6 +31,11 @@ const slots = {
   compassionMonastery: { src: "/images/about/compassion-monastery.jpg", ratio: [4, 3], alt: "Monks of all ages in a monastery hall, behind a delivery of blankets and bedding" },
   compassionMonks: { src: "/images/about/compassion-monks.jpg", ratio: [3, 4], alt: "A woman in a kira kneeling beside young monks in front of their monastery" },
   ceoPortrait: { src: "/images/about/ceo-portrait.jpg", ratio: [4, 5], alt: "Portrait of Karma Chophel, Chief Executive Officer of Amusing Rewa Travels", position: "50% 20%" },
+
+  /* Our Team (the founder and CEO portraits are above) */
+  teamAccounts: { src: "/images/about/team-accounts.jpg", ratio: [4, 5], alt: "A person in a purple jacket and red woven sash, in a dzong courtyard" },
+  contactShanghai: { src: "/images/about/contact-shanghai-dayu.jpg", ratio: [4, 5], alt: "A person in an orange jacket and knitted hat, seen through a red doorway", position: "50% 45%" },
+  contactLondon: { src: "/images/about/contact-london.jpg", ratio: [4, 5], alt: "Ms Rachel on a long drive leading to a castle", position: "62% 50%" },
 
   /* Charity and Foundation */
   charityHero: { src: "/images/about/charity-hero.jpg", ratio: [3, 4], alt: "A woman in Bhutanese dress with her arms around two young monks, under prayer flags" },

@@ -2,6 +2,16 @@
  "profile": null,
  "story": null,
  "journey": null,
- "business": null,
+ "business": {
+  "title": "Business details",
+  "intro": [],
+  "fields": {
+   "email": "amusingrewatravels@gmail.com",
+   "whatsapp": "+975 16124037",
+   "address": "Thimphu Thim Throm, Pamtsho, Bhutan",
+   "post code": "11001"
+  },
+  "sections": []
+ },
  "policies": null
 }

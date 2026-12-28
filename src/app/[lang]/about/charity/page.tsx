@@ -3,7 +3,7 @@ import { Closing } from "@/components/site/Closing";
 import Link from "@/components/site/Link";
 import { Slot } from "@/components/site/Slot";
 import { ArrowRight } from "@/components/site/icons";
-import { DREAM, TOGETHER, TRAVELLERS } from "@/content/founder-words";
+import { DREAM, SUPPORTERS, THANKS, TOGETHER, TRAVELLERS } from "@/content/founder-words";
 import { slot } from "@/lib/slots";
 import { pageMeta } from "@/i18n/meta";
 import { getT } from "@/i18n/server";
@@ -49,6 +49,13 @@ export default async function Page() {
         <h2 data-reveal>{t("A foundation for young monks")}</h2>
         <div data-reveal><div className="prose">{DREAM.map((p) => <p key={p}>{t(p)}</p>)}</div><p className="signed"><strong>Trasel Tashi Dema</strong><span>{t("Founder, Amusing Rewa Travels")}</span></p></div>
       </div></section>
+
+      <section className="section deep" id="message"><div className="wrap"><div className="letter" data-reveal>
+        <h2>{t("A message from our founder")}</h2>
+        <div className="prose"><p>{t(THANKS)}</p></div>
+        <p className="signed"><strong>Trasel Tashi Dema</strong><span>{t("Founder, Amusing Rewa Travels")}</span></p>
+        <div className="thanks"><p>{t("With sincere appreciation and gratitude to:")}</p><ul>{SUPPORTERS.map((s) => <li key={s.name}><strong lang={s.lang}>{s.name}</strong><span>{t(s.place)}</span></li>)}</ul></div>
+      </div></div></section>
 
       <section className="section wrap split wide-right">
         <h2 data-reveal>{t("Tourism with compassion")}</h2>

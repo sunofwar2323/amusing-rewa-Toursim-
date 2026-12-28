@@ -12,7 +12,7 @@ const MORE = [
 
 export async function Footer() {
   const t = await getT();
-  const { email, phone, whatsapp, address, licence } = SITE.contact;
+  const { email, phone, whatsapp, address, postcode, licence } = SITE.contact;
   const any = email || phone || whatsapp || address;
   return (
     <footer className="footer night">
@@ -33,8 +33,8 @@ export async function Footer() {
               <ul>
                 {email && <li><a href={`mailto:${email}`}>{email}</a></li>}
                 {phone && <li><a href={`tel:${phone.replace(/[^+\d]/g, "")}`}>{phone}</a></li>}
-                {whatsapp && <li><a href={`https://wa.me/${whatsapp.replace(/\D/g, "")}`}>WhatsApp</a></li>}
-                {address && <li>{t(address)}</li>}
+                {whatsapp && <li><a href={`https://wa.me/${whatsapp.replace(/\D/g, "")}`}>WhatsApp {whatsapp}</a></li>}
+                {address && <li>{t(address)}{postcode && <><br />{t("Post code")} {postcode}</>}</li>}
               </ul>
             ) : <Pending what="Email, phone and address" />}
           </div>

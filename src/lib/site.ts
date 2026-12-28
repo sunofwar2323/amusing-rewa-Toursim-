@@ -32,6 +32,7 @@ export const SITE = {
     phone: field("phone", "telephone", "mobile"),
     whatsapp: field("whatsapp"),
     address: field("address", "office", "office address"),
+    postcode: field("post code", "postcode", "postal code"),
     licence: field("licence", "license", "licence number", "tour operator licence"),
   },
 };
@@ -40,6 +41,7 @@ export const SITE = {
 export const ABOUT = [
   { href: "/about", label: "About the Company" },
   { href: "/about/founder", label: "About the Founder" },
+  { href: "/about/team", label: "Our Team" },
   { href: "/about/charity", label: "Charity and Foundation" },
   { href: "/about/memories", label: "Visitors’ Memories" },
 ];

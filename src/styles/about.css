@@ -75,11 +75,8 @@
 .reach-home circle { fill: var(--lac); stroke: var(--paper); stroke-width: 2.5; }
 .reach ul { border-top: 1px solid var(--line-night); }
 .reach li { padding-block: 1.1rem; border-bottom: 1px solid var(--line-night); font-size: var(--t-2); font-weight: 600; font-stretch: 110%; letter-spacing: -0.03em; line-height: 1.15; }
-.reach-foot .pending { margin-top: 1.6rem; }
-.reach-foot figure { max-width: 280px; }
-.reach-foot figcaption { margin-top: 0.9rem; color: var(--night-soft); line-height: 1.4; }
-.reach-foot { display: grid; grid-template-columns: 280px minmax(0, 1fr); gap: 1.6rem clamp(2rem, 5vw, 5rem); align-items: center; margin-top: clamp(2.5rem, 5vw, 4rem); }
-@media (max-width: 860px) { .reach, .reach-foot { grid-template-columns: minmax(0, 1fr); } }
+.reach-foot { display: grid; justify-items: start; gap: 1.4rem; margin-top: clamp(2.5rem, 5vw, 4rem); }
+@media (max-width: 860px) { .reach { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 700px) { .reach text { display: none; } .reach circle { r: 13px; } .reach-arc { stroke-width: 4; } }
 
 /* ---------- about the founder ---------- */
@@ -141,6 +138,25 @@
 .visits figcaption { margin-top: 0.9rem; color: var(--ink-soft); line-height: 1.45; max-width: 34em; }
 @media (max-width: 700px) { .visits > div, .visits > div:nth-child(even) { grid-template-columns: minmax(0, 1fr); gap: 2.2rem; } }
 .dream { position: relative; } .dream .signed { max-width: 38em; } .dream .signed span { color: var(--night-soft); }
+
+.thanks { margin-top: 2.2rem; color: var(--ink-soft); }
+.thanks ul { display: flex; flex-wrap: wrap; gap: 1rem 3rem; margin-top: 0.9rem; color: var(--ink); }
+.thanks strong { display: block; font-size: var(--t-3); font-weight: 600; } .thanks span { color: var(--ink-soft); }
+
+/* ---------- our team ---------- */
+.people { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(2rem, 4vw, 3.6rem) clamp(1rem, 2vw, 2rem); margin-top: clamp(2.2rem, 5vw, 4rem); }
+.pic-card .person-role, .person-role { margin-top: 0.3rem; color: var(--lac); font-weight: 560; line-height: 1.35; }
+.night .person-role { color: var(--saffron); }
+.contacts { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2.5rem, 4vw, 4rem); }
+.contacts > li { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 1.6rem; align-items: end; }
+.contacts h3 { font-size: var(--t-2); }
+.contacts dl { margin-top: 1.4rem; padding-top: 1.2rem; border-top: 1px solid var(--line-night); }
+.contacts dt { font-size: var(--t-small); color: var(--night-soft); } .contacts dd { overflow-wrap: anywhere; } .contacts dd + dt { margin-top: 0.8rem; }
+.contacts a, .contact-facts a { text-decoration: underline; text-underline-offset: 0.2em; text-decoration-thickness: 1px; }
+.contact-facts { grid-template-columns: 1fr 1fr; }
+@media (max-width: 1100px) { .contacts > li { grid-template-columns: minmax(0, 1fr); align-content: start; } }
+@media (max-width: 1000px) { .people { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .people, .contacts, .contact-facts { grid-template-columns: minmax(0, 1fr); } }
 
 /* ---------- visitors' memories ---------- */
 .stories { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }

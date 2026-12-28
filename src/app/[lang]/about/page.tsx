@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Reach } from "@/components/about/Reach";
 import { Closing } from "@/components/site/Closing";
 import { CompanySections } from "@/components/site/CompanySections";
+import { ContactFacts } from "@/components/site/ContactFacts";
 import Link from "@/components/site/Link";
 import { Pending } from "@/components/site/Pending";
 import { PhotoHero } from "@/components/site/PhotoHero";
@@ -50,7 +51,7 @@ const nth = (i: number) => ({ "--i": i }) as React.CSSProperties;
 export default async function Page() {
   const t = await getT();
   const { profile, story, journey, business, policies } = COMPANY;
-  const [hero, team, shanghai, ...kinds] = await Promise.all([slot("companyHero"), slot("companyStory"), slot("contactShanghai"), ...KINDS.map((k) => slot(k.shot))]);
+  const [hero, team, ...kinds] = await Promise.all([slot("companyHero"), slot("companyStory"), ...KINDS.map((k) => slot(k.shot))]);
   return (
     <>
       <PhotoHero title="Explore the Unseen, Experience the Extraordinary" lead="Amusing Rewa Travels (ART) is a Bhutanese travel company dedicated to creating authentic, personalised, and unforgettable travel experiences in the beautiful Kingdom of Bhutan." shot={hero}>
@@ -75,7 +76,7 @@ export default async function Page() {
       <section className="section night"><div className="contours" /><div className="wrap" style={{ position: "relative" }}>
         <div className="head"><h2 data-reveal>{t("Our international presence")}</h2><p className="lead soft" data-reveal>{t("To make travel planning easier and more convenient, we have offices and contact representatives in Shanghai, Singapore, London, and Thailand.")}</p></div>
         <Reach />
-        <div className="reach-foot"><figure data-reveal><Slot shot={shanghai} alt="" sizes="(max-width: 860px) 70vw, 280px" /><figcaption>{t("Our contact representative in Shanghai")}</figcaption></figure><div><p className="lead">{t("Travellers can communicate directly with our international representatives through email for assistance with travel enquiries, personalised itineraries, and Bhutan tour arrangements.")}</p><Pending what="The email address of each international representative" file="business-details.md" /></div></div>
+        <div className="reach-foot" data-reveal><p className="lead">{t("Travellers can communicate directly with our international representatives through email for assistance with travel enquiries, personalised itineraries, and Bhutan tour arrangements.")}</p><Link href="/about/team#contacts" className="link">{t("Meet our contacts")} <ArrowRight /></Link></div>
       </div></section>
 
       <section className="section wrap"><p className="statement" data-reveal>{t("At Amusing Rewa Travels, we believe that great journeys begin with genuine connections, thoughtful planning, and exceptional hospitality.")}</p></section>
@@ -83,7 +84,7 @@ export default async function Page() {
       <section className="section deep"><div className="wrap split wide-right"><h2 className="sticky" data-reveal>{t("How a journey is planned")}</h2>
         {journey ? <CompanySections doc={journey} numbered /> : <ol className="steps">{STEPS.map((s) => <li key={s.title} data-reveal><h3>{t(s.title)}</h3><p className="soft">{t(s.text)}</p></li>)}</ol>}</div></section>
       <section className="section night"><div className="contours" /><div className="wrap split wide-right" style={{ position: "relative" }}><h2 data-reveal>{t("What we ask of every visitor")}</h2><ul className="rows">{guide.responsible.slice(0, 4).map((r) => <li key={r.title}><h3>{t(r.title)}</h3><p>{t(r.text)}</p></li>)}</ul></div></section>
-      <section className="section wrap split wide-right" id="contact"><h2 data-reveal>{t("Contact and terms")}</h2><div className="stack">{business ? <CompanySections doc={business} /> : <Pending what="Office address, email, phone and business details" file="business-details.md" />}{policies ? <CompanySections doc={policies} /> : <Pending what="Deposit, payment, cancellation and refund terms" file="policies.md" />}</div></section>
+      <section className="section wrap split wide-right" id="contact"><h2 data-reveal>{t("Contact and terms")}</h2><div className="stack">{business ? <><ContactFacts /><CompanySections doc={{ ...business, fields: {} }} /></> : <Pending what="Office address, email, phone and business details" file="business-details.md" />}{policies ? <CompanySections doc={policies} /> : <Pending what="Deposit, payment, cancellation and refund terms" file="policies.md" />}</div></section>
       <Closing title={"Explore the Unseen.\nTravel with Heart."} image="hero-punakha" />
     </>
   );
