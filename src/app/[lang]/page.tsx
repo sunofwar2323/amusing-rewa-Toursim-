@@ -3,6 +3,7 @@ import { Climb } from "@/components/home/Climb";
 import { Coverflow, type Place } from "@/components/home/Coverflow";
 import { Fan } from "@/components/home/Fan";
 import { Hero } from "@/components/home/Hero";
+import { Partners } from "@/components/home/Partners";
 import { Ring } from "@/components/home/Ring";
 import { Statement } from "@/components/home/Statement";
 import { Closing } from "@/components/site/Closing";
@@ -95,6 +96,7 @@ export default async function Home() {
         <Panorama shots={shots} />
       </section>
 
+      <Partners />
       <Closing />
     </>
   );

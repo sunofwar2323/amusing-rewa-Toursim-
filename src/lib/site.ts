@@ -29,13 +29,21 @@ export const SITE = {
   showPending: process.env.NEXT_PUBLIC_SHOW_PENDING !== "false",
   contact: {
     email: field("email", "e-mail"),
+    /** Shown beside the main address. The Plan your trip form is delivered to the main one only. */
+    email2: field("second email"),
     phone: field("phone", "telephone", "mobile"),
     whatsapp: field("whatsapp"),
+    /** Picture in public/ that WeChat users scan. WeChat has no web link that opens a chat. */
+    wechat: field("wechat qr code"),
+    tiktok: field("tiktok"),
     address: field("address", "office", "office address"),
     postcode: field("post code", "postcode", "postal code"),
     licence: field("licence", "license", "licence number", "tour operator licence"),
   },
 };
+
+/** "@name" from a social media address. */
+export const handle = (url: string) => url.replace(/\/$/, "").split("/").pop()!;
 
 /** The "About Us" dropdown. */
 export const ABOUT = [

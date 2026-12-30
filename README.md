@@ -30,6 +30,7 @@ Generated files are kept in the project, so it also builds on a server that has 
 - **Another free-licence photo:** put it in `content/images/destinations/` and add its photographer, licence and source to `content/images/credits.json`.
 - **New photo in general:** it appears in the gallery. Give it a description in `src/lib/media.ts`.
 - **Photos on the About pages:** save each one in `public/images/about/` under the name shown on its placeholder. Paths, shapes and descriptions are all in `src/content/about-images.ts`.
+- **Key partners:** names, links and where each logo came from are in `src/content/partners.ts`; the logos are in `public/partners/`.
 - **Company details:** see [content/README.md](content/README.md).
 - **Which photo leads, short lines, grouping:** `src/content/curation.ts`. Facts stay in `Details/`.
 

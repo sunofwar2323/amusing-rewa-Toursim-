@@ -16,7 +16,7 @@
 .hero-copy .btn-row { pointer-events: auto; margin-top: 1.4rem; }
 .hero-copy h1 { font-size: clamp(2rem, 1.2rem + 2.5vw, 3.7rem); max-width: 9.5em; }
 .hero-copy p { margin-top: 0.9rem; font-size: 1.06rem; line-height: 1.5; }
-.hero-facts { position: absolute; right: var(--gutter); bottom: clamp(1.8rem, 5svh, 3.6rem); display: flex; gap: 2.2rem; color: #fff; padding: 1rem 1.5rem; border-radius: 16px; background: rgb(9 24 21 / 0.62); backdrop-filter: blur(14px); }
+.hero-facts { position: absolute; right: max(var(--gutter), 6.8rem); bottom: clamp(1.8rem, 5svh, 3.6rem); display: flex; gap: 2.2rem; color: #fff; padding: 1rem 1.5rem; border-radius: 16px; background: rgb(9 24 21 / 0.62); backdrop-filter: blur(14px); }
 .hero-facts > div { display: flex; flex-direction: column-reverse; }
 .hero-facts dt { font-size: 0.86rem; color: rgb(255 255 255 / 0.86); }
 .hero-facts dd { font-weight: 640; font-size: 1.35rem; font-stretch: 108%; line-height: 1.2; }
@@ -151,3 +151,13 @@
 .strip li { flex: none; } .strip img { height: min(60vw, 420px); width: auto; border-radius: 16px; }
 .panorama.live .strip { position: absolute; inset: 0; opacity: 0; pointer-events: none; overflow: hidden; }
 .panorama-controls { position: absolute; left: 50%; bottom: 0; translate: -50% 0; display: flex; align-items: center; gap: 1.1rem; white-space: nowrap; }
+
+/* ---------- key partners ---------- */
+.partners { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
+.partners li { display: grid; }
+.partners a { display: flex; flex-direction: column; padding: 0.7rem 0.7rem 1.3rem; border-radius: var(--radius); background: var(--paper-deep); line-height: 1.35; transition: background 0.3s; }
+.partners a:hover { background: #d3dcd0; }
+.partner-logo { display: grid; place-items: center; height: 168px; margin-bottom: 1.1rem; padding: 1.1rem; border-radius: 14px; background: #fff; } .partner-logo img { max-width: 100%; height: auto; }
+.partners strong { padding-inline: 0.5rem; font-weight: 600; } .partners .soft { margin-top: auto; padding: 0.35rem 0.5rem 0; font-size: var(--t-small); }
+@media (max-width: 1100px) { .partners { grid-template-columns: repeat(6, minmax(0, 1fr)); } .partners li { grid-column: span 2; } .partners li:nth-child(n + 4) { grid-column: span 3; } }
+@media (max-width: 700px) { .partners li, .partners li:nth-child(n + 4) { grid-column: span 3; } .partners li:first-child { grid-column: 1 / -1; } .partner-logo { height: 136px; } }

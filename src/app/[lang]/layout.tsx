@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Archivo, Literata } from "next/font/google";
 import { Motion } from "@/components/motion/Motion";
+import { ChatButton } from "@/components/site/ChatButton";
 import { Footer } from "@/components/site/Footer";
 import { Header } from "@/components/site/Header";
 import { JsonLd } from "@/components/site/JsonLd";
@@ -45,9 +46,10 @@ export default async function RootLayout({ children }: { children: React.ReactNo
         <Header name={SITE.name} nav={NAV.map((n) => ({ ...n, label: t(n.label) }))} about={ABOUT.map((n) => ({ ...n, label: t(n.label) }))} />
         <main id="main" tabIndex={-1} style={{ outline: 0 }}>{children}</main>
         <Footer />
+        {(SITE.contact.whatsapp || SITE.contact.wechat) && <ChatButton whatsapp={SITE.contact.whatsapp} wechat={SITE.contact.wechat} />}
         <Motion />
         </I18nProvider>
-        <JsonLd data={{ "@type": "TravelAgency", name: SITE.name, url: SITE.url + localPath(t.lang, "/"), description: t(SITE.description), areaServed: { "@type": "Country", name: t("Bhutan") }, ...(SITE.contact.email && { email: SITE.contact.email }), ...(SITE.contact.phone && { telephone: SITE.contact.phone }), ...(SITE.contact.address && { address: SITE.contact.address }) }} />
+        <JsonLd data={{ "@type": "TravelAgency", name: SITE.name, url: SITE.url + localPath(t.lang, "/"), description: t(SITE.description), areaServed: { "@type": "Country", name: t("Bhutan") }, ...(SITE.contact.email && { email: SITE.contact.email }), ...(SITE.contact.phone && { telephone: SITE.contact.phone }), ...(SITE.contact.address && { address: SITE.contact.address }), ...(SITE.contact.tiktok && { sameAs: [SITE.contact.tiktok] }) }} />
       </body>
     </html>
   );

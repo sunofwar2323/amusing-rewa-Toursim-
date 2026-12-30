@@ -1,7 +1,7 @@
 import { Logo } from "./Logo";
 import Link from "@/components/site/Link";
-import { ABOUT, NAV, SITE } from "@/lib/site";
-import { ArrowRight } from "./icons";
+import { ABOUT, handle, NAV, SITE } from "@/lib/site";
+import { ArrowRight, TikTokIcon } from "./icons";
 import { Pending } from "./Pending";
 import { getT } from "@/i18n/server";
 
@@ -12,7 +12,7 @@ const MORE = [
 
 export async function Footer() {
   const t = await getT();
-  const { email, phone, whatsapp, address, postcode, licence } = SITE.contact;
+  const { email, email2, phone, whatsapp, wechat, tiktok, address, postcode, licence } = SITE.contact;
   const any = email || phone || whatsapp || address;
   return (
     <footer className="footer night">
@@ -32,8 +32,11 @@ export async function Footer() {
             {any ? (
               <ul>
                 {email && <li><a href={`mailto:${email}`}>{email}</a></li>}
+                {email2 && <li><a href={`mailto:${email2}`}>{email2}</a></li>}
                 {phone && <li><a href={`tel:${phone.replace(/[^+\d]/g, "")}`}>{phone}</a></li>}
                 {whatsapp && <li><a href={`https://wa.me/${whatsapp.replace(/\D/g, "")}`}>WhatsApp {whatsapp}</a></li>}
+                {wechat && <li><Link href="/about/team#contact">{t("WeChat QR code")}</Link></li>}
+                {tiktok && <li><a href={tiktok} target="_blank" rel="noopener" className="social"><TikTokIcon />TikTok {handle(tiktok)}</a></li>}
                 {address && <li>{t(address)}{postcode && <><br />{t("Post code")} {postcode}</>}</li>}
               </ul>
             ) : <Pending what="Email, phone and address" />}
